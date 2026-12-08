@@ -1,0 +1,387 @@
+/* ingame.css — in-game menus (UI package): the Locker (B), the emote wheel (Q)
+   and the key-hint dock. Shares the BlockParty look: ink outlines, glass
+   panels, Lilita One headings. */
+
+/* ------------------------------------------------------------ key dock */
+.igdock { position: absolute; left: 14px; bottom: 14px; display: flex; align-items: center; gap: 8px; pointer-events: none; }
+.igdock-keys { display: flex; gap: 6px; }
+.igdock-keys > span { display: flex; align-items: center; gap: 6px; padding: 4px 10px 4px 5px; border-radius: 11px; background: rgba(14,10,46,.66); border: 2px solid rgba(140,130,255,.35);
+  font: 400 14px 'Lilita One'; color: #fff; letter-spacing: .4px; -webkit-text-stroke: 3px #0c0826; paint-order: stroke fill; }
+#ingame kbd, .igm kbd, .emw kbd { display: inline-grid; place-items: center; min-width: 24px; height: 22px; padding: 0 6px; border-radius: 6px; font: 400 13px 'Lilita One'; color: #2a2a34;
+  -webkit-text-stroke: 0; background: linear-gradient(#ffffff, #cfd2dc); border: 2px solid #0c0826; box-shadow: 0 2px 0 #0c0826; }
+@media (max-width: 1180px) { .igdock-keys > span { font-size: 0; gap: 0; padding: 4px; } }
+@media (max-width: 900px) { .igdock { display: none; } }
+
+/* ------------------------------------------------------------ the Locker (B) */
+#ingame .igm { position: absolute; inset: 0; z-index: 20; display: grid; place-items: center; pointer-events: auto;
+  background: radial-gradient(ellipse at 50% 40%, rgba(30,20,80,.35), rgba(8,5,28,.72)); backdrop-filter: blur(3px); }
+.igm-panel { position: relative; width: min(1140px, 96vw); height: min(690px, 92vh); display: grid; grid-template-columns: 112px minmax(0, 1fr); grid-template-rows: minmax(0, 1fr);
+  background: var(--glass); border: 3px solid #0c0826; border-radius: 28px; color: #fff;
+  box-shadow: inset 0 0 0 2px rgba(120,110,255,.35), inset 0 2px 0 rgba(255,255,255,.18), 0 0 40px rgba(80,120,255,.3), 0 10px 0 rgba(0,0,0,.4); }
+.igm-panel.pop { animation: igmPop .28s cubic-bezier(.2,1.4,.5,1); }
+@keyframes igmPop { from { transform: scale(.92) translateY(14px); opacity: 0; } }
+
+/* left rail of big tabs; the active one bulges into the panel */
+.igm-rail { display: flex; flex-direction: column; gap: 10px; padding: 18px 0 18px 12px; border-right: 2px solid rgba(140,130,255,.22);
+  background: linear-gradient(90deg, rgba(10,6,34,.55), rgba(10,6,34,.15)); border-radius: 25px 0 0 25px; }
+.igm-tab { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; height: 86px; margin-right: 10px; padding: 0;
+  border: 3px solid #0c0826; border-radius: 18px; cursor: pointer; background: linear-gradient(#3a3190, #251c66); color: #fff;
+  box-shadow: inset 0 2px 0 rgba(255,255,255,.15), 0 4px 0 #0c0826; transition: transform .08s, margin .12s, filter .1s; }
+.igm-tab .ico { width: 36px; height: 36px; filter: drop-shadow(0 2px 0 rgba(0,0,0,.35)); }
+.igm-tab span { font: 400 14px 'Lilita One'; letter-spacing: .6px; -webkit-text-stroke: 3px #0c0826; paint-order: stroke fill; }
+.igm-tab:hover { filter: brightness(1.15); transform: translateX(2px); }
+.igm-tab.on { margin-right: -3px; border-radius: 18px 0 0 18px; border-right-color: transparent; z-index: 1;
+  background: linear-gradient(90deg, #6a58e0, #4a3cb4 70%, #3e3196); box-shadow: inset 0 2px 0 rgba(255,255,255,.3), -4px 4px 0 #0c0826; }
+.igm-tab.on .ico { transform: scale(1.12) rotate(-6deg); }
+.igm-tab.on::after { content: ''; position: absolute; left: 10px; right: 14px; bottom: 7px; height: 4px; border-radius: 3px; background: #ffd23f; box-shadow: 0 0 10px #ffd23f; }
+
+.igm-main { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; min-width: 0; min-height: 0; padding: 16px 20px 10px 20px; }
+.igm-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; padding-right: 44px; margin-bottom: 12px; }
+.igm-titles { min-width: 0; }
+.igm-title { margin: 0 0 8px; font: 400 36px/1 'Lilita One'; letter-spacing: 1px; color: #fff; -webkit-text-stroke: 7px #0c0826; paint-order: stroke fill; text-shadow: 0 4px 0 #0c0826; }
+.igm-subs { display: flex; flex-wrap: wrap; gap: 6px; min-height: 32px; align-items: center; }
+.igm-sub { font: 400 15px 'Lilita One'; letter-spacing: .4px; color: #e8e6ff; padding: 5px 14px; border-radius: 11px; cursor: pointer;
+  background: rgba(12,8,38,.55); border: 2px solid rgba(140,130,255,.45); -webkit-text-stroke: 3px #0c0826; paint-order: stroke fill; }
+.igm-sub:hover { border-color: #7cf7ff; color: #fff; }
+.igm-sub.on { color: #fff; background: linear-gradient(#ffe872, #ffb81a); border-color: #0c0826; box-shadow: 0 3px 0 #0c0826; }
+.igm-count { font: 600 13px Rubik; color: #c8c6f0; }
+.igm-count b { color: #ffd23f; letter-spacing: 2px; }
+
+/* your level, XP and money */
+.igm-me { display: flex; align-items: center; gap: 14px; flex: none; padding: 8px 12px; border-radius: 18px; background: rgba(10,6,34,.55); border: 2px solid rgba(140,130,255,.3); }
+.igm-lvl { display: flex; align-items: center; gap: 10px; }
+.igm-xp { display: flex; flex-direction: column; gap: 3px; width: 150px; }
+.igm-xp b { font: 400 15px 'Lilita One'; letter-spacing: .6px; -webkit-text-stroke: 3px #0c0826; paint-order: stroke fill; }
+.igm-xp small { font: 600 11px Rubik; color: #b8b8e8; }
+.igm-xpbar { height: 12px; border-radius: 7px; background: #120c36; border: 2px solid #0c0826; overflow: hidden; }
+.igm-xpbar i { display: block; height: 100%; border-radius: 5px; background: linear-gradient(#b4ff8a, #5bd23c); box-shadow: inset 0 2px 0 rgba(255,255,255,.4); }
+.igm-money { display: flex; flex-direction: column; gap: 4px; }
+.igm-money span { display: flex; align-items: center; font: 400 17px 'Lilita One'; -webkit-text-stroke: 3px #0c0826; paint-order: stroke fill; }
+.igm-money .cur { width: 18px; height: 18px; border-width: 2px; }
+
+.igm-body { display: grid; grid-template-columns: minmax(0, 1fr) 286px; grid-template-rows: minmax(0, 1fr); gap: 16px; min-height: 0; overflow: hidden; }
+.igm[data-view="players"] .igm-body { grid-template-columns: minmax(0, 1fr); }
+.igm-scroll { overflow-y: auto; min-height: 0; height: 100%; overscroll-behavior: contain; padding: 4px 8px 12px 2px; scrollbar-width: thin; scrollbar-color: #6a58e0 rgba(10,6,34,.4); }
+.igm-scroll::-webkit-scrollbar { width: 10px; }
+.igm-scroll::-webkit-scrollbar-thumb { background: #6a58e0; border-radius: 6px; border: 2px solid #1a1446; }
+.igm-note { font: 600 13px Rubik; color: #cfd0ff; margin: 0 0 10px; padding: 7px 12px; border-radius: 10px; background: rgba(124,247,255,.08); border: 2px dashed rgba(124,247,255,.3); }
+.igm-empty { grid-column: 1 / -1; padding: 40px; text-align: center; font: 400 20px 'Lilita One'; color: #b8b8e8; }
+
+/* item cards */
+.igm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(136px, 1fr)); gap: 12px; }
+.igc { position: relative; height: 172px; padding: 0; border: 3px solid #0c0826; border-radius: 18px; cursor: pointer; overflow: hidden; color: #fff; text-align: center;
+  background: radial-gradient(circle at 50% 36%, color-mix(in srgb, var(--rc) 55%, #fff) 0%, var(--rc) 38%, color-mix(in srgb, var(--rc) 48%, #0c0826) 100%);
+  box-shadow: inset 0 3px 0 rgba(255,255,255,.4), inset 0 -6px 0 rgba(0,0,0,.2), 0 4px 0 #0c0826; transition: transform .08s, filter .1s, box-shadow .1s; }
+.igc::before { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: .5;
+  background: repeating-linear-gradient(135deg, rgba(255,255,255,.12) 0 9px, transparent 9px 22px); mask: linear-gradient(transparent, #000 30%, #000 60%, transparent); }
+.igc:hover { transform: translateY(-3px); filter: brightness(1.08); box-shadow: inset 0 3px 0 rgba(255,255,255,.4), inset 0 -6px 0 rgba(0,0,0,.2), 0 7px 0 #0c0826; }
+.igc:active { transform: translateY(2px); box-shadow: inset 0 3px 0 rgba(255,255,255,.4), 0 2px 0 #0c0826; }
+.igc-rar { position: absolute; left: 9px; top: 7px; font: 400 11px 'Lilita One'; letter-spacing: .8px; text-transform: uppercase; -webkit-text-stroke: 3px #0c0826; paint-order: stroke fill; }
+.igc-ico { position: absolute; left: 50%; top: 52px; width: 104px; height: 104px; object-fit: contain; transform: translate(-50%, -30%); filter: drop-shadow(0 4px 0 rgba(12,8,38,.45)); image-rendering: auto; }
+.igc-ico.svgi { display: grid; place-items: center; }
+.igc-ico.svgi svg { width: 70%; height: 70%; }
+.igc-name { position: absolute; left: 6px; right: 6px; bottom: 30px; font: 400 16px/1.05 'Lilita One'; letter-spacing: .3px; -webkit-text-stroke: 4px #0c0826; paint-order: stroke fill; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.igc-foot { position: absolute; left: 8px; right: 8px; bottom: 7px; height: 20px; display: flex; align-items: center; justify-content: center; gap: 4px; border-radius: 8px;
+  background: rgba(12,8,38,.55); font: 400 12px 'Lilita One'; letter-spacing: .5px; color: #e8e6ff; -webkit-text-stroke: 0; }
+.igc-foot .ico { width: 15px; height: 15px; }
+.igc-foot.on { background: linear-gradient(#8af25a, #3faa2a); color: #fff; -webkit-text-stroke: 3px #0c0826; paint-order: stroke fill; box-shadow: inset 0 0 0 2px #0c0826; }
+.igc-foot.price { background: rgba(12,8,38,.75); color: #ffe066; font-size: 14px; }
+.igc-foot.price .cur { width: 14px; height: 14px; border-width: 2px; margin-right: 2px; }
+.igc-foot.lock { background: rgba(12,8,38,.85); color: #ff9a8a; }
+.igc.sel { border-color: #fff; box-shadow: inset 0 0 0 3px #0c0826, inset 0 3px 0 rgba(255,255,255,.4), 0 0 0 3px #0c0826, 0 0 18px rgba(255,255,255,.55), 0 4px 0 #0c0826; }
+.igc.pick:not(.sel) { outline: 3px solid #7cf7ff; outline-offset: 2px; }
+.igc.buy .igc-ico { filter: drop-shadow(0 4px 0 rgba(12,8,38,.45)) saturate(.85); }
+.igc.locked { cursor: not-allowed; }
+.igc.locked .igc-ico { filter: grayscale(1) brightness(.55); }
+.igc.locked .igc-name, .igc.locked .igc-foot { display: none; }
+.igc-lock { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding-bottom: 14px; gap: 1px;
+  background: linear-gradient(rgba(12,8,38,.15), rgba(12,8,38,.78) 70%); }
+.igc-lock .ico { width: 34px; height: 34px; margin-bottom: 2px; filter: drop-shadow(0 3px 0 #0c0826); }
+.igc-lock b { font: 400 19px 'Lilita One'; color: #fff; -webkit-text-stroke: 4px #0c0826; paint-order: stroke fill; }
+.igc-lock small { font: 400 12px 'Lilita One'; letter-spacing: 1px; color: #ffb3a6; -webkit-text-stroke: 3px #0c0826; paint-order: stroke fill; }
+.igc.shake { animation: igShake .32s; }
+@keyframes igShake { 20% { transform: translateX(-5px) rotate(-2deg); } 40% { transform: translateX(5px) rotate(2deg); } 60% { transform: translateX(-3px); } 80% { transform: translateX(3px); } }
+/* not owned yet (SKINS tab): sold in the hub shop */
+.igc.hub { cursor: default; }
+.igc.hub .igc-ico { filter: drop-shadow(0 4px 0 rgba(12,8,38,.45)) saturate(.55) brightness(.82); }
+.igc.hub::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(rgba(12,8,38,0) 40%, rgba(12,8,38,.45)); }
+.igc.hub .igc-name, .igc.hub .igc-foot { z-index: 1; }
+.igc-hub { position: absolute; right: 7px; top: 6px; z-index: 1; font: 400 10px 'Lilita One'; letter-spacing: .6px; color: #fff; padding: 1px 6px; border-radius: 6px;
+  background: rgba(12,8,38,.7); border: 1.5px solid rgba(255,255,255,.35); }
+.igc-foot.hubp { color: #fff; background: rgba(12,8,38,.7); }
+.igc-foot .cur.buck { width: 20px; height: 14px; border-width: 2px; }
+.igm-money .cur.buck { width: 24px; height: 17px; }
+.igm-note b { color: #ffd23f; }
+.igd-hub { margin-top: auto; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 10px; border-radius: 15px; border: 2px dashed rgba(140,130,255,.5);
+  background: rgba(12,8,38,.45); font: 400 24px 'Lilita One'; color: #ffe066; -webkit-text-stroke: 4px #0c0826; paint-order: stroke fill; }
+.igd-hub b { display: flex; align-items: center; font-weight: 400; }
+.igd-hub .cur { width: 22px; height: 22px; border-width: 2px; margin-right: 6px; }
+.igd-hub .cur.buck { width: 28px; height: 20px; }
+.igd-hub small { font: 600 12px Rubik; color: #cfd0ff; -webkit-text-stroke: 0; text-align: center; }
+.igc.ghost { cursor: default; background: rgba(10,6,34,.35); border: 3px dashed rgba(140,130,255,.45); box-shadow: none; }
+.igc.ghost::before { display: none; }
+.igc.ghost:hover { transform: none; filter: none; }
+.igc-more { position: absolute; left: 0; right: 0; top: 46px; font: 400 40px 'Lilita One'; color: #b8b8e8; -webkit-text-stroke: 5px #0c0826; paint-order: stroke fill; }
+.igc.ghost .igc-name { bottom: 34px; font-size: 13px; white-space: normal; color: #cfd0ff; }
+.igc-ico.swatch { width: 84px; height: 84px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 8px; border-radius: 16px; background: rgba(12,8,38,.4); transform: translate(-50%, -22%); }
+.igc-ico.swatch i { border-radius: 5px; border: 2px solid #0c0826; animation: igFloat 1.6s ease-in-out infinite; animation-delay: calc(var(--d) * -0.18s); }
+.igc-ico.swatch.none { display: grid; place-items: center; grid-template-columns: 1fr; color: #b8b8e8; }
+.igc-ico.swatch.none .ico { width: 40px; height: 40px; }
+@keyframes igFloat { 50% { transform: translateY(-4px); } }
+
+/* detail pane */
+.igm-detail { display: flex; flex-direction: column; gap: 8px; min-height: 0; padding: 12px; border-radius: 20px; background: rgba(10,6,34,.55); border: 2px solid rgba(140,130,255,.32); overflow-y: auto; scrollbar-width: none; }
+.igd-stage { position: relative; flex: none; height: 230px; border-radius: 16px; border: 3px solid #0c0826; display: grid; place-items: center; overflow: hidden;
+  background: radial-gradient(circle at 50% 42%, color-mix(in srgb, var(--rc) 60%, #fff) 0%, var(--rc) 35%, color-mix(in srgb, var(--rc) 35%, #0c0826) 100%);
+  box-shadow: inset 0 3px 0 rgba(255,255,255,.35), inset 0 -8px 0 rgba(0,0,0,.18); }
+.igd-stage::after { content: ''; position: absolute; left: 18%; right: 18%; bottom: 16px; height: 16px; border-radius: 50%; background: rgba(12,8,38,.35); filter: blur(2px); }
+.igd-stage.live::after { bottom: 20px; }
+.igd-ico { position: relative; z-index: 1; width: 176px; height: 176px; object-fit: contain; image-rendering: auto; filter: drop-shadow(0 6px 0 rgba(12,8,38,.4)); animation: igBob 2.4s ease-in-out infinite; }
+@keyframes igBob { 50% { transform: translateY(-6px) rotate(-2deg); } }
+.igd-canvas { position: relative; z-index: 1; width: 197px; height: 230px; }
+.igd-name { font: 400 25px/1.05 'Lilita One'; letter-spacing: .4px; -webkit-text-stroke: 5px #0c0826; paint-order: stroke fill; margin-top: 2px; }
+.igd-tags { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.igd-rar { font: 400 12px 'Lilita One'; letter-spacing: .8px; text-transform: uppercase; padding: 2px 9px; border-radius: 8px; color: #fff; -webkit-text-stroke: 3px #0c0826; paint-order: stroke fill;
+  background: var(--rc); border: 2px solid #0c0826; }
+.igd-lv { display: inline-flex; align-items: center; gap: 5px; font: 700 12px Rubik; color: #cfd0ff; }
+.igd-desc { margin: 0; font: 500 13px/1.35 Rubik; color: #d8d6ff; }
+.igd-stats { display: flex; flex-direction: column; gap: 5px; margin-top: 2px; }
+.igd-stat { display: grid; grid-template-columns: 70px 1fr 46px; gap: 8px; align-items: center; font: 700 11px Rubik; color: #c8c6f0; text-transform: uppercase; letter-spacing: .4px; }
+.igd-stat div { height: 10px; border-radius: 6px; background: #120c36; border: 2px solid #0c0826; overflow: hidden; }
+.igd-stat i { display: block; height: 100%; background: linear-gradient(#ffe872, #ffb81a); border-radius: 4px; }
+.igd-stat b { font: 400 14px 'Lilita One'; color: #fff; text-align: right; -webkit-text-stroke: 3px #0c0826; paint-order: stroke fill; text-transform: none; }
+.igd-btn { margin-top: auto; display: flex; align-items: center; justify-content: center; gap: 6px; width: 100%; padding: 11px 10px; cursor: pointer;
+  font: 400 21px 'Lilita One'; letter-spacing: .6px; color: #fff; -webkit-text-stroke: 4px #0c0826; paint-order: stroke fill;
+  border: 3px solid #0c0826; border-radius: 15px; box-shadow: inset 0 3px 0 rgba(255,255,255,.4), inset 0 -4px 0 rgba(0,0,0,.15), 0 5px 0 #0c0826; transition: transform .06s, filter .1s; }
+.igd-btn:hover:not(:disabled) { filter: brightness(1.08); }
+.igd-btn:active:not(:disabled) { transform: translateY(4px); box-shadow: inset 0 3px 0 rgba(255,255,255,.4), 0 1px 0 #0c0826; }
+.igd-btn .ico { width: 22px; height: 22px; }
+.igd-btn .cur { width: 20px; height: 20px; border-width: 2px; margin: 0 2px 0 4px; }
+.igd-btn.go { background: linear-gradient(#8af25a, #4fc42e); }
+.igd-btn.buy { background: linear-gradient(#ffe872, #ffb81a); }
+.igd-btn.buy.poor { filter: grayscale(.5) brightness(.85); }
+.igd-btn.done { background: linear-gradient(#5a4ac8, #3a2c96); cursor: default; font-size: 18px; }
+.igd-btn.lock { background: linear-gradient(#6a6c80, #44465a); cursor: not-allowed; font-size: 17px; }
+
+/* emote wheel slots strip (EMOTES tab) */
+.igw-strip { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0 0 14px; padding: 8px 10px; border-radius: 16px; background: rgba(10,6,34,.5); border: 2px solid rgba(140,130,255,.3); }
+.igw-lbl { font: 400 15px 'Lilita One'; letter-spacing: 1px; color: #ffd23f; -webkit-text-stroke: 3px #0c0826; paint-order: stroke fill; margin-right: 2px; }
+.igw-slot { position: relative; width: 58px; height: 58px; padding: 0; border-radius: 50%; cursor: pointer; display: grid; place-items: center; overflow: hidden;
+  background: radial-gradient(circle at 50% 40%, #5a4ac8, #251c66); border: 3px solid #0c0826; box-shadow: 0 3px 0 #0c0826; }
+.igw-slot .ico { width: 26px; height: 26px; }
+.igw-img { width: 64px; height: 64px; object-fit: cover; object-position: 50% 18%; image-rendering: auto; margin-top: 10px; }
+.igw-slot kbd { position: absolute; left: 50%; bottom: -1px; transform: translateX(-50%); min-width: 18px; height: 16px; font-size: 11px; padding: 0 4px; border-width: 1.5px; box-shadow: none; z-index: 1; }
+.igw-slot.on { border-color: #ffd23f; box-shadow: 0 0 0 3px #0c0826, 0 0 16px rgba(255,210,63,.8); transform: scale(1.08); }
+.igw-hint { font: 600 12px Rubik; color: #b8b8e8; margin-left: auto; }
+
+/* players list */
+.igp-list { grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px; }
+.igp { display: grid; grid-template-columns: 34px 38px minmax(0, 1fr) 150px 74px 74px 96px; align-items: center; gap: 10px; padding: 7px 12px; border-radius: 14px;
+  background: rgba(255,255,255,.05); border: 2px solid rgba(140,130,255,.18); }
+.igp:nth-child(odd) { background: rgba(255,255,255,.08); }
+.igp.me { background: linear-gradient(90deg, rgba(124,247,255,.22), rgba(124,247,255,.06)); border-color: rgba(124,247,255,.65); }
+.igp-pos { font: 400 20px 'Lilita One'; color: #b8b8e8; -webkit-text-stroke: 4px #0c0826; paint-order: stroke fill; text-align: center; }
+.igp:nth-child(1) .igp-pos { color: #ffd23f; } .igp:nth-child(2) .igp-pos { color: #e4ecf8; } .igp:nth-child(3) .igp-pos { color: #ffab6a; }
+.igp-face { position: relative; width: 36px; height: 36px; border-radius: 8px; border: 2px solid #0c0826; overflow: hidden; box-shadow: 0 2px 0 #0c0826; background: linear-gradient(#5a4ac8, #2e2480); }
+.igp-face::before { content: attr(data-i); position: absolute; inset: 0; display: grid; place-items: center; font: 400 18px 'Lilita One'; color: #cfd0ff; -webkit-text-stroke: 3px #0c0826; paint-order: stroke fill; }
+.igp-face img { position: relative; width: 100%; height: 100%; display: block; image-rendering: pixelated; }
+.igp-name { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.igp-name b { font: 400 18px 'Lilita One'; letter-spacing: .3px; -webkit-text-stroke: 4px #0c0826; paint-order: stroke fill; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.igp-name em, .tl-name em { font: 400 11px 'Lilita One'; font-style: normal; letter-spacing: .6px; color: #0c0826; background: #7cf7ff; border-radius: 6px; padding: 1px 6px; -webkit-text-stroke: 0; }
+.igp-name small { font: 700 11px Rubik; color: var(--tc); background: rgba(12,8,38,.5); border: 1.5px solid var(--tc); border-radius: 6px; padding: 1px 6px; white-space: nowrap; }
+.igp-stat { display: flex; flex-direction: column; align-items: center; line-height: 1; }
+.igp-stat small { font: 700 9px Rubik; letter-spacing: .8px; color: #9aa0d8; }
+.igp-stat b { font: 400 22px 'Lilita One'; color: #fff; -webkit-text-stroke: 4px #0c0826; paint-order: stroke fill; }
+.igp-tag, .tl-ping { justify-self: end; display: inline-flex; align-items: center; gap: 2px; font: 400 12px 'Lilita One'; letter-spacing: .6px; padding: 2px 8px; border-radius: 7px; white-space: nowrap; }
+.igp-tag.bot, .tl-ping.bot { background: #3a3a58; color: #c8cadc; border: 2px solid #0c0826; }
+.igp-tag.human, .tl-ping.human { background: linear-gradient(#7cc4ff, #2f86f0); color: #fff; border: 2px solid #0c0826; -webkit-text-stroke: 3px #0c0826; paint-order: stroke fill; }
+.igp-tag.ping, .tl-ping.ping { background: rgba(12,8,38,.6); border: 2px solid rgba(140,130,255,.3); font: 700 12px Rubik; color: #e8e6ff; gap: 1px; }
+.ping i { display: inline-block; width: 3px; border-radius: 1px; background: currentColor; margin-right: 1px; opacity: .35; }
+.ping i:nth-child(1) { height: 5px; } .ping i:nth-child(2) { height: 8px; } .ping i:nth-child(3) { height: 11px; margin-right: 5px; }
+.ping.good { color: #7cff6a; } .ping.good i { opacity: 1; }
+.ping.ok { color: #ffd23f; } .ping.ok i:nth-child(-n+2) { opacity: 1; }
+.ping.bad { color: #ff6b5a; } .ping.bad i:nth-child(1) { opacity: 1; }
+
+.igm-foot { display: flex; justify-content: space-between; gap: 12px; padding-top: 8px; font: 600 12px Rubik; color: #a8a6d8; border-top: 2px solid rgba(140,130,255,.16); margin-top: 8px; }
+.igm-foot kbd { height: 18px; min-width: 20px; font-size: 11px; box-shadow: none; border-width: 1.5px; margin: 0 2px; }
+.igm-x { position: absolute; right: -14px; top: -14px; width: 50px; height: 50px; border-radius: 14px; border: 3px solid #0c0826; cursor: pointer; display: grid; place-items: center;
+  background: linear-gradient(#ff8070, #e8323a); color: #fff; box-shadow: inset 0 3px 0 rgba(255,255,255,.35), 0 4px 0 #0c0826; transform: rotate(6deg); transition: transform .1s; }
+.igm-x .ico { width: 24px; height: 24px; filter: drop-shadow(0 2px 0 #0c0826); }
+.igm-x:hover { transform: rotate(0) scale(1.06); }
+.igm-toast { position: absolute; left: 50%; bottom: 44px; transform: translate(-50%, 10px); opacity: 0; pointer-events: none; z-index: 3;
+  font: 400 18px 'Lilita One'; color: #fff; -webkit-text-stroke: 4px #0c0826; paint-order: stroke fill; padding: 8px 18px; border-radius: 14px;
+  background: linear-gradient(#5bd23c, #2f9a1e); border: 3px solid #0c0826; box-shadow: 0 4px 0 #0c0826; transition: opacity .2s, transform .2s; white-space: nowrap; }
+.igm-toast.bad { background: linear-gradient(#ff8070, #e8323a); }
+.igm-toast.show { opacity: 1; transform: translate(-50%, 0); }
+@media (max-width: 900px) {
+  .igm-panel { grid-template-columns: 76px minmax(0, 1fr); }
+  .igm-tab { height: 66px; } .igm-tab span { font-size: 11px; } .igm-tab .ico { width: 28px; height: 28px; }
+  .igm-body { grid-template-columns: minmax(0, 1fr); } .igm-detail { display: none; }
+  .igm-head { flex-direction: column; } .igm-xp { width: 110px; }
+  .igp { grid-template-columns: 26px 32px minmax(0, 1fr) 60px 60px; } .igp .rkc, .igp-tag { display: none; }
+}
+
+/* ------------------------------------------------------------ emote wheel (Q) */
+#ingame .emw { position: absolute; inset: 0; z-index: 18; display: grid; place-items: center; pointer-events: none; background: radial-gradient(circle, rgba(8,5,28,.1) 20%, rgba(8,5,28,.5)); }
+.emw-ring { position: relative; width: min(460px, 90vmin); aspect-ratio: 1; animation: emwIn .18s cubic-bezier(.2,1.5,.5,1); }
+@keyframes emwIn { from { transform: scale(.82) rotate(-8deg); opacity: 0; } }
+.emw-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 6px 0 rgba(12,8,38,.55)); }
+.emw-seg { fill: rgba(28,20,78,.82); stroke: #0c0826; stroke-width: 3; transition: fill .08s; }
+.emw-seg:nth-child(odd) { fill: rgba(38,28,98,.84); }
+.emw-seg.on { fill: rgba(255,200,50,.95); }
+.emw-hubc { fill: rgba(12,8,38,.9); stroke: #0c0826; stroke-width: 3; }
+.emw-slots { position: absolute; inset: 0; }
+.emw-slot { position: absolute; width: 96px; height: 112px; transform: translate(-50%, -50%); padding: 0; border: 0; background: none; cursor: pointer; pointer-events: auto;
+  display: flex; flex-direction: column; align-items: center; color: #fff; transition: transform .1s; }
+.emw-img { width: 82px; height: 82px; object-fit: cover; object-position: 50% 30%; border-radius: 50%; image-rendering: auto;
+  background: radial-gradient(circle at 50% 40%, color-mix(in srgb, var(--rc) 60%, #fff), var(--rc) 55%, color-mix(in srgb, var(--rc) 45%, #0c0826)); border: 3px solid #0c0826; box-shadow: 0 3px 0 #0c0826; }
+.emw-slot > .ico { width: 34px; height: 34px; margin: 24px 0; }
+.emw-slot span { margin-top: 3px; font: 400 14px/1 'Lilita One'; letter-spacing: .3px; -webkit-text-stroke: 3px #0c0826; paint-order: stroke fill; white-space: nowrap; }
+.emw-slot kbd { position: absolute; top: -4px; left: 8px; min-width: 18px; height: 18px; font-size: 11px; padding: 0 4px; border-width: 1.5px; box-shadow: none; }
+.emw-slot.on { transform: translate(-50%, -50%) scale(1.16); }
+.emw-slot.on .emw-img { border-color: #fff; box-shadow: 0 0 0 3px #0c0826, 0 0 20px rgba(255,255,255,.7); }
+.emw-slot.empty span { color: #9aa0d8; }
+.emw-hub { position: absolute; left: 50%; top: 50%; width: 150px; transform: translate(-50%, -50%); text-align: center; display: flex; flex-direction: column; gap: 4px; }
+.emw-hub b { font: 400 20px/1.05 'Lilita One'; letter-spacing: .3px; color: #ffd23f; -webkit-text-stroke: 4px #0c0826; paint-order: stroke fill; }
+.emw-hub small { font: 600 11px Rubik; color: #cfd0ff; }
+.emw-pointer { position: absolute; left: 50%; top: 50%; width: 16px; height: 16px; border-radius: 50%; background: #ffd23f; border: 3px solid #0c0826; opacity: 0; transition: opacity .1s; }
+
+/* (The main session's scroll fix is folded into .igm-panel/.igm-main/.igm-body/.igm-scroll above.) */
+
+/* pose pictures still rendering: a soft pulsing silhouette instead of a hole */
+img.pending { background: radial-gradient(circle at 50% 22%, rgba(255,255,255,.34) 0 11%, transparent 12%), radial-gradient(ellipse 22% 34% at 50% 60%, rgba(255,255,255,.26) 0 98%, transparent 100%); animation: igPend 1.1s ease-in-out infinite alternate; }
+@keyframes igPend { from { opacity: .45; } to { opacity: 1; } }
+@media (max-width: 1240px) {
+  .igw-strip { flex-wrap: nowrap; gap: 6px; }
+  .igw-slot { width: 48px; height: 48px; flex: none; }
+  .igw-img { width: 54px; height: 54px; margin-top: 8px; }
+  .igw-hint { display: none; }
+}
+
+/* Armour slots: silhouette of the piece each slot takes (main session). */
+.islot.armor:not(.filled) { background-repeat: no-repeat; background-position: center; background-size: 62%; }
+.islot.armor.helmet:not(.filled) { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M3 9V6a5 5 0 0 1 10 0v3h-2V7H5v2z M3 9h3v3H3z M10 9h3v3h-3z' fill='%23ffffff' fill-opacity='0.28'/></svg>"); }
+.islot.armor.chest:not(.filled) { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M1 4l4-2h2l1 2 1-2h2l4 2-1 4h-2v6H4V8H2z' fill='%23ffffff' fill-opacity='0.28'/></svg>"); }
+.islot.armor.legs:not(.filled) { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M4 2h8v4l-1 8H9L8 7l-1 7H5L4 6z' fill='%23ffffff' fill-opacity='0.28'/></svg>"); }
+.islot.armor.boots:not(.filled) { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M2 6h4v5h2v3H2z M10 6h4v8H8v-3h2z' fill='%23ffffff' fill-opacity='0.28'/></svg>"); }
+
+/* Interact prompt under the crosshair (main session). */
+#interact-hint { position: fixed; left: 50%; top: calc(50% + 34px); transform: translateX(-50%); z-index: 7; pointer-events: none;
+  font: 700 14px Rubik, sans-serif; color: #fff; text-shadow: 0 2px 0 #0c0826; opacity: 0; transition: opacity .12s; white-space: nowrap; }
+#interact-hint.on { opacity: 1; }
+#interact-hint kbd { display: inline-block; min-width: 22px; padding: 2px 6px; margin-right: 4px; border-radius: 6px; background: #ffd23f; color: #0c0826;
+  font: 800 13px Rubik, sans-serif; box-shadow: 0 3px 0 #b8860b, 0 0 0 2px #0c0826; text-shadow: none; }
+
+/* Coordinates box (creative / custom, F3 anywhere). */
+#coords { position: fixed; left: 16px; top: 64px; z-index: 6; pointer-events: none; display: none;
+  padding: 6px 10px; border-radius: 10px; background: rgba(12, 8, 38, .62); box-shadow: 0 0 0 2px rgba(12, 8, 38, .8);
+  font: 600 13px/1.5 Rubik, sans-serif; color: #e9ecff; }
+#coords.on { display: block; }
+#coords b { color: #ffd23f; font-weight: 800; }
+#coords i { font-style: normal; color: #9fe8ff; margin-left: 4px; }
+
+/* World map (M) and top-right key bar. */
+#worldmap { position: fixed; inset: 0; display: none; place-items: center; z-index: 40; background: rgba(8, 6, 24, .55); pointer-events: none; }
+#worldmap.on { display: grid; }
+.wm-card { padding: 12px; border-radius: 18px; background: #241a5c; box-shadow: 0 0 0 3px #0c0826, 0 8px 0 rgba(0,0,0,.35); }
+.wm-title { font: 400 22px 'Lilita One', sans-serif; color: #ffd23f; -webkit-text-stroke: 4px #0c0826; paint-order: stroke fill; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: baseline; }
+.wm-title small { font: 700 12px Rubik, sans-serif; color: #b8bce8; -webkit-text-stroke: 0; }
+#worldmap canvas { display: block; width: min(70vmin, 560px); height: min(70vmin, 560px); border-radius: 12px; image-rendering: pixelated; box-shadow: 0 0 0 2px #0c0826; }
+#keybar { position: fixed; top: 14px; right: 16px; z-index: 6; display: none; gap: 8px; align-items: center; pointer-events: none; }
+#keybar.on { display: flex; }
+#keybar span { display: flex; align-items: center; gap: 5px; padding: 4px 9px 4px 4px; border-radius: 10px; background: rgba(12, 8, 38, .62); font: 700 13px Rubik, sans-serif; color: #fff; box-shadow: 0 0 0 2px rgba(12, 8, 38, .8); }
+#keybar kbd { min-width: 24px; padding: 2px 6px; border-radius: 6px; background: #ffd23f; color: #0c0826; font: 800 12px Rubik, sans-serif; text-align: center; box-shadow: 0 3px 0 #b8860b; }
+#keybar .kb-lv { padding: 4px 10px; border-radius: 10px; background: #7a5cff; color: #fff; font: 400 16px 'Lilita One', sans-serif; -webkit-text-stroke: 3px #0c0826; paint-order: stroke fill; box-shadow: 0 0 0 2px #0c0826; }
+
+/* Reload ring around the crosshair. */
+#reload-ring { position: fixed; left: 50%; top: 50%; width: 0; height: 0; z-index: 7; pointer-events: none; display: none; }
+#reload-ring.on { display: block; }
+#reload-ring i { position: absolute; left: -22px; top: -22px; width: 44px; height: 44px; border-radius: 50%;
+  background: conic-gradient(#ffd23f var(--p, 0deg), rgba(255, 255, 255, .18) 0); -webkit-mask: radial-gradient(circle, transparent 15px, #000 16px); mask: radial-gradient(circle, transparent 15px, #000 16px); }
+#reload-ring b { position: absolute; left: 50%; top: 28px; transform: translateX(-50%); font: 400 14px 'Lilita One', sans-serif; color: #ffd23f; -webkit-text-stroke: 3px #0c0826; paint-order: stroke fill; letter-spacing: 1px; white-space: nowrap; }
+
+/* Potion effects list (top left, under coords). */
+#effects-hud { position: fixed; left: 16px; top: 120px; z-index: 6; display: flex; flex-direction: column; gap: 4px; pointer-events: none; }
+#effects-hud span { display: flex; align-items: center; gap: 6px; padding: 4px 10px 4px 6px; border-radius: 10px; background: rgba(12, 8, 38, .62); box-shadow: 0 0 0 2px rgba(12,8,38,.8); font: 700 13px Rubik, sans-serif; color: #fff; }
+#effects-hud i { width: 12px; height: 12px; border-radius: 50%; background: var(--c); box-shadow: 0 0 6px var(--c); }
+#effects-hud b { color: #ffd23f; }
+
+/* Trading machine popup. */
+#trade-pop { position: fixed; inset: 0; display: none; place-items: center; z-index: 45; background: rgba(8, 6, 24, .5); }
+#trade-pop.on { display: grid; }
+.tp-card { width: min(360px, 90vw); padding: 16px; border-radius: 18px; background: #241a5c; box-shadow: 0 0 0 3px #0c0826, 0 8px 0 rgba(0,0,0,.35); color: #fff; font: 600 15px Rubik, sans-serif; }
+.tp-title { font: 400 22px 'Lilita One', sans-serif; color: #ffd23f; -webkit-text-stroke: 4px #0c0826; paint-order: stroke fill; margin-bottom: 10px; }
+.tp-row { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,.1); }
+.tp-row b { color: #7cf7ff; }
+.tp-btns { display: flex; gap: 8px; margin-top: 12px; }
+.tp-btns .btn { flex: 1; }
+.tp-msg { margin-top: 8px; min-height: 18px; color: #ffd23f; text-align: center; }
+.pb-list { max-height: 200px; overflow-y: auto; margin: 6px 0; }
+.pb-list p { color: #b8bce8; font-size: 13px; }
+.pb-btn { padding: 4px 12px; font-size: 13px; }
+.pb-add { display: flex; gap: 6px; margin-top: 6px; }
+.pb-add .input { flex: 1; }
+
+/* Room-owner controls (Players tab) */
+.igp:has(.igh-row) { grid-template-columns: 34px 38px minmax(0, 1fr) 130px 60px 60px 86px auto; }
+.igh-row { display: inline-flex; gap: 6px; justify-self: end; }
+.igh-b, .igh-sw { font: 400 12px 'Lilita One'; letter-spacing: .6px; padding: 4px 9px; border-radius: 8px; border: 2px solid #0c0826; cursor: pointer;
+  background: linear-gradient(#5b55a8, #3d3780); color: #fff; box-shadow: 0 2px 0 #0c0826; white-space: nowrap; }
+.igh-b:hover, .igh-sw:hover { filter: brightness(1.15); }
+.igh-b:active, .igh-sw:active { transform: translateY(2px); box-shadow: none; }
+.igh-b.kick { background: linear-gradient(#ff7a6a, #d8382a); }
+.igh-b.bad { background: linear-gradient(#a04a4a, #6e2a2a); }
+.igh-b.good { background: linear-gradient(#7be07a, #2f9a3a); }
+.igh-bar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 6px 4px 10px; }
+.igh-bar > span { font: 400 13px 'Lilita One'; letter-spacing: 1px; color: #ffd23f; margin-right: 4px; }
+.igh-sw.on b { color: #8dffb0; }
+.igh-sw.off { background: linear-gradient(#6e3a4a, #4a2232); }
+.igh-sw.off b { color: #ff8a7a; }
+
+/* Vehicles (game/vehicles.js): "E Drive Car" prompt and the driving panel. */
+#veh-hint { position: fixed; left: 50%; top: calc(50% + 58px); transform: translateX(-50%); z-index: 7; pointer-events: none;
+  font: 700 14px Rubik, sans-serif; color: #fff; text-shadow: 0 2px 0 #0c0826; opacity: 0; transition: opacity .12s; white-space: nowrap; }
+#veh-hint.on { opacity: 1; }
+#veh-hint kbd { display: inline-block; min-width: 22px; padding: 2px 6px; margin-right: 4px; border-radius: 6px; background: #ffd23f; color: #0c0826;
+  font: 800 13px Rubik, sans-serif; box-shadow: 0 3px 0 #b8860b, 0 0 0 2px #0c0826; text-shadow: none; }
+#veh-hud { position: fixed; right: 18px; bottom: 96px; z-index: 6; pointer-events: none; display: none; min-width: 150px; padding: 10px 14px 12px;
+  border-radius: 14px; background: rgba(12, 8, 38, .72); box-shadow: 0 4px 0 rgba(0, 0, 0, .35), inset 0 0 0 2px rgba(255, 255, 255, .12);
+  font: 700 13px Rubik, sans-serif; color: #fff; text-align: right; }
+#veh-hud.on { display: block; }
+#veh-hud .vh-name { font-size: 12px; opacity: .8; text-transform: uppercase; letter-spacing: .06em; }
+#veh-hud .vh-speed b { font: 900 34px Rubik, sans-serif; line-height: 1; }
+#veh-hud .vh-speed small { margin-left: 4px; opacity: .7; }
+#veh-hud .vh-bar { height: 8px; margin-top: 6px; border-radius: 4px; background: rgba(255, 255, 255, .15); overflow: hidden; }
+#veh-hud .vh-bar i { display: block; height: 100%; width: 100%; background: #5ee06a; transition: width .2s; }
+#veh-hud .vh-extra { margin-top: 6px; font-size: 12px; opacity: .9; }
+#veh-hud .vh-extra .warn { color: #ff6b6b; }
+@media (max-width: 600px) { #veh-hud { right: 10px; bottom: 120px; min-width: 120px; } }
+
+/* Players tab: rows open a profile card */
+.igp.click { cursor: pointer; }
+.igp.click:hover { border-color: rgba(255,210,63,.7); }
+.igp-tagno { font-style: normal; color: #b9b2ff; font-size: .78em; margin-left: 3px; -webkit-text-stroke: 3px #0c0826; }
+.igpc-wrap { position: absolute; inset: 0; z-index: 30; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; background: rgba(8,5,30,.62); border-radius: inherit; animation: pop-in .2s cubic-bezier(.3,1.5,.6,1); }
+.igpc-wrap .pcard { width: min(440px, 92%); max-height: 80%; overflow-y: auto; }
+.igpc-host { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px; width: min(440px, 92%); padding: 8px 10px; border-radius: 14px; background: rgba(12,8,38,.75); border: 2px solid rgba(255,107,90,.55); }
+.igpc-host span { font: 400 12px 'Lilita One'; letter-spacing: 1px; color: #ffb0a6; margin-right: 4px; }
+body.igm-open #keybar { display: none; }
+.igdock-keys > span.vc-chip.live { background: #e8343f; border-color: #fff; color: #fff; }
+.igdock-keys > span.vc-chip.deaf { opacity: .7; text-decoration: line-through; }
+#vc-talk { position: fixed; left: 14px; bottom: 74px; z-index: 30; display: flex; flex-direction: column; gap: 4px; pointer-events: none; }
+#vc-talk span { display: flex; align-items: center; gap: 6px; padding: 3px 10px 3px 7px; border-radius: 10px; background: rgba(14,10,46,.72); border: 2px solid #5bff7a; font: 600 13px Rubik; color: #fff; }
+#vc-talk i { width: 8px; height: 8px; border-radius: 50%; background: #5bff7a; box-shadow: 0 0 6px #5bff7a; }
+
+/* Full F3 screen (src/game/debugf3.js) */
+#coords.f3-full { font: 600 12.5px/1.45 Rubik, sans-serif; max-width: min(460px, 92vw); padding: 8px 12px; background: rgba(10, 8, 30, 0.72); }
+#coords.f3-full .f3-h { font: 400 15px 'Lilita One', sans-serif; color: #ffd23f; margin-bottom: 3px; }
+#coords.f3-full b { display: inline-block; min-width: 88px; color: #8ff7ff; font-weight: 700; }
+#coords.f3-full .f3-gap { height: 5px; }
+#coords.f3-full .f3-tip { margin-top: 4px; opacity: .55; font-size: 11px; }
+
+/* Shop cards you cannot pay for yet: tinted red with a red price. */
+.igc.poor { background: linear-gradient(180deg, #8a2f3a, #5a1c2a) !important; border-color: #ff6b5a !important; }
+.igc.poor .igc-foot { color: #ffb0a8; background: rgba(120, 20, 30, 0.6); }
+.igc.poor img, .igc.poor canvas { filter: saturate(0.7) brightness(0.85); }
+/* Level an unlocked item needed (gun and kit cards) */
+.igc .igc-lv { position: absolute; top: 6px; right: 7px; padding: 1px 6px; border-radius: 7px; background: rgba(12,8,38,.72); border: 2px solid rgba(255,255,255,.25); font: 400 11px 'Lilita One'; color: #ffe27a; letter-spacing: .5px; z-index: 2; }

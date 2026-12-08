@@ -1,0 +1,217 @@
+{
+  "id": "glowing_caves",
+  "name": "Glowing Caves",
+  "version": "1.0.0",
+  "author": "BlockParty",
+  "description": "Glowing crystal blocks, crystal lamps, glowshrooms and Glowgoo: a slow, glowing liquid that is safe to swim in.",
+  "blocks": [
+    {
+      "key": "glow_crystal",
+      "name": "Glow Crystal",
+      "texture": {
+        "colors": [
+          "#d8fff4",
+          "#5ef0c8",
+          "#1f9a8a",
+          "#0f4a52"
+        ],
+        "pattern": "crystal"
+      },
+      "light": 12,
+      "lightColor": "#7affd8",
+      "hardness": 1.2,
+      "tool": "pickaxe",
+      "drop": "glowing_caves:glow_shard"
+    },
+    {
+      "key": "crystal_bricks",
+      "name": "Crystal Bricks",
+      "texture": {
+        "colors": [
+          "#bfeaf0",
+          "#6ab8c8",
+          "#2a5a6e"
+        ],
+        "pattern": "bricks"
+      },
+      "hardness": 1.5,
+      "tool": "pickaxe"
+    },
+    {
+      "key": "crystal_lamp",
+      "name": "Crystal Lamp",
+      "light": 15,
+      "lightColor": "#bff8ff",
+      "hardness": 0.3,
+      "texture": {
+        "pixels": [
+          "kkkkkkkkkkkkkkkk",
+          "kaaaaaaaaaaaaaak",
+          "kabbbbbbbbbbbbak",
+          "kabccccccccccbak",
+          "kabcwwccccwwcbak",
+          "kabcwccccccwcbak",
+          "kabccccccccccbak",
+          "kabccccwwccccbak",
+          "kabccccwwccccbak",
+          "kabccccccccccbak",
+          "kabcwccccccwcbak",
+          "kabcwwccccwwcbak",
+          "kabccccccccccbak",
+          "kabbbbbbbbbbbbak",
+          "kaaaaaaaaaaaaaak",
+          "kkkkkkkkkkkkkkkk"
+        ],
+        "palette": {
+          "k": "#1f2a4a",
+          "a": "#3a5a8a",
+          "b": "#7ae8ff",
+          "c": "#c8fbff",
+          "w": "#ffffff"
+        }
+      }
+    },
+    {
+      "key": "glowshroom",
+      "name": "Glowshroom",
+      "cross": true,
+      "light": 8,
+      "lightColor": "#9affc8",
+      "hardness": 0,
+      "texture": {
+        "pixels": [
+          "................",
+          "................",
+          "....aaaaaaa.....",
+          "..aabbbbbbbaa...",
+          ".abbwbbbbbwbba..",
+          ".abbbbbbbbbbba..",
+          "abbbbbwbbbbbbba.",
+          "aaaaaaaaaaaaaaa.",
+          "......cc........",
+          "......cc........",
+          "......cc........",
+          ".....ccc........",
+          ".....cc.........",
+          ".....cc.........",
+          "....ccc.........",
+          "................"
+        ],
+        "palette": {
+          "a": "#2f9a7a",
+          "b": "#5effc0",
+          "w": "#e8fff4",
+          "c": "#d8f0e0"
+        }
+      }
+    },
+    {
+      "key": "glowgoo",
+      "name": "Glowgoo",
+      "light": 9,
+      "lightColor": "#8aff9a",
+      "texture": {
+        "colors": [
+          "#c8ff9a",
+          "#6ae85a",
+          "#2a9a3a"
+        ],
+        "pattern": "liquid"
+      },
+      "liquid": {
+        "spread": 3,
+        "speed": 30,
+        "damage": 0,
+        "burns": false,
+        "bucket": true
+      }
+    }
+  ],
+  "items": [
+    {
+      "key": "glow_shard",
+      "name": "Glow Shard",
+      "kind": "resource",
+      "sprite": "gem",
+      "color": "#5ef0c8",
+      "hint": "Craft 4 into a Glow Crystal"
+    },
+    {
+      "key": "glow_wand",
+      "name": "Glow Wand",
+      "kind": "resource",
+      "sprite": "stick",
+      "color": "#7affd8",
+      "stack": 1,
+      "hint": "Right-click for a shower of light (a script)"
+    },
+    {
+      "key": "goo_jelly",
+      "name": "Goo Jelly",
+      "kind": "food",
+      "sprite": "slice",
+      "color": "#8aff6a",
+      "food": 4,
+      "saturation": 3,
+      "effect": {
+        "name": "night",
+        "seconds": 60,
+        "level": 1
+      },
+      "hint": "Eat it to see in the dark"
+    }
+  ],
+  "recipes": [
+    {
+      "out": "glowing_caves:glow_crystal",
+      "shape": [
+        "GG",
+        "GG"
+      ],
+      "keys": {
+        "G": "glowing_caves:glow_shard"
+      }
+    },
+    {
+      "out": "glowing_caves:crystal_bricks",
+      "count": 4,
+      "shape": [
+        "CC",
+        "CC"
+      ],
+      "keys": {
+        "C": "glowing_caves:glow_crystal"
+      }
+    },
+    {
+      "out": "glowing_caves:crystal_lamp",
+      "shape": [
+        " G ",
+        "GCG",
+        " G "
+      ],
+      "keys": {
+        "G": "glowing_caves:glow_shard",
+        "C": "block:GLASS"
+      }
+    },
+    {
+      "out": "glowing_caves:glow_wand",
+      "bag": [
+        [
+          "stick",
+          1
+        ],
+        [
+          "glowing_caves:glow_shard",
+          2
+        ]
+      ]
+    }
+  ],
+  "smelting": {
+    "glowing_caves:glow_crystal": "glowing_caves:goo_jelly"
+  },
+  "mobs": [],
+  "script": "// Glowing Caves: a little light show.\n// Right-click with the Glow Wand.\nonUse('glowing_caves:glow_wand', (p) => {\n  burst(p.x, p.y + 1.5, p.z, '#7affd8', 40);\n  sound('ding', p.x, p.y, p.z);\n  p.actionbar('The wand glows', 1.5);\n});\n\n// Breaking a crystal sparkles.\nonBreak('glowing_caves:glow_crystal', (p, x, y, z) => {\n  burst(x + 0.5, y + 0.5, z + 0.5, '#5ef0c8', 24);\n  vars.crystals = (vars.crystals || 0) + 1;\n  if (vars.crystals % 10 === 0) msg(p.name + ' has broken ' + vars.crystals + ' crystals');\n});\n"
+}

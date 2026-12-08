@@ -1,0 +1,17 @@
+# Notes, plans and reference screenshots from other games (not our art)
+/ignored/
+
+# Junk
+.DS_Store
+__pycache__/
+*.pyc
+
+# Secrets: never commit keys or passwords (API keys, tokens)
+.env
+.env.*
+*.secret
+*.secret.*
+*.local.js
+.dev.vars
+secrets/
+node_modules/

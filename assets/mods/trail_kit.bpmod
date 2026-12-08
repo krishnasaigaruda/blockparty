@@ -1,0 +1,191 @@
+{
+  "id": "trail_kit",
+  "name": "Trail Kit",
+  "version": "1.0.0",
+  "author": "BlockParty",
+  "description": "Flint tools, a hunting knife, pebbles to throw, trail food and recipes for all of it.",
+  "blocks": [
+    {
+      "key": "packed_path",
+      "name": "Packed Trail",
+      "texture": {
+        "colors": [
+          "#d8b880",
+          "#a8845a",
+          "#6a5030"
+        ],
+        "pattern": "stone"
+      },
+      "top": {
+        "colors": [
+          "#e0c890",
+          "#b8945a"
+        ],
+        "pattern": "noise"
+      },
+      "hardness": 0.8,
+      "tool": "shovel"
+    }
+  ],
+  "items": [
+    {
+      "key": "flint_knife",
+      "name": "Flint Knife",
+      "kind": "sword",
+      "color": "#5a5c6a",
+      "damage": 5,
+      "knockback": 0.5,
+      "tier": 1
+    },
+    {
+      "key": "flint_pickaxe",
+      "name": "Flint Pickaxe",
+      "kind": "pickaxe",
+      "color": "#6a6c7a",
+      "tier": 1,
+      "speed": 6
+    },
+    {
+      "key": "pebble",
+      "name": "Pebble",
+      "kind": "throw",
+      "throw": "snowball",
+      "sprite": "pearl",
+      "color": "#9a9aa8",
+      "stack": 16,
+      "hint": "Right-click to throw"
+    },
+    {
+      "key": "raw_jerky",
+      "name": "Raw Jerky",
+      "kind": "food",
+      "sprite": "steak",
+      "color": "#b8452e",
+      "food": 2,
+      "saturation": 1
+    },
+    {
+      "key": "jerky",
+      "name": "Trail Jerky",
+      "kind": "food",
+      "sprite": "steak",
+      "color": "#7a3a1a",
+      "food": 7,
+      "saturation": 9
+    },
+    {
+      "key": "trail_mix",
+      "name": "Trail Mix",
+      "kind": "food",
+      "food": 5,
+      "saturation": 4,
+      "effect": {
+        "name": "speed",
+        "seconds": 30,
+        "level": 1
+      },
+      "pixels": [
+        "................",
+        "................",
+        "....aaaaaaaa....",
+        "...abbbbbbbba...",
+        "..abcbdbbcbdba..",
+        "..abbbbcbbbbba..",
+        "..abdbcbbdbcba..",
+        "..abbbbbbbbbba..",
+        "..abcbbdbcbbba..",
+        "..abbbcbbbbdba..",
+        "...abbbbbbbba...",
+        "....aaaaaaaa....",
+        "................",
+        "................",
+        "................",
+        "................"
+      ],
+      "palette": {
+        "a": "#8a5a2a",
+        "b": "#e8c890",
+        "c": "#6a3a1a",
+        "d": "#ff5a5a"
+      }
+    }
+  ],
+  "recipes": [
+    {
+      "out": "trail_kit:flint_knife",
+      "shape": [
+        "F",
+        "S"
+      ],
+      "keys": {
+        "F": "flint",
+        "S": "stick"
+      }
+    },
+    {
+      "out": "trail_kit:flint_pickaxe",
+      "shape": [
+        "FFF",
+        " S ",
+        " S "
+      ],
+      "keys": {
+        "F": "flint",
+        "S": "stick"
+      }
+    },
+    {
+      "out": "trail_kit:pebble",
+      "count": 4,
+      "bag": [
+        [
+          "block:COBBLE",
+          1
+        ]
+      ]
+    },
+    {
+      "out": "trail_kit:raw_jerky",
+      "count": 2,
+      "bag": [
+        [
+          "raw_meat",
+          1
+        ]
+      ]
+    },
+    {
+      "out": "trail_kit:trail_mix",
+      "count": 2,
+      "bag": [
+        [
+          "berries",
+          1
+        ],
+        [
+          "wheat_seeds",
+          1
+        ],
+        [
+          "apple",
+          1
+        ]
+      ]
+    },
+    {
+      "out": "trail_kit:packed_path",
+      "count": 4,
+      "shape": [
+        "DD",
+        "DD"
+      ],
+      "keys": {
+        "D": "block:LOAM"
+      }
+    }
+  ],
+  "smelting": {
+    "trail_kit:raw_jerky": "trail_kit:jerky"
+  },
+  "mobs": []
+}

@@ -1,0 +1,120 @@
+# Core menus and HUD (the original table)
+PLAY || JUGAR || JOUER || JOGAR || SPIELEN || खेलें
+SHOP || TIENDA || BOUTIQUE || LOJA || SHOP || दुकान
+PETS || MASCOTAS || ANIMAUX || PETS || HAUSTIERE || पालतू
+WARDROBE || ARMARIO || GARDE-ROBE || GUARDA-ROUPA || GARDEROBE || अलमारी
+Wardrobe || Armario || Garde-robe || Guarda-roupa || Garderobe || अलमारी
+CUSTOM GAMES || JUEGOS PERSONALIZADOS || JEUX PERSO || JOGOS PERSONALIZADOS || EIGENE SPIELE || कस्टम गेम्स
+Custom Games || Juegos personalizados || Jeux perso || Jogos personalizados || Eigene Spiele || कस्टम गेम्स
+Play or make your own || Juega o crea el tuyo || Joue ou crée le tien || Jogue ou crie o seu || Spiele oder baue deins || खेलें या अपना बनाएं
+DAILY REWARD || PREMIO DIARIO || RÉCOMPENSE DU JOUR || PRÊMIO DIÁRIO || TAGESBELOHNUNG || रोज़ का इनाम
+FEATURED || DESTACADO || À LA UNE || DESTAQUE || EMPFOHLEN || खास
+EVENTS || EVENTOS || ÉVÉNEMENTS || EVENTOS || EVENTS || इवेंट
+DOCS || GUÍAS || GUIDES || GUIAS || GUIDES || गाइड
+MODS || MODS || MODS || MODS || MODS || मॉड
+NEWS || NOTICIAS || ACTUS || NOTÍCIAS || NEWS || समाचार
+RULES || REGLAS || RÈGLES || REGRAS || REGELN || नियम
+YOUR NAME || TU NOMBRE || TON NOM || SEU NOME || DEIN NAME || आपका नाम
+PROFILE || PERFIL || PROFIL || PERFIL || PROFIL || प्रोफ़ाइल
+Drag to spin your character || Arrastra para girar a tu personaje || Glisse pour tourner ton perso || Arraste para girar seu personagem || Ziehen, um die Figur zu drehen || घुमाने के लिए खींचें
+Pick a Game || Elige un juego || Choisis un jeu || Escolha um jogo || Wähle ein Spiel || गेम चुनें
+Saved world || Mundo guardado || Monde sauvegardé || Mundo salvo || Gespeicherte Welt || सेव की हुई दुनिया
+Made by players || Hecho por jugadores || Créé par les joueurs || Feito por jogadores || Von Spielern gemacht || खिलाड़ियों द्वारा
+Skins || Aspectos || Skins || Skins || Skins || स्किन
+Hats || Sombreros || Chapeaux || Chapéus || Hüte || टोपी
+Glasses || Gafas || Lunettes || Óculos || Brillen || चश्मे
+Back || Espalda || Dos || Costas || Rücken || पीठ
+Shoulders || Hombros || Épaules || Ombros || Schultern || कंधे
+Hands || Manos || Mains || Mãos || Hände || हाथ
+Boots || Botas || Bottes || Botas || Stiefel || जूते
+Capes || Capas || Capes || Capas || Umhänge || केप
+Trails || Estelas || Traînées || Rastros || Spuren || ट्रेल
+Zombie Skins || Aspectos zombi || Skins zombie || Skins zumbi || Zombie-Skins || ज़ॉम्बी स्किन
+EQUIPPED || EQUIPADO || ÉQUIPÉ || EQUIPADO || AUSGERÜSTET || पहना हुआ
+Tap an item to try it on || Toca un objeto para probarlo || Touche un objet pour l'essayer || Toque num item para provar || Tippe ein Teil an zum Anprobieren || पहनकर देखने के लिए टैप करें
+Body || Cuerpo || Corps || Corpo || Körper || शरीर
+Face || Cara || Visage || Rosto || Gesicht || चेहरा
+Hair || Pelo || Cheveux || Cabelo || Haare || बाल
+Top || Arriba || Haut || Parte de cima || Oberteil || ऊपर
+Bottom || Abajo || Bas || Parte de baixo || Unterteil || नीचे
+Shoes || Zapatos || Chaussures || Sapatos || Schuhe || जूते
+Extras || Extras || Extras || Extras || Extras || अतिरिक्त
+Accessories || Accesorios || Accessoires || Acessórios || Zubehör || सामान
+Skin tone || Tono de piel || Teint || Tom de pele || Hautton || त्वचा का रंग
+Favorite color (your shirt) || Color favorito (tu camiseta) || Couleur préférée (ton t-shirt) || Cor favorita (sua camisa) || Lieblingsfarbe (dein Shirt) || पसंदीदा रंग (आपकी शर्ट)
+Random || Aleatorio || Aléatoire || Aleatório || Zufall || रैंडम
+Shuffle Body || Mezclar cuerpo || Mélanger le corps || Misturar corpo || Körper mischen || शरीर बदलें
+Reset || Restablecer || Réinitialiser || Redefinir || Zurücksetzen || रीसेट
+Settings || Ajustes || Paramètres || Configurações || Einstellungen || सेटिंग्स
+Mouse sensitivity || Sensibilidad del ratón || Sensibilité de la souris || Sensibilidade do mouse || Mausempfindlichkeit || माउस संवेदनशीलता
+Field of view || Campo de visión || Champ de vision || Campo de visão || Sichtfeld || दृश्य क्षेत्र
+Sound volume || Volumen de sonido || Volume des sons || Volume do som || Lautstärke || आवाज़
+Music volume || Volumen de música || Volume de la musique || Volume da música || Musiklautstärke || संगीत की आवाज़
+View bobbing || Balanceo de cámara || Balancement de la vue || Balanço da câmera || Kamerawackeln || कैमरा हिलना
+Language || Idioma || Langue || Idioma || Sprache || भाषा
+Done || Listo || OK || Pronto || Fertig || हो गया
+Click to play || Haz clic para jugar || Clique pour jouer || Clique para jogar || Klicken zum Spielen || खेलने के लिए क्लिक करें
+Esc for menu || Esc para el menú || Échap pour le menu || Esc para o menu || Esc für Menü || मेनू के लिए Esc
+Shop || Tienda || Boutique || Loja || Shop || दुकान
+Emotes || Gestos || Emotes || Emotes || Emotes || इमोट
+Players || Jugadores || Joueurs || Jogadores || Spieler || खिलाड़ी
+Building the world… || Construyendo el mundo… || Construction du monde… || Construindo o mundo… || Welt wird gebaut… || दुनिया बन रही है…
+RELOADING || RECARGANDO || RECHARGE || RECARREGANDO || NACHLADEN || रीलोड
+YOU DIED! || ¡HAS MUERTO! || TU ES MORT ! || VOCÊ MORREU! || DU BIST GESTORBEN! || आप मर गए!
+RED || ROJO || ROUGE || VERMELHO || ROT || लाल
+BLUE || AZUL || BLEU || AZUL || BLAU || नीला
+RED TEAM || EQUIPO ROJO || ÉQUIPE ROUGE || TIME VERMELHO || TEAM ROT || लाल टीम
+YOU ARE RED || ERES ROJO || TU ES ROUGE || VOCÊ É VERMELHO || DU BIST ROT || आप लाल हैं
+YOU ARE BLUE || ERES AZUL || TU ES BLEU || VOCÊ É AZUL || DU BIST BLAU || आप नीले हैं
+Kit || Kit || Kit || Kit || Kit || किट
+Next life || Próxima vida || Vie suivante || Próxima vida || Nächstes Leben || अगला जीवन
+Goal || Meta || Objectif || Meta || Ziel || लक्ष्य
+Map || Mapa || Carte || Mapa || Karte || नक्शा
+Role || Rol || Rôle || Papel || Rolle || भूमिका
+Survivor || Superviviente || Survivant || Sobrevivente || Überlebender || सर्वाइवर
+Zombie || Zombi || Zombie || Zumbi || Zombie || ज़ॉम्बी
+Eliminations || Eliminaciones || Éliminations || Eliminações || Eliminierungen || एलिमिनेशन
+BATTLE STARTS IN || LA BATALLA EMPIEZA EN || LA BATAILLE COMMENCE DANS || A BATALHA COMEÇA EM || KAMPF BEGINNT IN || लड़ाई शुरू होगी
+INFECTION STARTS IN || LA INFECCIÓN EMPIEZA EN || L'INFECTION COMMENCE DANS || A INFECÇÃO COMEÇA EM || INFEKTION BEGINNT IN || संक्रमण शुरू होगा
+Left-click to shoot · Right-click to aim · R to reload || Clic izq. disparar · Clic der. apuntar · R recargar || Clic gauche tirer · Clic droit viser · R recharger || Clique esq. atirar · Clique dir. mirar · R recarregar || Linksklick schießen · Rechtsklick zielen · R nachladen || लेफ्ट-क्लिक गोली · राइट-क्लिक निशाना · R रीलोड
+Hide and arm up! The infection starts in 20 seconds || ¡Escóndete y ármate! La infección empieza en 20 segundos || Cache-toi et arme-toi ! L'infection commence dans 20 secondes || Esconda-se e se arme! A infecção começa em 20 segundos || Versteck dich und rüste dich! Die Infektion beginnt in 20 Sekunden || छिपो और हथियार लो! संक्रमण 20 सेकंड में शुरू होगा
+Press || Pulsa || Appuie sur || Aperte || Drücke || दबाएं
+to pick your gun and zombie class || para elegir tu arma y clase zombi || pour choisir ton arme et ta classe zombie || para escolher sua arma e classe zumbi || um Waffe und Zombieklasse zu wählen || बंदूक और ज़ॉम्बी क्लास चुनने के लिए
+ANOTHER ROOM || OTRA SALA || AUTRE SALON || OUTRA SALA || ANDERER RAUM || दूसरा कमरा
+LEAVE || SALIR || QUITTER || SAIR || VERLASSEN || छोड़ें
+FRIENDS || AMIGOS || AMIS || AMIGOS || FREUNDE || दोस्त
+RESUME || CONTINUAR || REPRENDRE || CONTINUAR || WEITER || जारी रखें
+SHOOT || DISPARAR || TIRER || ATIRAR || SCHIESSEN || गोली
+AIM || APUNTAR || VISER || MIRAR || ZIELEN || निशाना
+MOVE || MOVER || BOUGER || MOVER || BEWEGEN || चलें
+JUMP || SALTAR || SAUTER || PULAR || SPRINGEN || कूदें
+CROUCH || AGACHARSE || S'ACCROUPIR || AGACHAR || DUCKEN || झुकें
+BAG || MOCHILA || SAC || MOCHILA || TASCHE || बैग
+CHAT || CHAT || CHAT || CHAT || CHAT || चैट
+RELOAD || RECARGAR || RECHARGER || RECARREGAR || NACHLADEN || रीलोड
+EMOTES || GESTOS || EMOTES || EMOTES || EMOTES || इमोट
+CAMERA || CÁMARA || CAMÉRA || CÂMERA || KAMERA || कैमरा
+PLAYERS || JUGADORES || JOUEURS || JOGADORES || SPIELER || खिलाड़ी
+SPRINT || CORRER || SPRINT || CORRER || SPRINTEN || दौड़ें
+TALK || HABLAR || PARLER || FALAR || SPRECHEN || बोलें
+MIC ON || MIC ACTIVO || MICRO ON || MIC LIGADO || MIKRO AN || माइक चालू
+Play in full screen? || ¿Jugar en pantalla completa? || Jouer en plein écran ? || Jogar em tela cheia? || Im Vollbild spielen? || फुल स्क्रीन में खेलें?
+FULL SCREEN || PANTALLA COMPLETA || PLEIN ÉCRAN || TELA CHEIA || VOLLBILD || फुल स्क्रीन
+NOT NOW || AHORA NO || PAS MAINTENANT || AGORA NÃO || NICHT JETZT || अभी नहीं
+Don't ask again || No volver a preguntar || Ne plus demander || Não perguntar de novo || Nicht mehr fragen || फिर न पूछें
+Game Rules || Reglas del juego || Règles du jeu || Regras do jogo || Spielregeln || खेल के नियम
+News || Noticias || Actus || Notícias || News || समाचार
+Contact us || Contáctanos || Nous contacter || Fale conosco || Kontakt || संपर्क करें
+CLOSE || CERRAR || FERMER || FECHAR || SCHLIESSEN || बंद करें
+Bed Wars || Guerra de Camas || Guerre des Lits || Guerra de Camas || Bettkrieg || बेड वॉर्स
+Capture the Flag || Captura la Bandera || Capture du Drapeau || Capture a Bandeira || Flaggenjagd || झंडा पकड़ो
+Hide & Seek || Escondite || Cache-cache || Esconde-esconde || Verstecken || छुपन-छुपाई
+Infection || Infección || Infection || Infecção || Infektion || संक्रमण
+Survival World || Mundo de Supervivencia || Monde Survie || Mundo Sobrevivência || Überlebenswelt || सर्वाइवल दुनिया
+Creative || Creativo || Créatif || Criativo || Kreativ || क्रिएटिव
+Up to {n} players || Hasta {n} jugadores || Jusqu'à {n} joueurs || Até {n} jogadores || Bis zu {n} Spieler || {n} खिलाड़ी तक
+{n} days left || Quedan {n} días || Plus que {n} jours || Faltam {n} dias || Noch {n} Tage || {n} दिन बाकी
+1 day left || Queda 1 día || Plus que 1 jour || Falta 1 dia || Noch 1 Tag || 1 दिन बाकी
+Day {n} || Día {n} || Jour {n} || Dia {n} || Tag {n} || दिन {n}
+{n} playing || {n} jugando || {n} en jeu || {n} jogando || {n} spielen || {n} खेल रहे
+{n} kills || {n} bajas || {n} éliminations || {n} abates || {n} Kills || {n} किल

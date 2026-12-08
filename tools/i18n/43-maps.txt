@@ -1,0 +1,54 @@
+# Map and course names (UPPERCASE forms come for free)
+Ashford Blocks || Bloques de Ashford || Quartier d'Ashford || Quarteirões de Ashford || Ashford-Blocks || एशफ़ोर्ड ब्लॉक्स
+Brickwater Town || Pueblo Agualadrillo || Bourg Briquedeau || Vila Água-Tijolo || Ziegelwasser || ब्रिकवॉटर टाउन
+Checker Hills || Colinas a Cuadros || Collines Damier || Colinas Xadrez || Karohügel || चेकर पहाड़ियाँ
+Cloud Isles || Islas Nube || Îles des Nuages || Ilhas das Nuvens || Wolkeninseln || बादल द्वीप
+Copperfall Canyon || Cañón Cobrecaído || Canyon de Cuivre || Cânion do Cobre || Kupferfall-Schlucht || ताँबा घाटी
+Coral Lagoon || Laguna de Coral || Lagon de Corail || Lagoa de Coral || Korallenlagune || मूँगा लैगून
+Corsair Cove || Cala del Corsario || Crique du Corsaire || Enseada do Corsário || Korsarenbucht || समुद्री डाकू खाड़ी
+Cove || Cala || Crique || Enseada || Bucht || खाड़ी
+Crane Yard || Patio de Grúas || Chantier des Grues || Pátio dos Guindastes || Kranhof || क्रेन यार्ड
+Dune || Duna || Dune || Duna || Düne || टीला
+Dunespire Ruins || Ruinas de Dunaguja || Ruines de Dunaflèche || Ruínas da Duna || Dünenturm-Ruinen || टीला मीनार खंडहर
+Eightfold Reach || Alcance Óctuple || Étendue Octuple || Alcance Óctuplo || Achtfache Weite || आठ गुना विस्तार
+Ember || Brasa || Braise || Brasa || Glut || अंगारा
+Frost || Escarcha || Givre || Gelo || Frost || पाला
+Frostbite Run || Carrera Escarcha || Course Givrée || Corrida Congelante || Frostbiss-Lauf || बर्फ़ीली दौड़
+Frostholm Village || Aldea de Frostholm || Village de Frostholm || Vila de Frostholm || Dorf Frostholm || फ़्रॉस्टहोम गाँव
+Grove || Arboleda || Bosquet || Bosque || Hain || कुंज
+Helix Labs || Laboratorios Hélice || Labos Hélix || Laboratórios Hélice || Helix-Labore || हेलिक्स लैब्स
+Hollow Avenue || Avenida Hueca || Avenue Creuse || Avenida Oca || Hohle Allee || खोखला मार्ग
+Lantern Ring || Anillo de Faroles || Anneau des Lanternes || Anel de Lanternas || Laternenring || लालटेन घेरा
+Linden Street Station || Estación de Calle Linden || Station rue Linden || Estação Rua Linden || Bahnhof Lindenstraße || लिंडन स्ट्रीट स्टेशन
+Mossgate Quarter || Barrio Puertamusgo || Quartier Portemousse || Bairro Portão-Musgo || Moostor-Viertel || मॉसगेट मोहल्ला
+Neon Heights || Alturas Neón || Hauteurs Néon || Alturas Neon || Neonhöhen || नियॉन हाइट्स
+Neon Rush || Carrera Neón || Course Néon || Corrida Neon || Neonrausch || नियॉन रश
+Neon || Neón || Néon || Neon || Neon || नियॉन
+Rimewater Harbour || Puerto Aguaescarcha || Port Eaugivre || Porto Água-Gelada || Raureif-Hafen || राइमवॉटर बंदरगाह
+Saltmarsh Harbour || Puerto Marisma || Port des Marais || Porto do Mangue || Salzmarsch-Hafen || साल्टमार्श बंदरगाह
+Sky Spiral || Espiral Celeste || Spirale Céleste || Espiral Celeste || Himmelsspirale || आसमानी घुमाव
+Skyhearth Isles || Islas Hogarceleste || Îles Cœur-du-Ciel || Ilhas Lar-Celeste || Himmelsherd-Inseln || स्काईहर्थ द्वीप
+Sunkeep Fort || Fuerte Torresol || Fort Gardesoleil || Forte Guarda-Sol || Sonnenburg || सनकीप क़िला
+Sunreef Boardwalk || Paseo Arrecife Solar || Promenade du Récif || Calçadão Recife-Sol || Sonnenriff-Promenade || सनरीफ़ बोर्डवॉक
+Sunstone Sanctum || Santuario Piedrasol || Sanctuaire Pierresoleil || Santuário Pedra-Sol || Sonnenstein-Heiligtum || सूर्य पत्थर मंदिर
+Twin Crowns || Coronas Gemelas || Couronnes Jumelles || Coroas Gêmeas || Zwillingskronen || जुड़वाँ ताज
+Twinspire Rift || Grieta Agujagemela || Faille des Flèches || Fenda das Torres || Zwillingsturm-Riss || जुड़वाँ मीनार दरार
+Vinewood Temples || Templos de Vidbosque || Temples de Bois-Vigne || Templos da Videira || Rankenwald-Tempel || बेल वन मंदिर
+Sunbaked Canyon || Cañón Soleado || Canyon Brûlé || Cânion Ensolarado || Sonnenschlucht || धूप वाली घाटी
+Hollow || Hueco || Creux || Oco || Senke || खोखला
+HEAL ALL || CURAR A TODOS || TOUT SOIGNER || CURAR TODOS || ALLE HEILEN || सबको ठीक करें
+CLEAR MOBS || QUITAR CRIATURAS || RETIRER LES CRÉATURES || REMOVER CRIATURAS || MOBS ENTFERNEN || जीव हटाएँ
+right-click || clic derecho || clic droit || clique direito || Rechtsklick || राइट-क्लिक
+Right-click to place · Shift to sneak at edges || Clic derecho para colocar · Shift para agacharte en los bordes || Clic droit pour poser · Maj pour t'accroupir au bord || Clique direito para colocar · Shift para agachar nas beiradas || Rechtsklick zum Setzen · Shift zum Schleichen an Kanten || रखने के लिए राइट-क्लिक · किनारों पर झुकने के लिए Shift
+{t} x{n} x{n2} || {t} x{n} x{n2} || {t} x{n} x{n2} || {t} x{n} x{n2} || {t} x{n} x{n2} || {t} x{n} x{n2}
+Potion of Slowness || Poción de lentitud || Potion de lenteur || Poção de lentidão || Trank der Langsamkeit || धीमेपन की दवा
+Potion of Poison || Poción de veneno || Potion de poison || Poção de veneno || Gifttrank || ज़हर की दवा
+Potion of Strength || Poción de fuerza || Potion de force || Poção de força || Stärketrank || ताक़त दवा
+Potion of Regeneration || Poción de regeneración || Potion de régénération || Poção de regeneração || Regenerationstrank || पुनर्जीवन दवा
+Potion of Fire Resistance || Poción de resistencia al fuego || Potion de résistance au feu || Poção de resistência ao fogo || Feuerschutztrank || आग प्रतिरोध दवा
+Potion of Night Vision || Poción de visión nocturna || Potion de vision nocturne || Poção de visão noturna || Nachtsichttrank || रात्रि दृष्टि दवा
+{t} ({n}s) || {t} ({n} s) || {t} ({n} s) || {t} ({n} s) || {t} ({n} s) || {t} ({n} से.)
+{t} ({n}m) || {t} ({n} min) || {t} ({n} min) || {t} ({n} min) || {t} ({n} Min.) || {t} ({n} मि.)
+Speed II Potion || Poción de velocidad II || Potion de vitesse II || Poção de velocidade II || Tempotrank II || गति II दवा
+Jump V Potion || Poción de salto V || Potion de saut V || Poção de salto V || Sprungtrank V || छलांग V दवा
+Invisibility Potion || Poción de invisibilidad || Potion d'invisibilité || Poção de invisibilidade || Unsichtbarkeitstrank || अदृश्यता दवा

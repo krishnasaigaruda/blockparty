@@ -1,0 +1,580 @@
+# Survival, One Block, Sky Block, Creative, Custom, vehicles, mobs
+SURVIVAL || SUPERVIVENCIA || SURVIE || SOBREVIVÊNCIA || ÜBERLEBEN || सर्वाइवल
+SURVIVAL WORLD || MUNDO DE SUPERVIVENCIA || MONDE SURVIE || MUNDO SOBREVIVÊNCIA || ÜBERLEBENSWELT || सर्वाइवल दुनिया
+Punch a tree to begin · monsters come out at night || Golpea un árbol para empezar · los monstruos salen de noche || Frappe un arbre pour commencer · les monstres sortent la nuit || Soque uma árvore para começar · monstros saem à noite || Schlag einen Baum, um zu beginnen · nachts kommen Monster || शुरू करने के लिए पेड़ पर मुक्का मारो · रात में राक्षस निकलते हैं
+Hold left-click on a tree to collect || Mantén clic izquierdo en un árbol para recoger || Maintiens clic gauche sur un arbre pour récolter des || Segure clique esquerdo numa árvore para coletar || Halte Linksklick auf einen Baum, um zu sammeln: || इकट्ठा करने के लिए पेड़ पर लेफ्ट-क्लिक दबाए रखें
+logs || troncos || bûches || troncos || Stämme || लट्ठे
+Night is here: monsters spawn in the dark. Light it up or build walls. || Ya es de noche: los monstruos aparecen en la oscuridad. Ilumina o construye muros. || La nuit tombe : les monstres apparaissent dans le noir. Éclaire ou construis des murs. || Anoiteceu: monstros surgem no escuro. Ilumine ou construa paredes. || Es ist Nacht: Monster erscheinen im Dunkeln. Mach Licht oder bau Mauern. || रात हो गई: अँधेरे में राक्षस आते हैं। रोशनी करो या दीवारें बनाओ।
+Mine stone (hold left-click) for a || Mina piedra (mantén clic izquierdo) para un || Mine de la pierre (maintiens clic gauche) pour une || Minere pedra (segure clique esquerdo) para uma || Bau Stein ab (Linksklick halten) für eine || पत्थर खोदो (लेफ्ट-क्लिक दबाए रखो) ताकि बने
+; coal ore + sticks make || ; mena de carbón + palos hacen || ; minerai de charbon + bâtons donnent des || ; minério de carvão + gravetos fazem || ; Kohleerz + Stöcke ergeben || ; कोयला अयस्क + डंडियाँ बनाते हैं
+Torches || Antorchas || Torches || Tochas || Fackeln || मशालें
+Place the table (right-click) and use it to craft a || Coloca la mesa (clic derecho) y úsala para fabricar un || Pose l'établi (clic droit) et utilise-le pour fabriquer une || Coloque a bancada (clique direito) e use para criar uma || Stell die Werkbank auf (Rechtsklick) und stell damit her: || टेबल रखो (राइट-क्लिक) और उससे बनाओ
+: turn logs into planks, then make a || : convierte troncos en tablones y luego haz una || : transforme les bûches en planches, puis fabrique un || : transforme troncos em tábuas e depois faça uma || : mach aus Stämmen Bretter, dann baue eine || : लट्ठों से तख़्ते बनाओ, फिर बनाओ
+Welcome back || Bienvenido de nuevo || Bon retour || Bem-vindo de volta || Willkommen zurück || फिर से स्वागत है
+WELCOME BACK || BIENVENIDO DE NUEVO || BON RETOUR || BEM-VINDO DE VOLTA || WILLKOMMEN ZURÜCK || फिर से स्वागत है
+Day {n} · your world was saved || Día {n} · tu mundo se guardó || Jour {n} · ton monde a été sauvegardé || Dia {n} · seu mundo foi salvo || Tag {n} · deine Welt wurde gespeichert || दिन {n} · आपकी दुनिया सेव थी
+The sun is setting · monsters spawn in the dark · light torches or build a shelter || El sol se pone · los monstruos aparecen en la oscuridad · enciende antorchas o construye un refugio || Le soleil se couche · les monstres apparaissent dans le noir · allume des torches ou construis un abri || O sol está se pondo · monstros surgem no escuro · acenda tochas ou construa um abrigo || Die Sonne geht unter · Monster erscheinen im Dunkeln · zünde Fackeln an oder bau einen Unterschlupf || सूरज ढल रहा है · अँधेरे में राक्षस आते हैं · मशालें जलाओ या आश्रय बनाओ
+Night falls || Cae la noche || La nuit tombe || A noite cai || Die Nacht bricht herein || रात हो गई
+· the monsters under the sky start to burn || · los monstruos bajo el cielo empiezan a arder || · les monstres à l'air libre commencent à brûler || · os monstros sob o céu começam a queimar || · Monster unter freiem Himmel fangen an zu brennen || · खुले आसमान के नीचे राक्षस जलने लगते हैं
+{n} Day || Día {n} || Jour {n} || Dia {n} || Tag {n} || दिन {n}
+Where || Dónde || Où || Onde || Wo || कहाँ
+Monsters slain || Monstruos abatidos || Monstres tués || Monstros abatidos || Erlegte Monster || मारे गए राक्षस
+Welcome to the survival world. Everyone here shares it · || Bienvenido al mundo de supervivencia. Todos aquí lo comparten · || Bienvenue dans le monde survie. Tout le monde ici le partage · || Bem-vindo ao mundo sobrevivência. Todos aqui o compartilham · || Willkommen in der Überlebenswelt. Alle hier teilen sie · || सर्वाइवल दुनिया में स्वागत। यहाँ सब इसे साझा करते हैं ·
+to craft || para fabricar || pour fabriquer || para criar || zum Herstellen || बनाने के लिए
+Stand next to a || Ponte junto a un || Tiens-toi près d'un || Fique perto de um || Stell dich neben || पास खड़े हों
+for that || para eso || pour ça || para isso || dafür || उसके लिए
+to make this || para hacer esto || pour fabriquer ça || para fazer isso || um das herzustellen || यह बनाने के लिए
+Your bedroll was missing, so you woke up at the world spawn || Tu saco de dormir no estaba, así que despertaste en el inicio del mundo || Ton sac de couchage avait disparu, tu t'es réveillé au point de départ || Seu saco de dormir sumiu, então você acordou no spawn do mundo || Dein Schlafsack fehlte, also bist du am Weltspawn aufgewacht || आपका बिस्तर नहीं था, इसलिए आप दुनिया के स्पॉन पर जागे
+Respawn point set · you will wake up here || Punto de reaparición fijado · despertarás aquí || Point de réapparition défini · tu te réveilleras ici || Ponto de renascimento definido · você vai acordar aqui || Respawnpunkt gesetzt · du wachst hier auf || वापसी का स्थान तय · आप यहीं जागेंगे
+This is your respawn point || Este es tu punto de reaparición || C'est ton point de réapparition || Este é seu ponto de renascimento || Das ist dein Respawnpunkt || यह आपका वापसी स्थान है
+Respawn point set · you can only sleep at night || Punto de reaparición fijado · solo puedes dormir de noche || Point de réapparition défini · tu ne peux dormir que la nuit || Ponto de renascimento definido · só dá para dormir à noite || Respawnpunkt gesetzt · schlafen geht nur nachts || वापसी स्थान तय · सोना सिर्फ़ रात में
+You can only sleep at night || Solo puedes dormir de noche || Tu ne peux dormir que la nuit || Só dá para dormir à noite || Schlafen geht nur nachts || सिर्फ़ रात में सो सकते हैं
+You may not rest now, there are monsters nearby || No puedes descansar ahora, hay monstruos cerca || Tu ne peux pas te reposer, il y a des monstres à côté || Você não pode descansar agora, há monstros por perto || Du kannst jetzt nicht ruhen, Monster sind in der Nähe || अभी आराम नहीं कर सकते, पास में राक्षस हैं
+Zzz || Zzz || Zzz || Zzz || Zzz || ज़्ज़्ज़
+Sleeping through the night... || Durmiendo toda la noche... || Tu dors jusqu'au matin... || Dormindo a noite toda... || Du schläfst die Nacht durch... || रात भर सो रहे हैं...
+players are in bed · everyone must sleep to skip the night || jugadores en la cama · todos deben dormir para saltar la noche || joueurs au lit · tout le monde doit dormir pour passer la nuit || jogadores na cama · todos precisam dormir para pular a noite || Spieler im Bett · alle müssen schlafen, um die Nacht zu überspringen || खिलाड़ी बिस्तर में · रात छोड़ने के लिए सबको सोना होगा
+Good morning || Buenos días || Bonjour || Bom dia || Guten Morgen || सुप्रभात
+Dawn || Amanecer || Aube || Amanhecer || Morgengrauen || भोर
+Dusk || Anochecer || Crépuscule || Anoitecer || Abenddämmerung || शाम
+You need || Necesitas || Il te faut || Você precisa de || Du brauchst || आपको चाहिए
+(stick + flint at a table) || (palo + pedernal en una mesa) || (bâton + silex sur un établi) || (graveto + sílex na bancada) || (Stock + Feuerstein an einer Werkbank) || (टेबल पर डंडी + चकमक)
+cook on campfire || cocinar en la hoguera || cuisiner au feu de camp || cozinhar na fogueira || am Lagerfeuer kochen || अलाव पर पकाएँ
+cook on stove || cocinar en el fogón || cuisiner sur le poêle || cozinhar no fogão || auf dem Herd kochen || चूल्हे पर पकाएँ
+brew potions || preparar pociones || préparer des potions || preparar poções || Tränke brauen || दवाइयाँ बनाएँ
+open private chest || abrir cofre privado || ouvrir le coffre privé || abrir baú privado || private Truhe öffnen || निजी संदूक खोलें
+private block settings || ajustes del bloque privado || réglages du bloc privé || ajustes do bloco privado || Einstellungen des Privatblocks || निजी ब्लॉक सेटिंग्स
+stock your machine || abastecer tu máquina || remplir ta machine || abastecer sua máquina || deine Maschine bestücken || अपनी मशीन भरें
+This land is || Esta tierra es de || Ce terrain appartient à || Esta terra é de || Dieses Land gehört || यह ज़मीन है
+'s Private Block area || (zona de bloque privado) || (zone de bloc privé) || (área de bloco privado) || (Privatblock-Bereich) || का निजी ब्लॉक क्षेत्र
+Private Block placed: 80x80 blocks are yours. Open it to invite friends || Bloque privado colocado: 80x80 bloques son tuyos. Ábrelo para invitar amigos || Bloc privé posé : 80x80 blocs sont à toi. Ouvre-le pour inviter des amis || Bloco privado colocado: 80x80 blocos são seus. Abra para convidar amigos || Privatblock gesetzt: 80x80 Blöcke gehören dir. Öffne ihn, um Freunde einzuladen || निजी ब्लॉक रखा: 80x80 ब्लॉक आपके हैं। दोस्तों को बुलाने के लिए खोलें
+can build || puede construir || peut construire || pode construir || darf bauen || बना सकता है
+No other players here right now. Type a name to invite someone. || No hay otros jugadores aquí ahora. Escribe un nombre para invitar a alguien. || Aucun autre joueur ici. Tape un nom pour inviter quelqu'un. || Nenhum outro jogador aqui agora. Digite um nome para convidar alguém. || Gerade keine anderen Spieler hier. Gib einen Namen ein, um jemanden einzuladen. || अभी यहाँ कोई और खिलाड़ी नहीं। किसी को बुलाने के लिए नाम लिखें।
+Owner || Dueño || Propriétaire || Dono || Besitzer || मालिक
+Protected area || Zona protegida || Zone protégée || Área protegida || Geschützter Bereich || सुरक्षित क्षेत्र
+{n} x {n2} blocks || {n} x {n2} bloques || {n} x {n2} blocs || {n} x {n2} blocos || {n} x {n2} Blöcke || {n} x {n2} ब्लॉक
+'s private chest || (cofre privado) || (coffre privé) || (baú privado) || (private Truhe) || का निजी संदूक
+This machine has no offer set yet || Esta máquina aún no tiene oferta || Cette machine n'a pas encore d'offre || Esta máquina ainda não tem oferta || Diese Maschine hat noch kein Angebot || इस मशीन में अभी कोई ऑफ़र नहीं
+Sold out || Agotado || Épuisé || Esgotado || Ausverkauft || ख़त्म
+sold out || agotado || épuisé || esgotado || ausverkauft || ख़त्म
+You need {n} {t} || Necesitas {n} {t} || Il te faut {n} {t} || Você precisa de {n} {t} || Du brauchst {n} {t} || आपको {n} {t} चाहिए
+The machine is full || La máquina está llena || La machine est pleine || A máquina está cheia || Die Maschine ist voll || मशीन भरी है
+Bought {n} {t} || Comprado: {n} {t} || Acheté : {n} {t} || Comprado: {n} {t} || Gekauft: {n} {t} || ख़रीदा: {n} {t}
+Open it to stock it: slot 1 = price, slot 2 = what one trade gives, the rest = stock || Ábrela para abastecerla: hueco 1 = precio, hueco 2 = lo que da un intercambio, el resto = existencias || Ouvre-la pour la remplir : emplacement 1 = prix, emplacement 2 = ce que donne un échange, le reste = stock || Abra para abastecer: espaço 1 = preço, espaço 2 = o que uma troca dá, o resto = estoque || Öffne sie zum Bestücken: Platz 1 = Preis, Platz 2 = was ein Tausch gibt, der Rest = Vorrat || भरने के लिए खोलें: स्लॉट 1 = दाम, स्लॉट 2 = एक सौदे में क्या मिलेगा, बाकी = स्टॉक
+Someone || Alguien || Quelqu'un || Alguém || Jemand || कोई
+You pay || Pagas || Tu paies || Você paga || Du zahlst || आप देंगे
+You get || Recibes || Tu reçois || Você recebe || Du bekommst || आपको मिलेगा
+In stock || En existencias || En stock || Em estoque || Vorrätig || स्टॉक में
+{n} trades || {n} intercambios || {n} échanges || {n} trocas || {n} Tausche || {n} सौदे
+1 trade || 1 intercambio || 1 échange || 1 troca || 1 Tausch || 1 सौदा
+No offer set yet. || Aún no hay oferta. || Pas encore d'offre. || Ainda sem oferta. || Noch kein Angebot. || अभी कोई ऑफ़र नहीं।
+Trade || Intercambiar || Échanger || Trocar || Tauschen || सौदा
+Stock refills every morning || Las existencias se reponen cada mañana || Le stock se remplit chaque matin || O estoque é reposto toda manhã || Der Vorrat füllt sich jeden Morgen auf || हर सुबह स्टॉक फिर भरता है
+Sold out until tomorrow || Agotado hasta mañana || Épuisé jusqu'à demain || Esgotado até amanhã || Ausverkauft bis morgen || कल तक ख़त्म
+Traded for {n} {t} || Intercambiado por {n} {t} || Échangé contre {n} {t} || Trocado por {n} {t} || Getauscht gegen {n} {t} || {n} {t} के बदले सौदा
+This horse needs a || Este caballo necesita una || Ce cheval a besoin d'une || Este cavalo precisa de uma || Dieses Pferd braucht einen || इस घोड़े को चाहिए
+first. Hold one and right-click it || primero. Sostén una y haz clic derecho sobre él || d'abord. Prends-en une et fais clic droit dessus || primeiro. Segure uma e clique direito nele || zuerst. Halte einen und rechtsklicke es || पहले। एक पकड़कर उस पर राइट-क्लिक करें
+Riding · || Montando · || À cheval · || Montando · || Reiten · || सवारी ·
+to steer · || para dirigir · || pour diriger · || para guiar · || zum Lenken · || मोड़ने के लिए ·
+to get off || para bajarte || pour descendre || para descer || zum Absteigen || उतरने के लिए
+This wolf is already yours || Este lobo ya es tuyo || Ce loup est déjà à toi || Este lobo já é seu || Dieser Wolf gehört dir schon || यह भेड़िया पहले से आपका है
+This wolf belongs to || Este lobo pertenece a || Ce loup appartient à || Este lobo pertence a || Dieser Wolf gehört || यह भेड़िया इसका है:
+{p}'s Wolf || Lobo de {p} || Loup de {p} || Lobo de {p} || {p}s Wolf || {p} का भेड़िया
+The wolf is now || El lobo ahora es || Le loup est maintenant || O lobo agora é || Der Wolf ist jetzt || भेड़िया अब है
+· it follows you and fights for you || · te sigue y lucha por ti || · il te suit et se bat pour toi || · ele te segue e luta por você || · er folgt dir und kämpft für dich || · यह आपके पीछे चलता और आपके लिए लड़ता है
+Something bit! || ¡Algo ha picado! || Ça mord ! || Algo mordeu! || Etwas hat angebissen! || कुछ फँसा!
+Right-click || Clic derecho || Clic droit || Clique direito || Rechtsklick || राइट-क्लिक
+to reel in || para recoger || pour remonter || para puxar || zum Einholen || खींचने के लिए
+Treasure! || ¡Tesoro! || Trésor ! || Tesouro! || Schatz! || ख़ज़ाना!
+You caught {t} || Has pescado {t} || Tu as attrapé {t} || Você pescou {t} || Du hast {t} gefangen || आपने {t} पकड़ा
+to load the crossbow || para cargar la ballesta || pour charger l'arbalète || para carregar a besta || um die Armbrust zu laden || क्रॉसबो लोड करने के लिए
+Blocking || Bloqueando || Blocage || Bloqueando || Blocken || रोक रहे हैं
+Crossbow loaded · || Ballesta cargada · || Arbalète chargée · || Besta carregada · || Armbrust geladen · || क्रॉसबो लोड ·
+to fire || para disparar || pour tirer || para atirar || zum Schießen || चलाने के लिए
+That fish was poisonous || Ese pez era venenoso || Ce poisson était toxique || Esse peixe era venenoso || Der Fisch war giftig || वह मछली ज़हरीली थी
+Overworld || Superficie || Surface || Superfície || Oberwelt || ऊपरी दुनिया
+Ember Depths || Profundidades de Brasa || Profondeurs de Braise || Profundezas de Brasa || Gluttiefen || अंगार गहराइयाँ
+Far Isles || Islas Lejanas || Îles Lointaines || Ilhas Distantes || Ferninseln || दूर के द्वीप
+Ember Wisp || Fuego fatuo de brasa || Feu follet de braise || Fogo-fátuo de brasa || Glutirrlicht || अंगार भूत
+Charred Bones || Huesos calcinados || Os calcinés || Ossos carbonizados || Verkohlte Knochen || जली हड्डियाँ
+Shellbox || Caja concha || Boîte-coquille || Caixa-concha || Schalenkiste || खोल बक्सा
+Heart Crystal || Cristal de corazón || Cristal de cœur || Cristal do coração || Herzkristall || हृदय क्रिस्टल
+Void Dragon || Dragón del Vacío || Dragon du Vide || Dragão do Vazio || Leerendrache || शून्य ड्रैगन
+The || El || Le || O || Der || यह
+hums open · stand in it to cross to the Ember Depths || zumba abierto · entra para cruzar a las Profundidades de Brasa || s'ouvre en vrombissant · entre dedans pour passer aux Profondeurs de Braise || zumbe aberto · entre para atravessar às Profundezas de Brasa || summt offen · stell dich hinein, um in die Gluttiefen zu reisen || गूँजकर खुला · अंगार गहराइयों में जाने के लिए इसमें खड़े हों
+The Ember Depths || Las Profundidades de Brasa || Les Profondeurs de Braise || As Profundezas de Brasa || Die Gluttiefen || अंगार गहराइयाँ
+A burning world · coordinates here are 1:8 || Un mundo ardiente · aquí las coordenadas son 1:8 || Un monde brûlant · ici les coordonnées sont à 1:8 || Um mundo em chamas · aqui as coordenadas são 1:8 || Eine brennende Welt · Koordinaten hier sind 1:8 || जलती दुनिया · यहाँ निर्देशांक 1:8 हैं
+The Overworld || La Superficie || La Surface || A Superfície || Die Oberwelt || ऊपरी दुनिया
+The Far Isles || Las Islas Lejanas || Les Îles Lointaines || As Ilhas Distantes || Die Ferninseln || दूर के द्वीप
+The dragon is gone · the gateway leads to the outer islands || El dragón se ha ido · el portal lleva a las islas exteriores || Le dragon est parti · le passage mène aux îles extérieures || O dragão se foi · o portal leva às ilhas externas || Der Drache ist weg · das Tor führt zu den äußeren Inseln || ड्रैगन चला गया · द्वार बाहरी द्वीपों तक जाता है
+Break the Heart Crystals, then slay the Void Dragon || Rompe los Cristales de corazón y luego derrota al Dragón del Vacío || Casse les Cristaux de cœur, puis terrasse le Dragon du Vide || Quebre os Cristais do coração e derrote o Dragão do Vazio || Zerstöre die Herzkristalle, dann besiege den Leerendrachen || हृदय क्रिस्टल तोड़ो, फिर शून्य ड्रैगन को हराओ
+Home again || De vuelta a casa || De retour chez toi || De volta para casa || Wieder daheim || फिर से घर
+The Far Gate carried you back || La Puerta Lejana te trajo de vuelta || Le Portail Lointain t'a ramené || O Portão Distante te trouxe de volta || Das Ferntor hat dich zurückgebracht || दूर द्वार आपको वापस लाया
+The main island || La isla principal || L'île principale || A ilha principal || Die Hauptinsel || मुख्य द्वीप
+The outer islands || Las islas exteriores || Les îles extérieures || As ilhas externas || Die äußeren Inseln || बाहरी द्वीप
+Violet towers hold treasure · and Shellboxes || Las torres violetas guardan tesoros · y cajas concha || Les tours violettes cachent des trésors · et des boîtes-coquilles || Torres violeta guardam tesouros · e caixas-concha || Violette Türme bergen Schätze · und Schalenkisten || बैंगनी टावरों में ख़ज़ाना है · और खोल बक्से
+A Far Gate has opened || Se ha abierto una Puerta Lejana || Un Portail Lointain s'est ouvert || Um Portão Distante se abriu || Ein Ferntor hat sich geöffnet || एक दूर द्वार खुला
+Nothing to light · build an obsidian frame (at least 4 wide and 5 tall) first || Nada que encender · primero construye un marco de obsidiana (al menos 4 de ancho y 5 de alto) || Rien à allumer · construis d'abord un cadre d'obsidienne (au moins 4 de large et 5 de haut) || Nada para acender · primeiro construa uma moldura de obsidiana (pelo menos 4 de largura e 5 de altura) || Nichts zu entzünden · bau zuerst einen Obsidianrahmen (mindestens 4 breit und 5 hoch) || जलाने को कुछ नहीं · पहले ओब्सीडियन का फ़्रेम बनाओ (कम से कम 4 चौड़ा, 5 ऊँचा)
+Nothing to light · build an obsidian frame first || Nada que encender · primero construye un marco de obsidiana || Rien à allumer · construis d'abord un cadre d'obsidienne || Nada para acender · primeiro construa uma moldura de obsidiana || Nichts zu entzünden · bau zuerst einen Obsidianrahmen || जलाने को कुछ नहीं · पहले ओब्सीडियन फ़्रेम बनाओ
+set the Seeker Eye || colocar el Ojo buscador || poser l'Œil chercheur || colocar o Olho buscador || Suchauge einsetzen || खोजी आँख लगाएँ
+a Seeker Frame needs a Seeker Eye || un Marco buscador necesita un Ojo buscador || un Cadre chercheur a besoin d'un Œil chercheur || uma Moldura buscadora precisa de um Olho buscador || ein Sucherrahmen braucht ein Suchauge || खोजी फ़्रेम को खोजी आँख चाहिए
+light the frame || encender el marco || allumer le cadre || acender a moldura || Rahmen entzünden || फ़्रेम जलाएँ
+The eye spins in circles · strongholds lie under the Overworld || El ojo gira en círculos · las fortalezas están bajo la Superficie || L'œil tourne en rond · les forteresses sont sous la Surface || O olho gira em círculos · fortalezas ficam sob a Superfície || Das Auge dreht sich im Kreis · Festungen liegen unter der Oberwelt || आँख गोल घूम रही है · क़िले ऊपरी दुनिया के नीचे हैं
+The eye finds nothing || El ojo no encuentra nada || L'œil ne trouve rien || O olho não encontra nada || Das Auge findet nichts || आँख को कुछ नहीं मिला
+The eye sinks into the ground · || El ojo se hunde en el suelo · || L'œil s'enfonce dans le sol · || O olho afunda no chão · || Das Auge sinkt in den Boden · || आँख ज़मीन में धँस गई ·
+the stronghold is right below you || la fortaleza está justo debajo de ti || la forteresse est juste sous toi || a fortaleza está bem embaixo de você || die Festung ist direkt unter dir || क़िला ठीक आपके नीचे है
+The eye drifts || El ojo flota || L'œil dérive || O olho flutua || Das Auge treibt || आँख तैरती है
+· about || · unos || · environ || · cerca de || · etwa || · लगभग
+The eye shattered || El ojo se rompió || L'œil s'est brisé || O olho se quebrou || Das Auge ist zersprungen || आँख टूट गई
+Open your Glider Wings first: jump while falling || Abre primero tus Alas planeadoras: salta mientras caes || Ouvre d'abord tes Ailes planeuses : saute en tombant || Abra primeiro suas Asas planadoras: pule enquanto cai || Öffne zuerst deine Gleitflügel: spring im Fallen || पहले ग्लाइडर पंख खोलो: गिरते समय कूदो
+The Void Dragon || El Dragón del Vacío || Le Dragon du Vide || O Dragão do Vazio || Der Leerendrache || शून्य ड्रैगन
+Break the Heart Crystals on the pillars, then bring it down || Rompe los Cristales de corazón de los pilares y luego derríbalo || Casse les Cristaux de cœur sur les piliers, puis abats-le || Quebre os Cristais do coração nos pilares e derrube-o || Zerstöre die Herzkristalle auf den Säulen, dann hol ihn runter || खंभों पर हृदय क्रिस्टल तोड़ो, फिर उसे गिराओ
+A Heart Crystal shattered · || Un Cristal de corazón se rompió · || Un Cristal de cœur s'est brisé · || Um Cristal do coração quebrou · || Ein Herzkristall ist zersprungen · || एक हृदय क्रिस्टल टूटा ·
+Every Heart Crystal is gone · the dragon can no longer heal || Ya no queda ningún Cristal de corazón · el dragón ya no puede curarse || Tous les Cristaux de cœur ont disparu · le dragon ne peut plus se soigner || Todos os Cristais do coração se foram · o dragão não pode mais se curar || Alle Herzkristalle sind weg · der Drache kann nicht mehr heilen || सारे हृदय क्रिस्टल ख़त्म · ड्रैगन अब ठीक नहीं हो सकता
+The Void Dragon is slain || El Dragón del Vacío ha caído || Le Dragon du Vide est vaincu || O Dragão do Vazio foi derrotado || Der Leerendrache ist besiegt || शून्य ड्रैगन मारा गया
+The exit gate is open · a gateway to the outer islands appeared || La puerta de salida está abierta · apareció un portal a las islas exteriores || La porte de sortie est ouverte · un passage vers les îles extérieures est apparu || O portão de saída está aberto · apareceu um portal para as ilhas externas || Das Ausgangstor ist offen · ein Tor zu den äußeren Inseln ist erschienen || निकास द्वार खुला · बाहरी द्वीपों का रास्ता दिखा
+# One Block
+ONE BLOCK || UN BLOQUE || UN BLOC || UM BLOCO || EIN BLOCK || वन ब्लॉक
+Plains || Llanuras || Plaines || Planícies || Ebenen || मैदान
+Underground || Subterráneo || Souterrain || Subterrâneo || Untergrund || ज़मीन के नीचे
+Ocean || Océano || Océan || Oceano || Ozean || समुद्र
+Jungle || Jungla || Jungle || Selva || Dschungel || जंगल
+The Deep || Las Profundidades || Les Profondeurs || As Profundezas || Die Tiefe || गहराई
+Sky || Cielo || Ciel || Céu || Himmel || आसमान
+Chop logs into planks · a || Convierte troncos en tablones · una || Transforme les bûches en planches · un || Transforme troncos em tábuas · uma || Mach aus Stämmen Bretter · eine || लट्ठों से तख़्ते बनाओ · एक
+unlocks tools || desbloquea herramientas || débloque les outils || desbloqueia ferramentas || schaltet Werkzeuge frei || औज़ार खोलती है
+Stone and ores need a || La piedra y las menas necesitan un || La pierre et les minerais demandent une || Pedra e minérios precisam de uma || Stein und Erze brauchen eine || पत्थर और अयस्क के लिए चाहिए
+· make one at a Crafting Table ( || · haz uno en una mesa de trabajo ( || · fabriques-en une sur un établi ( || · faça uma na bancada ( || · stell eine an der Werkbank her ( || · क्राफ़्टिंग टेबल पर बनाओ (
+Smelt || Funde || Fais fondre || Derreta || Schmelze || पिघलाओ
+sand into glass || arena en vidrio || du sable en verre || areia em vidro || Sand zu Glas || रेत से काँच
+at a Furnace · cook meat there too || en un horno · cocina carne allí también || dans un fourneau · cuis aussi la viande || numa fornalha · cozinhe carne lá também || im Ofen · brate dort auch Fleisch || भट्ठी में · वहाँ मांस भी पकाओ
+Saplings planted on || Los brotes plantados en || Les pousses plantées sur || Mudas plantadas em || Setzlinge auf || पौधे लगाओ
+moss or mud || musgo o barro || mousse ou boue || musgo ou lama || Moos oder Schlamm || काई या कीचड़ पर
+grow into jungle trees || crecen como árboles de jungla || deviennent des arbres de jungle || viram árvores da selva || werden zu Dschungelbäumen || जंगल के पेड़ बनते हैं
+Gold, diamonds and emeralds need an || El oro, los diamantes y las esmeraldas necesitan un || L'or, les diamants et les émeraudes demandent une || Ouro, diamantes e esmeraldas precisam de uma || Gold, Diamanten und Smaragde brauchen eine || सोना, हीरे और पन्ने के लिए चाहिए
+iron pickaxe || pico de hierro || pioche en fer || picareta de ferro || Eisenspitzhacke || लोहे की कुदाल
+· monsters climb out, keep a sword || · salen monstruos, ten una espada a mano || · des monstres sortent, garde une épée || · monstros saem, tenha uma espada || · Monster klettern heraus, halt ein Schwert bereit || · राक्षस निकलते हैं, तलवार रखो
+The last phase · finish it and the block starts a new lap || La última fase · termínala y el bloque empieza una nueva vuelta || La dernière phase · finis-la et le bloc recommence un tour || A última fase · termine e o bloco começa uma nova volta || Die letzte Phase · schaff sie und der Block startet eine neue Runde || आख़िरी चरण · पूरा करो तो ब्लॉक नया चक्कर शुरू करेगा
+Lap {n} · || Vuelta {n} · || Tour {n} · || Volta {n} · || Runde {n} · || चक्कर {n} ·
+Phase {n} of {n2} · a reward chest appeared || Fase {n} de {n2} · apareció un cofre de premio || Phase {n} sur {n2} · un coffre de récompense est apparu || Fase {n} de {n2} · apareceu um baú de prêmio || Phase {n} von {n2} · eine Belohnungstruhe ist erschienen || चरण {n2} में से {n} · इनाम संदूक आया
+The magic block reached || El bloque mágico llegó a || Le bloc magique a atteint || O bloco mágico chegou a || Der Zauberblock hat erreicht: || जादुई ब्लॉक पहुँचा
+Compy || Compy || Compy || Compy || Compy || कॉम्पी
+Pterodactyl || Pterodáctilo || Ptérodactyle || Pterodáctilo || Pterodaktylus || टेरोडैक्टिल
+Big Slime || Slime gigante || Gros slime || Slime grande || Großer Schleim || बड़ा स्लाइम
+climbed out of the block! || ¡salió del bloque! || est sorti du bloc ! || saiu do bloco! || ist aus dem Block geklettert! || ब्लॉक से बाहर निकला!
+{t} · {n} blocks mined || {t} · {n} bloques minados || {t} · {n} blocs minés || {t} · {n} blocos minerados || {t} · {n} Blöcke abgebaut || {t} · {n} ब्लॉक खोदे
+Mine the block under your feet · it always comes back || Mina el bloque bajo tus pies · siempre vuelve || Mine le bloc sous tes pieds · il revient toujours || Minere o bloco sob seus pés · ele sempre volta || Bau den Block unter dir ab · er kommt immer zurück || पैरों के नीचे का ब्लॉक खोदो · वह हमेशा लौटता है
+Hold || Mantén || Maintiens || Segure || Halte || दबाए रखें
+left-click || clic izquierdo || clic gauche || clique esquerdo || Linksklick || लेफ्ट-क्लिक
+to mine · || para minar · || pour miner · || para minerar · || zum Abbauen · || खोदने के लिए ·
+to craft · build out from the block || para fabricar · construye desde el bloque || pour fabriquer · construis à partir du bloc || para criar · construa a partir do bloco || zum Herstellen · bau vom Block aus || बनाने के लिए · ब्लॉक से आगे बनाओ
+Everyone shares the magic block here || Aquí todos comparten el bloque mágico || Tout le monde partage le bloc magique ici || Aqui todos compartilham o bloco mágico || Hier teilen alle den Zauberblock || यहाँ सब जादुई ब्लॉक साझा करते हैं
+Saplings need || Los brotes necesitan || Les pousses ont besoin de || Mudas precisam de || Setzlinge brauchen || पौधों को चाहिए
+grass, loam, moss or mud || hierba, tierra, musgo o barro || herbe, terre, mousse ou boue || grama, terra, musgo ou lama || Gras, Erde, Moos oder Schlamm || घास, मिट्टी, काई या कीचड़
+under them || debajo || en dessous || embaixo || darunter || नीचे
+YOU FELL || TE CAÍSTE || TU ES TOMBÉ || VOCÊ CAIU || DU BIST GEFALLEN || आप गिर गए
+Your things are safe · back to the block || Tus cosas están a salvo · de vuelta al bloque || Tes affaires sont en sécurité · retour au bloc || Suas coisas estão seguras · de volta ao bloco || Deine Sachen sind sicher · zurück zum Block || आपका सामान सुरक्षित · ब्लॉक पर वापस
+· LAP {n} || · VUELTA {n} || · TOUR {n} || · VOLTA {n} || · RUNDE {n} || · चक्कर {n}
+Phase || Fase || Phase || Fase || Phase || चरण
+Blocks mined || Bloques minados || Blocs minés || Blocos minerados || Abgebaute Blöcke || खोदे गए ब्लॉक
+Lap || Vuelta || Tour || Volta || Runde || चक्कर
+Trees growing || Árboles creciendo || Arbres en croissance || Árvores crescendo || Wachsende Bäume || बढ़ते पेड़
+{n}/{n2} {t} || {n}/{n2} {t} || {n}/{n2} {t} || {n}/{n2} {t} || {n}/{n2} {t} || {n}/{n2} {t}
+{t} · {n} / {n2} || {t} · {n} / {n2} || {t} · {n} / {n2} || {t} · {n} / {n2} || {t} · {n} / {n2} || {t} · {n} / {n2}
+PLAINS || LLANURAS || PLAINES || PLANÍCIES || EBENEN || मैदान
+UNDERGROUND || SUBTERRÁNEO || SOUTERRAIN || SUBTERRÂNEO || UNTERGRUND || ज़मीन के नीचे
+OCEAN || OCÉANO || OCÉAN || OCEANO || OZEAN || समुद्र
+JUNGLE || JUNGLA || JUNGLE || SELVA || DSCHUNGEL || जंगल
+THE DEEP || LAS PROFUNDIDADES || LES PROFONDEURS || AS PROFUNDEZAS || DIE TIEFE || गहराई
+SKY || CIELO || CIEL || CÉU || HIMMEL || आसमान
+{t} (from {t2}) || {t} (de {t2}) || {t} (à partir de {t2}) || {t} (de {t2}) || {t} (aus {t2}) || {t} ({t2} से)
+Charcoal || Carbón vegetal || Charbon de bois || Carvão vegetal || Holzkohle || लकड़ी का कोयला
+Diamonds || Diamantes || Diamants || Diamantes || Diamanten || हीरे
+Terracotta (from Loam + Sand) || Terracota (de tierra + arena) || Terre cuite (terre + sable) || Terracota (de terra + areia) || Terrakotta (aus Erde + Sand) || टेराकोटा (मिट्टी + रेत से)
+# Sky Block
+SKY BLOCK || BLOQUE CELESTE || BLOC CÉLESTE || BLOCO CELESTE || HIMMELSBLOCK || स्काई ब्लॉक
+Generator Ores || Menas del generador || Minerais du générateur || Minérios do gerador || Generator-Erze || जनरेटर अयस्क
+cobble only || solo adoquín || pavé seulement || só pedregulho || nur Bruchstein || सिर्फ़ पत्थर
+coal and iron || carbón y hierro || charbon et fer || carvão e ferro || Kohle und Eisen || कोयला और लोहा
+more iron, some gold || más hierro, algo de oro || plus de fer, un peu d'or || mais ferro, um pouco de ouro || mehr Eisen, etwas Gold || ज़्यादा लोहा, थोड़ा सोना
+gold and diamonds || oro y diamantes || or et diamants || ouro e diamantes || Gold und Diamanten || सोना और हीरे
+diamonds, emeralds and quartz || diamantes, esmeraldas y cuarzo || diamants, émeraudes et quartz || diamantes, esmeraldas e quartzo || Diamanten, Smaragde und Quarz || हीरे, पन्ने और क्वार्ट्ज़
+Tier {n}: {t} || Nivel {n}: {t} || Niveau {n} : {t} || Nível {n}: {t} || Stufe {n}: {t} || स्तर {n}: {t}
+Generator Speed || Velocidad del generador || Vitesse du générateur || Velocidade do gerador || Generator-Tempo || जनरेटर गति
+Cobble comes back in {n}s || El adoquín vuelve en {n} s || Le pavé revient en {n} s || O pedregulho volta em {n}s || Bruchstein kommt in {n} s zurück || पत्थर {n}s में लौटता है
+Island Border || Borde de la isla || Bordure de l'île || Borda da ilha || Inselgrenze || द्वीप सीमा
+Build up to {n} blocks from the middle || Construye hasta {n} bloques del centro || Construis jusqu'à {n} blocs du centre || Construa até {n} blocos do centro || Bau bis zu {n} Blöcke von der Mitte || बीच से {n} ब्लॉक तक बनाओ
+Green Thumb || Mano verde || Main verte || Dedo verde || Grüner Daumen || हरी उंगली
+Saplings grow {n}x as fast || Los brotes crecen {n} veces más rápido || Les pousses poussent {n}x plus vite || Mudas crescem {n}x mais rápido || Setzlinge wachsen {n}x so schnell || पौधे {n} गुना तेज़ बढ़ते हैं
+Another Cobble Generator: place it anywhere on your island. || Otro generador de adoquín: colócalo en cualquier parte de tu isla. || Un autre générateur de pavé : pose-le n'importe où sur ton île. || Outro gerador de pedregulho: coloque em qualquer lugar da ilha. || Noch ein Bruchsteingenerator: setz ihn irgendwo auf deine Insel. || एक और पत्थर जनरेटर: द्वीप पर कहीं भी रखो।
+Cow || Vaca || Vache || Vaca || Kuh || गाय
+A cow comes to live on your island. Drops meat. || Una vaca viene a vivir a tu isla. Suelta carne. || Une vache vient vivre sur ton île. Donne de la viande. || Uma vaca vem morar na sua ilha. Dá carne. || Eine Kuh zieht auf deine Insel. Gibt Fleisch. || एक गाय आपके द्वीप पर रहने आती है। मांस देती है।
+Sheep || Oveja || Mouton || Ovelha || Schaf || भेड़
+A sheep comes to live on your island. Drops wool and meat. || Una oveja viene a vivir a tu isla. Suelta lana y carne. || Un mouton vient vivre sur ton île. Donne de la laine et de la viande. || Uma ovelha vem morar na sua ilha. Dá lã e carne. || Ein Schaf zieht auf deine Insel. Gibt Wolle und Fleisch. || एक भेड़ आपके द्वीप पर रहने आती है। ऊन और मांस देती है।
+Hog || Cerdo || Cochon || Porco || Schwein || सूअर
+A hog comes to live on your island. Drops meat. || Un cerdo viene a vivir a tu isla. Suelta carne. || Un cochon vient vivre sur ton île. Donne de la viande. || Um porco vem morar na sua ilha. Dá carne. || Ein Schwein zieht auf deine Insel. Gibt Fleisch. || एक सूअर आपके द्वीप पर रहने आता है। मांस देता है।
+Chicken || Gallina || Poule || Galinha || Huhn || मुर्गी
+A chicken comes to live on your island. || Una gallina viene a vivir a tu isla. || Une poule vient vivre sur ton île. || Uma galinha vem morar na sua ilha. || Ein Huhn zieht auf deine Insel. || एक मुर्गी आपके द्वीप पर रहने आती है।
+ISLAND SHOP || TIENDA DE LA ISLA || BOUTIQUE DE L'ÎLE || LOJA DA ILHA || INSELLADEN || द्वीप दुकान
+Island Shop || Tienda de la isla || Boutique de l'île || Loja da ilha || Inselladen || द्वीप दुकान
+right-click the chest || clic derecho en el cofre || clic droit sur le coffre || clique direito no baú || Rechtsklick auf die Truhe || संदूक पर राइट-क्लिक करें
+Island level {n} · {n2} island coins || Nivel de isla {n} · {n2} monedas de isla || Niveau d'île {n} · {n2} pièces d'île || Nível da ilha {n} · {n2} moedas da ilha || Insellevel {n} · {n2} Inselmünzen || द्वीप स्तर {n} · {n2} द्वीप सिक्के
+Mine the cobble generator · sell at the Island Shop || Mina el generador de adoquín · vende en la tienda de la isla || Mine le générateur de pavé · vends à la boutique de l'île || Minere o gerador de pedregulho · venda na loja da ilha || Bau am Bruchsteingenerator ab · verkauf im Inselladen || पत्थर जनरेटर खोदो · द्वीप दुकान पर बेचो
+makes cobble forever · || produce adoquín sin fin · || fait du pavé à l'infini · || faz pedregulho para sempre · || macht endlos Bruchstein · || हमेशा पत्थर बनाता है ·
+the gold chest to trade · || el cofre de oro para comerciar · || le coffre en or pour échanger · || o baú de ouro para negociar · || die Goldtruhe zum Handeln · || सौदे के लिए सोने का संदूक ·
+You share this island with its owner || Compartes esta isla con su dueño || Tu partages cette île avec son propriétaire || Você divide esta ilha com o dono || Du teilst diese Insel mit ihrem Besitzer || आप यह द्वीप उसके मालिक के साथ बाँटते हैं
+ISLAND LEVEL {n}! || ¡NIVEL DE ISLA {n}! || NIVEAU D'ÎLE {n} ! || NÍVEL DA ILHA {n}! || INSELLEVEL {n}! || द्वीप स्तर {n}!
++{n} island coins || +{n} monedas de isla || +{n} pièces d'île || +{n} moedas da ilha || +{n} Inselmünzen || +{n} द्वीप सिक्के
+· +{n} island coins || · +{n} monedas de isla || · +{n} pièces d'île || · +{n} moedas da ilha || · +{n} Inselmünzen || · +{n} द्वीप सिक्के
+Your island reached || Tu isla llegó al || Ton île a atteint le || Sua ilha chegou ao || Deine Insel hat erreicht: || आपका द्वीप पहुँचा
+level {n} || nivel {n} || niveau {n} || nível {n} || Level {n} || स्तर {n}
+That's past your || Eso está fuera de tu || C'est au-delà de ta || Isso passa da sua || Das ist jenseits deiner || यह आपकी सीमा के बाहर है:
+island border || borde de la isla || bordure d'île || borda da ilha || Inselgrenze || द्वीप सीमा
+({n} blocks) · upgrade it at the shop || ({n} bloques) · mejóralo en la tienda || ({n} blocs) · améliore-la à la boutique || ({n} blocos) · melhore na loja || ({n} Blöcke) · im Laden erweitern || ({n} ब्लॉक) · दुकान पर बढ़ाओ
+Generator placed · cobble will appear on top of it || Generador colocado · aparecerá adoquín encima || Générateur posé · du pavé apparaîtra dessus || Gerador colocado · pedregulho vai aparecer em cima || Generator gesetzt · Bruchstein erscheint obendrauf || जनरेटर रखा · इसके ऊपर पत्थर आएगा
+to trade || para comerciar || pour échanger || para negociar || zum Handeln || सौदे के लिए
+Your things are safe · back to the island || Tus cosas están a salvo · de vuelta a la isla || Tes affaires sont en sécurité · retour à l'île || Suas coisas estão seguras · de volta à ilha || Deine Sachen sind sicher · zurück zur Insel || आपका सामान सुरक्षित · द्वीप पर वापस
+Island coins || Monedas de isla || Pièces d'île || Moedas da ilha || Inselmünzen || द्वीप सिक्के
+Island level || Nivel de isla || Niveau d'île || Nível da ilha || Insellevel || द्वीप स्तर
+· island level || · nivel de isla || · niveau d'île || · nível da ilha || · Insellevel || · द्वीप स्तर
+Generator || Generador || Générateur || Gerador || Generator || जनरेटर
+ISLAND LEVEL {n} · {n2} / {n3} POINTS || NIVEL DE ISLA {n} · {n2} / {n3} PUNTOS || NIVEAU D'ÎLE {n} · {n2} / {n3} POINTS || NÍVEL DA ILHA {n} · {n2} / {n3} PONTOS || INSELLEVEL {n} · {n2} / {n3} PUNKTE || द्वीप स्तर {n} · {n2} / {n3} अंक
+Buy || Comprar || Acheter || Comprar || Kaufen || ख़रीदें
+Upgrades || Mejoras || Améliorations || Melhorias || Upgrades || अपग्रेड
+One || Uno || Un || Um || Einen || एक
+{n} of them || {n} de ellos || {n} d'entre eux || {n} deles || {n} davon || उनमें से {n}
+{t} for {n} island coins. You have {n2}. || {t} por {n} monedas de isla. Tienes {n2}. || {t} pour {n} pièces d'île. Tu en as {n2}. || {t} por {n} moedas da ilha. Você tem {n2}. || {t} für {n} Inselmünzen. Du hast {n2}. || {n} द्वीप सिक्कों में {t}। आपके पास {n2} हैं।
+SELL ALL · +{n} || VENDER TODO · +{n} || TOUT VENDRE · +{n} || VENDER TUDO · +{n} || ALLES VERKAUFEN · +{n} || सब बेचें · +{n}
+NEED {n} || NECESITAS {n} || IL FAUT {n} || PRECISA {n} || {n} NÖTIG || {n} चाहिए
+{t} for 1 island coin || {t} por 1 moneda de isla || {t} pour 1 pièce d'île || {t} por 1 moeda da ilha || {t} für 1 Inselmünze || 1 द्वीप सिक्के में {t}
+{n} island coins each || {n} monedas de isla cada uno || {n} pièces d'île chacun || {n} moedas da ilha cada || je {n} Inselmünzen || {n} द्वीप सिक्के प्रति
+Needs island level {n}. || Necesita nivel de isla {n}. || Niveau d'île {n} requis. || Precisa de nível da ilha {n}. || Braucht Insellevel {n}. || द्वीप स्तर {n} चाहिए।
+Needs island level {n} || Necesita nivel de isla {n} || Niveau d'île {n} requis || Precisa de nível da ilha {n} || Braucht Insellevel {n} || द्वीप स्तर {n} चाहिए
+You have none of that || No tienes nada de eso || Tu n'en as pas || Você não tem nada disso || Davon hast du nichts || वह आपके पास नहीं है
+Sell at least {n} at a time || Vende al menos {n} a la vez || Vends-en au moins {n} à la fois || Venda pelo menos {n} de cada vez || Verkauf mindestens {n} auf einmal || एक बार में कम से कम {n} बेचें
+Sold {n} {t} for {n2} island coins || Vendiste {n} {t} por {n2} monedas de isla || {n} {t} vendus pour {n2} pièces d'île || Vendeu {n} {t} por {n2} moedas da ilha || {n} {t} für {n2} Inselmünzen verkauft || {n} {t} बेचे {n2} द्वीप सिक्कों में
+Not enough island coins ({n} needed) || No tienes suficientes monedas de isla (necesitas {n}) || Pas assez de pièces d'île ({n} nécessaires) || Moedas da ilha insuficientes (precisa de {n}) || Nicht genug Inselmünzen ({n} nötig) || द्वीप सिक्के कम हैं ({n} चाहिए)
+Not enough island coins || No tienes suficientes monedas de isla || Pas assez de pièces d'île || Moedas da ilha insuficientes || Nicht genug Inselmünzen || द्वीप सिक्के कम हैं
+{t} upgraded || {t} mejorado || {t} amélioré || {t} melhorado || {t} verbessert || {t} अपग्रेड हुआ
+{t} is now level {n} || {t} ahora es nivel {n} || {t} est maintenant niveau {n} || {t} agora é nível {n} || {t} ist jetzt Level {n} || {t} अब स्तर {n} पर है
+# Creative
+Loading the world… || Cargando el mundo… || Chargement du monde… || Carregando o mundo… || Welt lädt… || दुनिया लोड हो रही है…
+Loading the creative world… || Cargando el mundo creativo… || Chargement du monde créatif… || Carregando o mundo criativo… || Kreativwelt lädt… || क्रिएटिव दुनिया लोड हो रही है…
+Fox || Zorro || Renard || Raposa || Fuchs || लोमड़ी
+Stag || Ciervo || Cerf || Cervo || Hirsch || बारहसिंगा
+Mountain Goat || Cabra montés || Chèvre des montagnes || Cabra-montês || Bergziege || पहाड़ी बकरी
+Duck || Pato || Canard || Pato || Ente || बत्तख
+Penguin || Pingüino || Manchot || Pinguim || Pinguin || पेंगुइन
+Frog || Rana || Grenouille || Sapo || Frosch || मेंढक
+Bunny || Conejo || Lapin || Coelho || Hase || ख़रगोश
+Grizzly || Grizzly || Grizzly || Urso-pardo || Grizzly || ग्रिज़ली भालू
+Turtle || Tortuga || Tortue || Tartaruga || Schildkröte || कछुआ
+Timber Wolf || Lobo gris || Loup des bois || Lobo cinzento || Grauwolf || जंगली भेड़िया
+Crab || Cangrejo || Crabe || Caranguejo || Krabbe || केकड़ा
+Alpaca || Alpaca || Alpaga || Alpaca || Alpaka || अल्पाका
+Scarab || Escarabajo || Scarabée || Escaravelho || Skarabäus || गुबरैला
+Boar || Jabalí || Sanglier || Javali || Wildschwein || जंगली सूअर
+{t} Spawn Egg || Huevo de {t} || Œuf de {t} || Ovo de {t} || {t}-Spawnei || {t} अंडा
+Friendly || Amistoso || Amical || Amigável || Freundlich || दोस्ताना
+Fights back || Se defiende || Se défend || Revida || Wehrt sich || पलटकर लड़ता है
+Hunts at night || Caza de noche || Chasse la nuit || Caça à noite || Jagt nachts || रात में शिकार करता है
+Hostile || Hostil || Hostile || Hostil || Feindlich || दुश्मन
+Only {n} fit: the most at once is {n2} || Solo caben {n}: el máximo a la vez es {n2} || Seulement {n} possibles : le max à la fois est {n2} || Só cabem {n}: o máximo de uma vez é {n2} || Nur {n} passen: höchstens {n2} auf einmal || सिर्फ़ {n} आ सकते हैं: एक साथ अधिकतम {n2}
+There are already {n} creatures here. Remove some first. || Ya hay {n} criaturas aquí. Quita algunas primero. || Il y a déjà {n} créatures ici. Retires-en d'abord. || Já há {n} criaturas aqui. Remova algumas primeiro. || Hier sind schon {n} Kreaturen. Entferne zuerst welche. || यहाँ पहले से {n} जीव हैं। पहले कुछ हटाओ।
+Removed {n} creatures || Quitadas {n} criaturas || {n} créatures retirées || {n} criaturas removidas || {n} Kreaturen entfernt || {n} जीव हटाए
+Removed 1 creature || Quitada 1 criatura || 1 créature retirée || 1 criatura removida || 1 Kreatur entfernt || 1 जीव हटाया
+Animals || Animales || Animaux || Animais || Tiere || जानवर
+Dinosaurs || Dinosaurios || Dinosaures || Dinossauros || Dinosaurier || डायनासोर
+Summon || Invocar || Invoquer || Invocar || Beschwören || बुलाएँ
+Click a creature: it appears where you are looking || Haz clic en una criatura: aparece donde miras || Clique sur une créature : elle apparaît là où tu regardes || Clique numa criatura: ela aparece onde você olha || Klicke eine Kreatur an: Sie erscheint, wo du hinschaust || जीव पर क्लिक करें: जहाँ देख रहे हैं वहाँ आएगा
+How many || Cuántos || Combien || Quantos || Wie viele || कितने
+Calm monsters || Monstruos tranquilos || Monstres calmes || Monstros calmos || Ruhige Monster || शांत राक्षस
+They wander instead of attacking || Pasean en vez de atacar || Ils se promènent au lieu d'attaquer || Eles passeiam em vez de atacar || Sie streifen umher, statt anzugreifen || हमला करने के बजाय घूमते हैं
+{n} / {n2} creatures || {n} / {n2} criaturas || {n} / {n2} créatures || {n} / {n2} criaturas || {n} / {n2} Kreaturen || {n} / {n2} जीव
+REMOVE ALL || QUITAR TODO || TOUT RETIRER || REMOVER TUDO || ALLE ENTFERNEN || सब हटाएँ
+Summoned {t} || Invocado: {t} || Invoqué : {t} || Invocado: {t} || Beschworen: {t} || बुलाया: {t}
+Creative: || Creativo: || Créatif : || Criativo: || Kreativ: || क्रिएटिव:
+every block and item · || todos los bloques y objetos · || tous les blocs et objets · || todos os blocos e itens · || alle Blöcke und Items · || हर ब्लॉक और आइटम ·
+summon creatures · double-tap || invoca criaturas · doble toque en || invoque des créatures · double appui sur || invoque criaturas · toque duplo em || Kreaturen beschwören · doppelt tippen: || जीव बुलाएँ · दो बार दबाएँ
+to fly · your world saves itself || para volar · tu mundo se guarda solo || pour voler · ton monde se sauvegarde tout seul || para voar · seu mundo salva sozinho || zum Fliegen · deine Welt speichert sich selbst || उड़ने के लिए · आपकी दुनिया अपने आप सेव होती है
+a friend || un amigo || un ami || um amigo || ein Freund || एक दोस्त
+Building in {p}'s world || Construyendo en el mundo de {p} || Construction dans le monde de {p} || Construindo no mundo de {p} || Bauen in {p}s Welt || {p} की दुनिया में निर्माण
+World loaded · happy building! || Mundo cargado · ¡a construir! || Monde chargé · bonne construction ! || Mundo carregado · boa construção! || Welt geladen · viel Spaß beim Bauen! || दुनिया लोड · मज़े से बनाओ!
+CREATIVE · || CREATIVO · || CRÉATIF · || CRIATIVO · || KREATIV · || क्रिएटिव ·
+every block · || todos los bloques · || tous les blocs · || todos os blocos · || alle Blöcke · || हर ब्लॉक ·
+summon · double-tap || invocar · doble toque en || invoquer · double appui sur || invocar · toque duplo em || beschwören · doppelt tippen: || बुलाएँ · दो बार दबाएँ
+to fly || para volar || pour voler || para voar || zum Fliegen || उड़ने के लिए
+Builders || Constructores || Bâtisseurs || Construtores || Baumeister || निर्माता
+World saves itself || El mundo se guarda solo || Le monde se sauvegarde tout seul || O mundo salva sozinho || Welt speichert sich selbst || दुनिया अपने आप सेव होती है
+# Custom games (in game)
+This is not a BlockParty game file || Esto no es un archivo de juego de BlockParty || Ce n'est pas un fichier de jeu BlockParty || Isto não é um arquivo de jogo do BlockParty || Das ist keine BlockParty-Spieldatei || यह BlockParty गेम फ़ाइल नहीं है
+This file is not a BlockParty custom game || Este archivo no es un juego personalizado de BlockParty || Ce fichier n'est pas un jeu perso BlockParty || Este arquivo não é um jogo personalizado do BlockParty || Diese Datei ist kein eigenes BlockParty-Spiel || यह फ़ाइल BlockParty कस्टम गेम नहीं है
+The world in this file is damaged || El mundo de este archivo está dañado || Le monde de ce fichier est endommagé || O mundo neste arquivo está danificado || Die Welt in dieser Datei ist beschädigt || इस फ़ाइल की दुनिया ख़राब है
+Untitled Game || Juego sin título || Jeu sans titre || Jogo sem título || Unbenanntes Spiel || बिना नाम का गेम
+This file is not valid JSON || Este archivo no es JSON válido || Ce fichier n'est pas du JSON valide || Este arquivo não é JSON válido || Diese Datei ist kein gültiges JSON || यह फ़ाइल सही JSON नहीं है
+Grass Field || Campo de hierba || Champ d'herbe || Campo de grama || Grasfeld || घास का मैदान
+Flat grass to build on. || Hierba plana para construir. || De l'herbe plate pour construire. || Grama plana para construir. || Flaches Gras zum Bauen. || बनाने के लिए समतल घास।
+Sky Island || Isla del cielo || Île céleste || Ilha no céu || Himmelsinsel || आसमानी द्वीप
+A floating island. Fall off and you are out. || Una isla flotante. Si te caes, estás fuera. || Une île flottante. Si tu tombes, tu es éliminé. || Uma ilha flutuante. Caiu, está fora. || Eine schwebende Insel. Wer runterfällt, ist raus. || तैरता द्वीप। गिरे तो बाहर।
+Empty Sky || Cielo vacío || Ciel vide || Céu vazio || Leerer Himmel || ख़ाली आसमान
+One small platform in the sky. || Una pequeña plataforma en el cielo. || Une petite plateforme dans le ciel. || Uma pequena plataforma no céu. || Eine kleine Plattform im Himmel. || आसमान में एक छोटा मंच।
+Welcome || Bienvenido || Bienvenue || Bem-vindo || Willkommen || स्वागत है
+Hold the gold crown on top of the hill to score. Knock rivals off with your stick. First to 45 points wins. || Sostén la corona dorada en lo alto de la colina para puntuar. Tira a los rivales con tu palo. Gana el primero en llegar a 45 puntos. || Garde la couronne d'or au sommet de la colline pour marquer. Fais tomber les rivaux avec ton bâton. Le premier à 45 points gagne. || Segure a coroa dourada no alto da colina para pontuar. Derrube rivais com seu graveto. Vence quem fizer 45 pontos primeiro. || Halte die goldene Krone oben auf dem Hügel, um zu punkten. Stoß Rivalen mit deinem Stock runter. Wer zuerst 45 Punkte hat, gewinnt. || अंक पाने के लिए पहाड़ी की चोटी पर सुनहरा ताज पकड़ो। डंडी से विरोधियों को गिराओ। पहले 45 अंक वाला जीतेगा।
+Crown Rules || Reglas de la corona || Règles de la couronne || Regras da coroa || Kronenregeln || ताज के नियम
+Spawn Pads || Plataformas de aparición || Plateformes d'apparition || Plataformas de spawn || Spawnfelder || स्पॉन पैड
+Command block || Bloque de comandos || Bloc de commande || Bloco de comando || Befehlsblock || कमांड ब्लॉक
+Command blocks || Bloques de comandos || Blocs de commande || Blocos de comando || Befehlsblöcke || कमांड ब्लॉक
+line {n} || línea {n} || ligne {n} || linha {n} || Zeile {n} || पंक्ति {n}
+Team {n} || Equipo {n} || Équipe {n} || Time {n} || Team {n} || टीम {n}
+Nobody || Nadie || Personne || Ninguém || Niemand || कोई नहीं
+{p} wins! || ¡Gana {p}! || {p} gagne ! || {p} venceu! || {p} gewinnt! || {p} जीता!
+Test over · back to editing soon || Prueba terminada · vuelves a editar enseguida || Test terminé · retour à l'édition bientôt || Teste encerrado · de volta à edição já já || Test vorbei · gleich zurück zum Bearbeiten || टेस्ट ख़त्म · जल्दी एडिट पर वापस
+Test over || Prueba terminada || Test terminé || Teste encerrado || Test vorbei || टेस्ट ख़त्म
+Scripts could not start: {p} || Los scripts no pudieron iniciarse: {p} || Les scripts n'ont pas pu démarrer : {p} || Os scripts não puderam iniciar: {p} || Skripte konnten nicht starten: {p} || स्क्रिप्ट शुरू नहीं हो सकीं: {p}
+TEST PLAY || PARTIDA DE PRUEBA || TEST || TESTE || TESTSPIEL || टेस्ट प्ले
+TEST PLAY · || PARTIDA DE PRUEBA · || TEST · || TESTE · || TESTSPIEL · || टेस्ट प्ले ·
+Press G to stop and go back to editing || Pulsa G para parar y volver a editar || Appuie sur G pour arrêter et revenir à l'édition || Aperte G para parar e voltar à edição || Drück G, um zu stoppen und weiterzubearbeiten || रोककर एडिट पर लौटने के लिए G दबाएँ
+The test finished · everything is back || La prueba terminó · todo ha vuelto || Le test est fini · tout est revenu || O teste acabou · tudo voltou || Der Test ist vorbei · alles ist zurück || टेस्ट ख़त्म · सब वापस
+Test stopped · everything is back || Prueba detenida · todo ha vuelto || Test arrêté · tout est revenu || Teste parado · tudo voltou || Test gestoppt · alles ist zurück || टेस्ट रोका · सब वापस
+Saved to || Guardado en || Enregistré dans || Salvo em || Gespeichert in || सेव हुआ
+My Games || Mis juegos || Mes jeux || Meus jogos || Meine Spiele || मेरे गेम
+Could not save (storage is blocked) || No se pudo guardar (almacenamiento bloqueado) || Sauvegarde impossible (stockage bloqué) || Não deu para salvar (armazenamento bloqueado) || Speichern nicht möglich (Speicher blockiert) || सेव नहीं हुआ (स्टोरेज बंद)
+Command Block {n} || Bloque de comandos {n} || Bloc de commande {n} || Bloco de comando {n} || Befehlsblock {n} || कमांड ब्लॉक {n}
+No command blocks yet. Take one from your hotbar (or the bag, E), place it, then right-click it. || Aún no hay bloques de comandos. Coge uno de tu barra (o la mochila, E), colócalo y haz clic derecho. || Pas encore de bloc de commande. Prends-en un dans ta barre (ou le sac, E), pose-le, puis fais clic droit. || Ainda sem blocos de comando. Pegue um da barra (ou da mochila, E), coloque e clique direito. || Noch keine Befehlsblöcke. Nimm einen aus der Leiste (oder Tasche, E), setz ihn und rechtsklicke ihn. || अभी कोई कमांड ब्लॉक नहीं। हॉटबार (या बैग, E) से एक लो, रखो, फिर राइट-क्लिक करो।
+Saved {p} || Guardado {p} || Enregistré {p} || Salvo {p} || Gespeichert {p} || सेव {p}
+Not saved yet || Aún sin guardar || Pas encore enregistré || Ainda não salvo || Noch nicht gespeichert || अभी सेव नहीं
+Right away || Al instante || Tout de suite || Na hora || Sofort || तुरंत
+1 second || 1 segundo || 1 seconde || 1 segundo || 1 Sekunde || 1 सेकंड
+{n} seconds || {n} segundos || {n} secondes || {n} segundos || {n} Sekunden || {n} सेकंड
+Never (out) || Nunca (fuera) || Jamais (éliminé) || Nunca (fora) || Nie (raus) || कभी नहीं (बाहर)
+Sunset || Atardecer || Coucher de soleil || Pôr do sol || Sonnenuntergang || सूर्यास्त
+Fight players || Luchar contra jugadores || Combattre les joueurs || Lutar com jogadores || Spieler bekämpfen || खिलाड़ियों से लड़ें
+Follow players || Seguir a jugadores || Suivre les joueurs || Seguir jogadores || Spielern folgen || खिलाड़ियों के पीछे चलें
+Walk around || Pasear || Se promener || Passear || Herumlaufen || घूमें
+Run away || Huir || Fuir || Fugir || Weglaufen || भाग जाएँ
+Stand still || Quedarse quieto || Rester immobile || Ficar parado || Stillstehen || रुके रहें
+Players can hit each other || Los jugadores pueden golpearse || Les joueurs peuvent se frapper || Jogadores podem se bater || Spieler können sich schlagen || खिलाड़ी एक-दूसरे को मार सकते हैं
+Players can place blocks || Los jugadores pueden colocar bloques || Les joueurs peuvent poser des blocs || Jogadores podem colocar blocos || Spieler können Blöcke setzen || खिलाड़ी ब्लॉक रख सकते हैं
+Break the map || Romper el mapa || Casser la carte || Quebrar o mapa || Karte abbauen || नक्शा तोड़ें
+Not just blocks players placed || No solo los bloques que pusieron los jugadores || Pas seulement les blocs posés par les joueurs || Não só blocos que jogadores colocaram || Nicht nur von Spielern gesetzte Blöcke || सिर्फ़ खिलाड़ियों के रखे ब्लॉक नहीं
+Fall damage || Daño por caída || Dégâts de chute || Dano de queda || Fallschaden || गिरने से नुक़सान
+Big drops hurt || Las caídas grandes duelen || Les grosses chutes font mal || Quedas grandes machucam || Tiefe Stürze tun weh || ऊँचे से गिरना दर्द देता है
+Join late || Unirse tarde || Rejoindre en cours || Entrar atrasado || Später beitreten || देर से जुड़ें
+People can join a game in progress || Se puede entrar en una partida empezada || On peut rejoindre une partie en cours || Pessoas podem entrar num jogo em andamento || Man kann einem laufenden Spiel beitreten || चलते गेम में लोग जुड़ सकते हैं
+About || Acerca de || À propos || Sobre || Info || बारे में
+Rules || Reglas || Règles || Regras || Regeln || नियम
+Max players || Máx. jugadores || Joueurs max || Máx. jogadores || Max. Spieler || अधिकतम खिलाड़ी
+Respawn || Reaparición || Réapparition || Renascimento || Respawn || वापसी
+Out below height || Fuera por debajo de la altura || Éliminé sous la hauteur || Fora abaixo da altura || Raus unter Höhe || इस ऊँचाई के नीचे बाहर
+Bots || Bots || Bots || Bots || Bots || बॉट
+Bots do || Los bots hacen || Les bots font || Os bots fazem || Bots machen || बॉट करते हैं
+Spawn || Aparición || Apparition || Spawn || Spawn || स्पॉन
+SET TO WHERE I STAND || PONER DONDE ESTOY || DÉFINIR À MA POSITION || DEFINIR ONDE ESTOU || AUF MEINEN STANDORT || जहाँ खड़ा हूँ वहाँ तय करें
+How it works || Cómo funciona || Comment ça marche || Como funciona || So funktioniert's || यह कैसे काम करता है
+Each command block holds a small JavaScript program. When the game is played, every block's code runs: || Cada bloque de comandos guarda un pequeño programa de JavaScript. Al jugar, se ejecuta el código de cada bloque: || Chaque bloc de commande contient un petit programme JavaScript. Pendant la partie, le code de chaque bloc s'exécute : || Cada bloco de comando guarda um pequeno programa JavaScript. Quando o jogo roda, o código de cada bloco é executado: || Jeder Befehlsblock enthält ein kleines JavaScript-Programm. Beim Spielen läuft der Code jedes Blocks: || हर कमांड ब्लॉक में एक छोटा JavaScript प्रोग्राम होता है। गेम खेलने पर हर ब्लॉक का कोड चलता है:
+and friends react to what players do, and || y similares reaccionan a lo que hacen los jugadores, y || et compagnie réagissent à ce que font les joueurs, et || e amigos reagem ao que os jogadores fazem, e || und Co. reagieren auf Spieleraktionen, und || जैसे फ़ंक्शन खिलाड़ियों के काम पर प्रतिक्रिया देते हैं, और
+make things happen. || hacen que pasen cosas. || font que les choses arrivent. || fazem as coisas acontecerem. || lassen Dinge passieren. || चीज़ें करवाते हैं।
+TEST GAME || PROBAR JUEGO || TESTER LE JEU || TESTAR JOGO || SPIEL TESTEN || गेम टेस्ट करें
+to play it right here. Press || para jugarlo aquí mismo. Pulsa || pour y jouer ici même. Appuie sur || para jogar aqui mesmo. Aperte || um es direkt hier zu spielen. Drücke || यहीं खेलने के लिए। दबाएँ
+to stop: the world and your inventory go back to how they were. || para parar: el mundo y tu inventario vuelven a como estaban. || pour arrêter : le monde et ton inventaire reviennent comme avant. || para parar: o mundo e seu inventário voltam a como estavam. || zum Stoppen: Welt und Inventar werden wie vorher. || रोकने के लिए: दुनिया और इन्वेंटरी पहले जैसी हो जाती है।
+SAVE & EXIT || GUARDAR Y SALIR || ENREGISTRER ET QUITTER || SALVAR E SAIR || SPEICHERN & BEENDEN || सेव करके बाहर
+EXPORT FILE || EXPORTAR ARCHIVO || EXPORTER LE FICHIER || EXPORTAR ARQUIVO || DATEI EXPORTIEREN || फ़ाइल एक्सपोर्ट
+Saving… || Guardando… || Enregistrement… || Salvando… || Speichere… || सेव हो रहा है…
+Custom Game || Juego personalizado || Jeu perso || Jogo personalizado || Eigenes Spiel || कस्टम गेम
+Custom games are just for fun (no coins) || Los juegos personalizados son solo por diversión (sin monedas) || Les jeux perso, c'est juste pour le fun (pas de pièces) || Jogos personalizados são só por diversão (sem moedas) || Eigene Spiele sind nur zum Spaß (keine Münzen) || कस्टम गेम सिर्फ़ मज़े के लिए हैं (सिक्के नहीं)
+Downloading the game… || Descargando el juego… || Téléchargement du jeu… || Baixando o jogo… || Spiel wird geladen… || गेम डाउनलोड हो रहा है…
+Only the host can open the game menu || Solo el anfitrión puede abrir el menú del juego || Seul l'hôte peut ouvrir le menu du jeu || Só o anfitrião pode abrir o menu do jogo || Nur der Host kann das Spielmenü öffnen || सिर्फ़ होस्ट गेम मेनू खोल सकता है
+game menu (settings, TEST, save) · right-click a || menú del juego (ajustes, PRUEBA, guardar) · clic derecho en un || menu du jeu (réglages, TEST, sauvegarde) · clic droit sur un || menu do jogo (ajustes, TESTE, salvar) · clique direito num || Spielmenü (Einstellungen, TEST, speichern) · Rechtsklick auf einen || गेम मेनू (सेटिंग्स, टेस्ट, सेव) · राइट-क्लिक करें
+to write its script · || para escribir su script · || pour écrire son script · || para escrever o script · || um sein Skript zu schreiben · || उसकी स्क्रिप्ट लिखने के लिए ·
+game menu · right-click a command block to script it || menú del juego · clic derecho en un bloque de comandos para programarlo || menu du jeu · clic droit sur un bloc de commande pour le programmer || menu do jogo · clique direito num bloco de comando para programar || Spielmenü · Rechtsklick auf einen Befehlsblock zum Skripten || गेम मेनू · स्क्रिप्ट लिखने के लिए कमांड ब्लॉक पर राइट-क्लिक
+the host || el anfitrión || l'hôte || o anfitrião || der Host || होस्ट
+Right-click the command block to write its script || Clic derecho en el bloque de comandos para escribir su script || Clic droit sur le bloc de commande pour écrire son script || Clique direito no bloco de comando para escrever o script || Rechtsklick auf den Befehlsblock, um sein Skript zu schreiben || स्क्रिप्ट लिखने के लिए कमांड ब्लॉक पर राइट-क्लिक करें
+Command block removed · place one here again to get its script back || Bloque de comandos quitado · coloca otro aquí para recuperar su script || Bloc de commande retiré · reposes-en un ici pour récupérer son script || Bloco de comando removido · coloque um aqui de novo para recuperar o script || Befehlsblock entfernt · setz hier wieder einen, um das Skript zurückzubekommen || कमांड ब्लॉक हटाया · स्क्रिप्ट वापस पाने के लिए यहाँ फिर रखें
+Only the host can edit command blocks || Solo el anfitrión puede editar bloques de comandos || Seul l'hôte peut modifier les blocs de commande || Só o anfitrião pode editar blocos de comando || Nur der Host kann Befehlsblöcke bearbeiten || सिर्फ़ होस्ट कमांड ब्लॉक एडिट कर सकता है
+# Stations
+Dyed Fluff || Lana teñida || Laine teinte || Lã tingida || Gefärbte Wolle || रंगा ऊन
+Fluff + a dye || Lana + un tinte || Laine + une teinture || Lã + um corante || Wolle + ein Farbstoff || ऊन + एक रंग
+{n} Fluff make {n2} Carpet || {n} de lana hacen {n2} alfombras || {n} laine donnent {n2} tapis || {n} lã fazem {n2} tapetes || {n} Wolle ergeben {n2} Teppiche || {n} ऊन से {n2} कालीन
+Fluff from Silk || Lana de seda || Laine de soie || Lã de seda || Wolle aus Seide || रेशम से ऊन
+{n} Spider Silk || {n} seda de araña || {n} soie d'araignée || {n} seda de aranha || {n} Spinnenseide || {n} मकड़ी का रेशम
+Arrange items in the grid, or pick a recipe below || Coloca objetos en la cuadrícula o elige una receta abajo || Place des objets dans la grille, ou choisis une recette ci-dessous || Organize itens na grade ou escolha uma receita abaixo || Leg Items ins Raster oder wähle unten ein Rezept || ग्रिड में आइटम रखें, या नीचे रेसिपी चुनें
+Missing items for || Faltan objetos para || Objets manquants pour || Faltam itens para || Fehlende Items für || इसके लिए आइटम कम हैं
+No recipes match || Ninguna receta coincide || Aucune recette ne correspond || Nenhuma receita corresponde || Keine passenden Rezepte || कोई रेसिपी नहीं मिली
+Brewing {n}% || Preparando {n}% || Préparation {n} % || Preparando {n}% || Brauen {n} % || बन रहा है {n}%
+Add a water bottle (bottom slot) || Añade una botella de agua (hueco inferior) || Ajoute une fiole d'eau (emplacement du bas) || Adicione uma garrafa de água (espaço de baixo) || Füg eine Wasserflasche hinzu (unterer Platz) || पानी की बोतल डालें (नीचे वाला स्लॉट)
+That ingredient does nothing || Ese ingrediente no hace nada || Cet ingrédient ne fait rien || Esse ingrediente não faz nada || Diese Zutat bewirkt nichts || उस सामग्री से कुछ नहीं होता
+Put an ingredient in the top slot || Pon un ingrediente en el hueco superior || Mets un ingrédient dans l'emplacement du haut || Coloque um ingrediente no espaço de cima || Leg eine Zutat in den oberen Platz || ऊपर वाले स्लॉट में सामग्री डालें
+Melon: Healing · Berries: Regeneration · Bone or raw meat: Strength · Coal: Fire Resistance · Carrot: Night Vision · Apple: Speed · Drumstick: Jump · Mushroom: Invisibility || Sandía: curación · Bayas: regeneración · Hueso o carne cruda: fuerza · Carbón: resistencia al fuego · Zanahoria: visión nocturna · Manzana: velocidad · Muslo: salto · Champiñón: invisibilidad || Pastèque : soin · Baies : régénération · Os ou viande crue : force · Charbon : résistance au feu · Carotte : vision nocturne · Pomme : vitesse · Pilon : saut · Champignon : invisibilité || Melancia: cura · Frutinhas: regeneração · Osso ou carne crua: força · Carvão: resistência ao fogo · Cenoura: visão noturna · Maçã: velocidade · Coxa: pulo · Cogumelo: invisibilidade || Melone: Heilung · Beeren: Regeneration · Knochen oder rohes Fleisch: Stärke · Kohle: Feuerschutz · Karotte: Nachtsicht · Apfel: Tempo · Keule: Sprung · Pilz: Unsichtbarkeit || तरबूज़: उपचार · बेर: पुनर्जीवन · हड्डी या कच्चा मांस: ताक़त · कोयला: आग प्रतिरोध · गाजर: रात्रि दृष्टि · सेब: गति · लेग पीस: छलांग · मशरूम: अदृश्यता
+Cooking {n}% || Cocinando {n}% || Cuisson {n} % || Cozinhando {n}% || Kochen {n} % || पक रहा है {n}%
+Only raw food cooks here || Aquí solo se cocina comida cruda || Seule la nourriture crue cuit ici || Só comida crua cozinha aqui || Hier gart nur rohes Essen || यहाँ सिर्फ़ कच्चा खाना पकता है
+Put raw meat in the top slot || Pon carne cruda en el hueco superior || Mets de la viande crue en haut || Coloque carne crua no espaço de cima || Leg rohes Fleisch in den oberen Platz || ऊपर वाले स्लॉट में कच्चा मांस डालें
+Smelting {n}% || Fundiendo {n}% || Fonte {n} % || Fundindo {n}% || Schmelzen {n} % || पिघल रहा है {n}%
+Burning || Ardiendo || En combustion || Queimando || Brennt || जल रहा है
+Add fuel: coal, charcoal, logs or planks || Añade combustible: carbón, carbón vegetal, troncos o tablones || Ajoute du combustible : charbon, charbon de bois, bûches ou planches || Adicione combustível: carvão, carvão vegetal, troncos ou tábuas || Füg Brennstoff hinzu: Kohle, Holzkohle, Stämme oder Bretter || ईंधन डालें: कोयला, लकड़ी का कोयला, लट्ठे या तख़्ते
+Put ore, raw food, sand or logs in the top slot || Pon mena, comida cruda, arena o troncos en el hueco superior || Mets du minerai, de la nourriture crue, du sable ou des bûches en haut || Coloque minério, comida crua, areia ou troncos no espaço de cima || Leg Erz, rohes Essen, Sand oder Stämme in den oberen Platz || ऊपर वाले स्लॉट में अयस्क, कच्चा खाना, रेत या लट्ठे डालें
+Cooks raw meat, drumsticks and dino meat · no fuel needed || Cocina carne cruda, muslos y carne de dino · sin combustible || Cuit la viande crue, les pilons et la viande de dino · sans combustible || Cozinha carne crua, coxas e carne de dino · sem combustível || Gart rohes Fleisch, Keulen und Dinofleisch · kein Brennstoff nötig || कच्चा मांस, लेग पीस और डायनो मांस पकाता है · ईंधन नहीं चाहिए
+Raw iron/gold into ingots · raw food into cooked · sand into glass · logs into charcoal || Hierro/oro en bruto en lingotes · comida cruda en cocinada · arena en vidrio · troncos en carbón vegetal || Fer/or brut en lingots · nourriture crue en cuite · sable en verre · bûches en charbon de bois || Ferro/ouro bruto em barras · comida crua em cozida · areia em vidro · troncos em carvão vegetal || Roheisen/-gold zu Barren · rohes Essen zu gegartem · Sand zu Glas · Stämme zu Holzkohle || कच्चा लोहा/सोना से सिल्ली · कच्चे से पका खाना · रेत से काँच · लट्ठों से कोयला
+Put Fluff or Spider Silk in the thread slot || Pon lana o seda de araña en el hueco del hilo || Mets de la laine ou de la soie d'araignée dans l'emplacement du fil || Coloque lã ou seda de aranha no espaço do fio || Leg Wolle oder Spinnenseide in den Fadenplatz || धागे वाले स्लॉट में ऊन या मकड़ी का रेशम डालें
+Loom || Telar || Métier à tisser || Tear || Webstuhl || करघा
+Dyes: flowers, cactus, fern, ice, mushroom, bone, coal || Tintes: flores, cactus, helecho, hielo, champiñón, hueso, carbón || Teintures : fleurs, cactus, fougère, glace, champignon, os, charbon || Corantes: flores, cacto, samambaia, gelo, cogumelo, osso, carvão || Farbstoffe: Blumen, Kaktus, Farn, Eis, Pilz, Knochen, Kohle || रंग: फूल, कैक्टस, फ़र्न, बर्फ़, मशरूम, हड्डी, कोयला
+needs the 3x3 grid of a || necesita la cuadrícula 3x3 de una || nécessite la grille 3x3 d'un || precisa da grade 3x3 de uma || braucht das 3x3-Raster einer || इसके लिए 3x3 ग्रिड चाहिए:
+Fluff (any) || Lana (cualquiera) || Laine (n'importe laquelle) || Lã (qualquer) || Wolle (beliebig) || ऊन (कोई भी)
+· needs a Crafting Table || · necesita una mesa de trabajo || · nécessite un établi || · precisa de uma bancada || · braucht eine Werkbank || · क्राफ़्टिंग टेबल चाहिए
+· click to take, shift-click for all || · clic para coger, Shift+clic para todo || · clic pour prendre, Maj+clic pour tout || · clique para pegar, Shift+clique para tudo || · Klick zum Nehmen, Shift-Klick für alles || · लेने के लिए क्लिक, सब के लिए Shift-क्लिक
+Needs {t} || Necesita {t} || Nécessite {t} || Precisa de {t} || Braucht {t} || {t} चाहिए
+# Survival items
+Raw Iron || Hierro en bruto || Fer brut || Ferro bruto || Roheisen || कच्चा लोहा
+Raw Gold || Oro en bruto || Or brut || Ouro bruto || Rohgold || कच्चा सोना
+Flint || Pedernal || Silex || Sílex || Feuerstein || चकमक
+Hide || Piel || Peau || Couro || Fell || खाल
+Spider Silk || Seda de araña || Soie d'araignée || Seda de aranha || Spinnenseide || मकड़ी का रेशम
+Blast Powder || Pólvora || Poudre explosive || Pólvora || Sprengpulver || बारूद
+Raw Dino Meat || Carne de dino cruda || Viande de dino crue || Carne de dino crua || Rohes Dinofleisch || कच्चा डायनो मांस
+Raw Drumstick || Muslo crudo || Pilon cru || Coxa crua || Rohe Keule || कच्चा लेग पीस
+Roast Drumstick || Muslo asado || Pilon rôti || Coxa assada || Gebratene Keule || भुना लेग पीस
+Mushroom Stew || Guiso de champiñones || Ragoût de champignons || Ensopado de cogumelos || Pilzeintopf || मशरूम स्टू
+Bone Pickaxe || Pico de hueso || Pioche en os || Picareta de osso || Knochenspitzhacke || हड्डी की कुदाल
+Bone Axe || Hacha de hueso || Hache en os || Machado de osso || Knochenaxt || हड्डी की कुल्हाड़ी
+Bone Shovel || Pala de hueso || Pelle en os || Pá de osso || Knochenschaufel || हड्डी का फावड़ा
+Rex Fang || Colmillo de rex || Croc de rex || Presa de rex || Rex-Zahn || रेक्स का दाँत
+Fang Spear || Lanza de colmillo || Lance-croc || Lança de presa || Zahnspeer || दाँत भाला
+Saddle || Silla de montar || Selle || Sela || Sattel || काठी
+Right-click a horse to saddle it, then right-click with an empty hand to ride || Clic derecho en un caballo para ensillarlo y luego clic derecho con la mano vacía para montar || Clic droit sur un cheval pour le seller, puis clic droit main vide pour le monter || Clique direito num cavalo para selar, depois clique direito de mão vazia para montar || Rechtsklick auf ein Pferd zum Satteln, dann mit leerer Hand rechtsklicken zum Reiten || घोड़े पर काठी के लिए राइट-क्लिक करें, फिर ख़ाली हाथ से राइट-क्लिक कर सवारी करें
+Bucket || Cubo || Seau || Balde || Eimer || बाल्टी
+Right-click water or lava to scoop it up, or a cow for milk || Clic derecho en agua o lava para recogerla, o en una vaca para leche || Clic droit sur de l'eau ou de la lave pour la récupérer, ou sur une vache pour du lait || Clique direito em água ou lava para pegar, ou numa vaca para leite || Rechtsklick auf Wasser oder Lava zum Schöpfen, oder auf eine Kuh für Milch || पानी या लावा भरने के लिए राइट-क्लिक करें, या दूध के लिए गाय पर
+Water Bucket || Cubo de agua || Seau d'eau || Balde de água || Wassereimer || पानी की बाल्टी
+Right-click to pour the water out || Clic derecho para echar el agua || Clic droit pour verser l'eau || Clique direito para despejar a água || Rechtsklick zum Ausgießen des Wassers || पानी उड़ेलने के लिए राइट-क्लिक करें
+Lava Bucket || Cubo de lava || Seau de lave || Balde de lava || Lavaeimer || लावा की बाल्टी
+Right-click to pour the lava out. Careful || Clic derecho para echar la lava. Cuidado || Clic droit pour verser la lave. Attention || Clique direito para despejar a lava. Cuidado || Rechtsklick zum Ausgießen der Lava. Vorsicht || लावा उड़ेलने के लिए राइट-क्लिक करें। सावधान
+Milk Bucket || Cubo de leche || Seau de lait || Balde de leite || Milcheimer || दूध की बाल्टी
+Right-click to drink: clears every potion effect || Clic derecho para beber: elimina todos los efectos de pociones || Clic droit pour boire : retire tous les effets de potion || Clique direito para beber: remove todos os efeitos de poção || Rechtsklick zum Trinken: entfernt alle Trankeffekte || पीने के लिए राइट-क्लिक: सारे दवा असर हटाता है
+Snowball || Bola de nieve || Boule de neige || Bola de neve || Schneeball || बर्फ़ का गोला
+Right-click to throw: knocks players and mobs back || Clic derecho para lanzar: empuja a jugadores y criaturas || Clic droit pour lancer : repousse joueurs et créatures || Clique direito para jogar: empurra jogadores e criaturas || Rechtsklick zum Werfen: stößt Spieler und Mobs zurück || फेंकने के लिए राइट-क्लिक: खिलाड़ी और जीव पीछे धकेलता है
+Egg || Huevo || Œuf || Ovo || Ei || अंडा
+Right-click to throw. Sometimes a chick hatches || Clic derecho para lanzar. A veces sale un pollito || Clic droit pour lancer. Parfois un poussin éclot || Clique direito para jogar. Às vezes nasce um pintinho || Rechtsklick zum Werfen. Manchmal schlüpft ein Küken || फेंकने के लिए राइट-क्लिक। कभी-कभी चूज़ा निकलता है
+Hold right-click to block hits and arrows from the front (you move slower) || Mantén clic derecho para bloquear golpes y flechas de frente (te mueves más lento) || Maintiens clic droit pour bloquer coups et flèches de face (tu bouges plus lentement) || Segure clique direito para bloquear golpes e flechas pela frente (você anda mais devagar) || Rechtsklick halten, um Schläge und Pfeile von vorn zu blocken (du bist langsamer) || सामने से वार और तीर रोकने के लिए राइट-क्लिक दबाए रखें (आप धीमे चलेंगे)
+Crossbow || Ballesta || Arbalète || Besta || Armbrust || क्रॉसबो
+Hold right-click to load an arrow, then right-click to fire a strong shot || Mantén clic derecho para cargar una flecha y luego clic derecho para un disparo fuerte || Maintiens clic droit pour charger une flèche, puis clic droit pour un tir puissant || Segure clique direito para carregar uma flecha, depois clique direito para um tiro forte || Rechtsklick halten zum Laden, dann Rechtsklick für einen starken Schuss || तीर लोड करने के लिए राइट-क्लिक दबाए रखें, फिर ज़ोरदार वार के लिए राइट-क्लिक
+Fishing Rod || Caña de pescar || Canne à pêche || Vara de pesca || Angel || मछली पकड़ने की छड़
+Right-click to cast into water. When the float dips, right-click to reel in || Clic derecho para lanzar al agua. Cuando el flotador se hunda, clic derecho para recoger || Clic droit pour lancer dans l'eau. Quand le bouchon plonge, clic droit pour remonter || Clique direito para lançar na água. Quando a boia afundar, clique direito para puxar || Rechtsklick zum Auswerfen. Wenn der Schwimmer taucht, Rechtsklick zum Einholen || पानी में डालने के लिए राइट-क्लिक। तैरता हिस्सा डूबे तो खींचने के लिए राइट-क्लिक
+Raw Salmon || Salmón crudo || Saumon cru || Salmão cru || Roher Lachs || कच्चा सैल्मन
+Cooked Salmon || Salmón cocinado || Saumon cuit || Salmão cozido || Gebratener Lachs || पका सैल्मन
+Puffer Fish || Pez globo || Poisson-globe || Baiacu || Kugelfisch || पफ़र मछली
+Potion of Slowness (30s) || Poción de lentitud (30 s) || Potion de lenteur (30 s) || Poção de lentidão (30 s) || Trank der Langsamkeit (30 s) || धीमेपन की दवा (30 से.)
+Potion of Poison (20s) || Poción de veneno (20 s) || Potion de poison (20 s) || Poção de veneno (20 s) || Gifttrank (20 s) || ज़हर की दवा (20 से.)
+Splash {t} || {t} arrojadiza || {t} jetable || {t} arremessável || Wurf-{t} || फेंकने वाली {t}
+Right-click to throw: the effect hits everyone where it bursts || Clic derecho para lanzar: el efecto alcanza a todos donde estalla || Clic droit pour lancer : l'effet touche tous ceux autour de l'impact || Clique direito para jogar: o efeito atinge todos onde estourar || Rechtsklick zum Werfen: Der Effekt trifft alle am Aufprallort || फेंकने के लिए राइट-क्लिक: जहाँ फूटे वहाँ सब पर असर
+Spark Striker || Encendedor || Briquet || Isqueiro || Funkenschläger || चिंगारी पत्थर
+Right-click TNT to light it, or the inside of an obsidian frame to open a Rift Portal || Clic derecho en TNT para encenderla, o dentro de un marco de obsidiana para abrir un portal de grieta || Clic droit sur de la TNT pour l'allumer, ou dans un cadre d'obsidienne pour ouvrir un portail de faille || Clique direito na TNT para acender, ou dentro de uma moldura de obsidiana para abrir um portal da fenda || Rechtsklick auf TNT zum Zünden, oder ins Innere eines Obsidianrahmens, um ein Riss-Portal zu öffnen || TNT जलाने के लिए राइट-क्लिक करें, या दरार पोर्टल खोलने के लिए ओब्सीडियन फ़्रेम के अंदर
+Ember Rod || Vara de brasa || Bâton de braise || Vara de brasa || Glutstab || अंगार छड़
+Ember Dust || Polvo de brasa || Poudre de braise || Pó de brasa || Glutstaub || अंगार धूल
+Seeker Eye || Ojo buscador || Œil chercheur || Olho buscador || Suchauge || खोजी आँख
+Right-click to see which way the nearest stronghold lies · right-click a Seeker Frame to fill it || Clic derecho para ver hacia dónde está la fortaleza más cercana · clic derecho en un marco buscador para llenarlo || Clic droit pour voir où est la forteresse la plus proche · clic droit sur un cadre chercheur pour le remplir || Clique direito para ver para onde fica a fortaleza mais próxima · clique direito numa moldura buscadora para preencher || Rechtsklick zeigt die Richtung der nächsten Festung · Rechtsklick auf einen Sucherrahmen füllt ihn || सबसे पास का क़िला किस ओर है देखने के लिए राइट-क्लिक · खोजी फ़्रेम भरने के लिए उस पर राइट-क्लिक
+Glider Wings || Alas planeadoras || Ailes planeuses || Asas planadoras || Gleitflügel || ग्लाइडर पंख
+Wear in the chest slot. Jump while falling to glide; look down to dive, up to climb || Póntelas en el hueco del pecho. Salta mientras caes para planear; mira abajo para bajar en picado, arriba para subir || Porte-les à la place du torse. Saute en tombant pour planer ; regarde en bas pour plonger, en haut pour monter || Use no espaço do peito. Pule enquanto cai para planar; olhe para baixo para mergulhar, para cima para subir || Im Brustplatz tragen. Im Fallen springen zum Gleiten; nach unten schauen zum Sturzflug, nach oben zum Steigen || छाती वाले स्लॉट में पहनें। गिरते समय कूदकर उड़ें; नीचे देखें तो गोता, ऊपर देखें तो चढ़ाई
+Sky Rocket || Cohete || Fusée || Foguete || Himmelsrakete || आसमानी रॉकेट
+Right-click while gliding for a burst of speed || Clic derecho mientras planeas para acelerar || Clic droit en planant pour un coup de vitesse || Clique direito enquanto plana para acelerar || Rechtsklick beim Gleiten für einen Geschwindigkeitsschub || उड़ते समय रफ़्तार के लिए राइट-क्लिक
+Shell Shard || Fragmento de concha || Éclat de coquille || Fragmento de concha || Schalensplitter || खोल का टुकड़ा
+Wyrm Scale || Escama de Wyrm || Écaille de Wyrm || Escama de Wyrm || Wyrm-Schuppe || वर्म शल्क
+Right-click to throw. You teleport to where it lands || Clic derecho para lanzar. Te teletransportas donde caiga || Clic droit pour lancer. Tu te téléportes là où il atterrit || Clique direito para jogar. Você teleporta para onde cair || Rechtsklick zum Werfen. Du teleportierst dich dorthin, wo es landet || फेंकने के लिए राइट-क्लिक। जहाँ गिरे वहाँ टेलीपोर्ट होंगे
+Torch || Antorcha || Torche || Tocha || Fackel || मशाल
+Bedroll || Saco de dormir || Sac de couchage || Saco de dormir || Schlafsack || बिस्तर
+Campfire || Hoguera || Feu de camp || Fogueira || Lagerfeuer || अलाव
+Stove || Fogón || Poêle || Fogão || Herd || चूल्हा
+Brewing Stand || Soporte de pociones || Alambic || Suporte de poções || Braustand || दवा स्टैंड
+Private Chest || Cofre privado || Coffre privé || Baú privado || Private Truhe || निजी संदूक
+Trading Machine || Máquina de intercambio || Machine d'échange || Máquina de troca || Handelsautomat || सौदा मशीन
+Private Block || Bloque privado || Bloc privé || Bloco privado || Privatblock || निजी ब्लॉक
+Motorbike Key || Llave de moto || Clé de moto || Chave da moto || Motorradschlüssel || मोटरबाइक चाबी
+Car Key || Llave de coche || Clé de voiture || Chave do carro || Autoschlüssel || कार चाबी
+Pickup Truck Key || Llave de camioneta || Clé de pick-up || Chave da picape || Pickup-Schlüssel || पिकअप चाबी
+Offroader Key || Llave de todoterreno || Clé de tout-terrain || Chave do off-road || Geländewagenschlüssel || ऑफ़रोडर चाबी
+Boat Key || Llave de barco || Clé de bateau || Chave do barco || Bootsschlüssel || नाव चाबी
+{t} Key || Llave de {t} || Clé de {t} || Chave de {t} || {t}-Schlüssel || {t} चाबी
+Wheel || Rueda || Roue || Roda || Rad || पहिया
+# Vehicles
+Car || Coche || Voiture || Carro || Auto || कार
+Supercar || Superdeportivo || Supercar || Superesportivo || Supersportwagen || सुपरकार
+Pickup Truck || Camioneta || Pick-up || Picape || Pickup || पिकअप
+Van || Furgoneta || Camionnette || Van || Transporter || वैन
+Truck || Camión || Camion || Caminhão || Lastwagen || ट्रक
+Offroader || Todoterreno || Tout-terrain || Off-road || Geländewagen || ऑफ़रोडर
+Motorbike || Moto || Moto || Moto || Motorrad || मोटरबाइक
+Boat || Barco || Bateau || Barco || Boot || नाव
+Helicopter || Helicóptero || Hélicoptère || Helicóptero || Hubschrauber || हेलीकॉप्टर
+Plane || Avión || Avion || Avião || Flugzeug || हवाई जहाज़
+Right-click the ground to park a {t} here · E to get in || Clic derecho en el suelo para aparcar un {t} aquí · E para subir || Clic droit au sol pour garer un(e) {t} ici · E pour monter || Clique direito no chão para estacionar um {t} aqui · E para entrar || Rechtsklick auf den Boden, um hier ein(en) {t} zu parken · E zum Einsteigen || यहाँ {t} खड़ी करने के लिए ज़मीन पर राइट-क्लिक · बैठने के लिए E
+Too many vehicles in this world || Demasiados vehículos en este mundo || Trop de véhicules dans ce monde || Veículos demais neste mundo || Zu viele Fahrzeuge in dieser Welt || इस दुनिया में बहुत सारी गाड़ियाँ हैं
+You are a passenger · || Eres pasajero · || Tu es passager · || Você é passageiro · || Du bist Beifahrer · || आप सवारी हैं ·
+to get out · || para bajar · || pour descendre · || para sair · || zum Aussteigen · || उतरने के लिए ·
+to get out || para bajar || pour descendre || para sair || zum Aussteigen || उतरने के लिए
+fly forward/back · || volar adelante/atrás · || voler avant/arrière · || voar frente/trás · || vor/zurück fliegen · || आगे/पीछे उड़ें ·
+turn · || girar · || tourner · || virar · || drehen · || मुड़ें ·
+climb · || subir · || monter · || subir · || steigen · || चढ़ें ·
+descend · || bajar · || descendre · || descer · || sinken · || उतरें ·
+get out || bajar || descendre || sair || aussteigen || उतरें
+throttle up · || acelerar · || accélérer · || acelerar · || Gas geben · || रफ़्तार बढ़ाएँ ·
+throttle down · || desacelerar · || ralentir · || desacelerar · || Gas wegnehmen · || रफ़्तार घटाएँ ·
+pull up · || subir el morro · || cabrer · || levantar o nariz · || hochziehen · || ऊपर खींचें ·
+nose down · || bajar el morro · || piquer · || baixar o nariz · || Nase runter · || नीचे झुकें ·
+or mouse to bank · || o ratón para inclinar · || ou souris pour incliner · || ou mouse para inclinar · || oder Maus zum Neigen · || या झुकाने के लिए माउस ·
+drive / brake · || conducir / frenar · || rouler / freiner · || dirigir / frear · || fahren / bremsen · || चलाएँ / ब्रेक ·
+steer · || dirigir · || diriger · || guiar · || lenken · || मोड़ें ·
+handbrake · || freno de mano · || frein à main · || freio de mão · || Handbremse · || हैंडब्रेक ·
+get out · || bajar · || descendre · || sair · || aussteigen · || उतरें ·
+Not enough room for a || No hay espacio para un || Pas assez de place pour un(e) || Não há espaço para um || Nicht genug Platz für || इसके लिए जगह नहीं:
+Boats go on || Los barcos van en el || Les bateaux vont sur l' || Barcos vão na || Boote fahren auf || नावें चलती हैं
+{t} is full || {t} está lleno || {t} est plein || {t} está cheio || {t} ist voll || {t} भरा है
+Drive {t} || Conducir {t} || Conduire {t} || Dirigir {t} || {t} fahren || {t} चलाएँ
+Ride in {t} || Subir a {t} || Monter dans {t} || Andar em {t} || In {t} mitfahren || {t} में बैठें
+· passenger || · pasajero || · passager || · passageiro || · Beifahrer || · सवारी
+ALT {n} || ALT {n} || ALT {n} || ALT {n} || HÖHE {n} || ऊँचाई {n}
+PULL UP (S) || ¡SUBE! (S) || REDRESSE (S) || SUBA (S) || HOCHZIEHEN (S) || ऊपर खींचें (S)
+ROTOR SPIN-UP || ARRANCANDO ROTOR || DÉMARRAGE DU ROTOR || LIGANDO ROTOR || ROTOR LÄUFT AN || रोटर चालू हो रहा है
+Open / close || Abrir / cerrar || Ouvrir / fermer || Abrir / fechar || Öffnen / schließen || खोलें / बंद करें
+Sit || Sentarse || S'asseoir || Sentar || Sitzen || बैठें
+Use || Usar || Utiliser || Usar || Benutzen || इस्तेमाल करें
+· it hums and shows a blocky screensaver || · zumba y muestra un salvapantallas de bloques || · il ronronne et affiche un écran de veille en blocs || · zumbe e mostra uma proteção de tela de blocos || · er summt und zeigt einen Block-Bildschirmschoner || · यह गूँजता है और ब्लॉकी स्क्रीनसेवर दिखाता है
+Sitting · move or jump to stand up || Sentado · muévete o salta para levantarte || Assis · bouge ou saute pour te lever || Sentado · mexa-se ou pule para levantar || Sitzend · beweg dich oder spring zum Aufstehen || बैठे हैं · उठने के लिए चलें या कूदें
+# Mobs
+Raptor || Raptor || Raptor || Raptor || Raptor || रैप्टर
+Triceratops || Triceratops || Tricératops || Tricerátops || Triceratops || ट्राइसेराटॉप्स
+Stegosaurus || Estegosaurio || Stégosaure || Estegossauro || Stegosaurus || स्टेगोसॉरस
+Skeleton || Esqueleto || Squelette || Esqueleto || Skelett || कंकाल
+Mummy || Momia || Momie || Múmia || Mumie || ममी
+Spider || Araña || Araignée || Aranha || Spinne || मकड़ी
+Boomer || Explosivo || Explosif || Explosivo || Knaller || धमाकेदार
+Horse || Caballo || Cheval || Cavalo || Pferd || घोड़ा
+Wolf || Lobo || Loup || Lobo || Wolf || भेड़िया
+Goat || Cabra || Chèvre || Cabra || Ziege || बकरी
+Bear || Oso || Ours || Urso || Bär || भालू
+Snow Bear || Oso polar || Ours polaire || Urso-polar || Eisbär || ध्रुवीय भालू
+Bat || Murciélago || Chauve-souris || Morcego || Fledermaus || चमगादड़
+Gloom Crawler || Reptador sombrío || Rampant des ténèbres || Rastejante sombrio || Düsterkriecher || अँधेरा रेंगने वाला
+Hexer || Hechicero || Sorcier || Feiticeiro || Hexer || टोनहा
+Scholar || Erudito || Érudit || Estudioso || Gelehrter || विद्वान
+Butcher || Carnicero || Boucher || Açougueiro || Metzger || क़साई
+Healer || Curandero || Guérisseur || Curandeiro || Heiler || वैद्य
+# Biomes and styles
+Beach || Playa || Plage || Praia || Strand || समुद्र तट
+Forest || Bosque || Forêt || Floresta || Wald || वन
+Desert || Desierto || Désert || Deserto || Wüste || रेगिस्तान
+Snowy Taiga || Taiga nevada || Taïga enneigée || Taiga nevada || Verschneite Taiga || बर्फ़ीला टैगा
+Mountains || Montañas || Montagnes || Montanhas || Berge || पहाड़
+Volcano || Volcán || Volcan || Vulcão || Vulkan || ज्वालामुखी
+Swamp || Pantano || Marais || Pântano || Sumpf || दलदल
+Savanna || Sabana || Savane || Savana || Savanne || सवाना
+Cherry Grove || Arboleda de cerezos || Cerisaie || Bosque de cerejeiras || Kirschhain || चेरी कुंज
+Badlands || Tierras baldías || Badlands || Terras áridas || Ödland || बंजर भूमि
+Mushroom Fields || Campos de champiñones || Champs de champignons || Campos de cogumelos || Pilzfelder || मशरूम के मैदान
+Taiga || Taiga || Taïga || Taiga || Taiga || टैगा
+Ice Spikes || Picos de hielo || Pics de glace || Picos de gelo || Eisstacheln || बर्फ़ की कीलें
+Modern city || Ciudad moderna || Ville moderne || Cidade moderna || Moderne Stadt || आधुनिक शहर
+Old town || Casco antiguo || Vieille ville || Cidade velha || Altstadt || पुराना शहर
+Temple || Templo || Temple || Templo || Tempel || मंदिर
+Sci-fi || Ciencia ficción || Science-fiction || Ficção científica || Sci-Fi || साइंस-फ़ाई
+Wild west || Lejano oeste || Far West || Velho oeste || Wilder Westen || जंगली पश्चिम
+Tropical || Tropical || Tropical || Tropical || Tropisch || उष्णकटिबंधीय
+Old harbour || Puerto antiguo || Vieux port || Porto antigo || Alter Hafen || पुराना बंदरगाह
+Snow village || Pueblo nevado || Village enneigé || Vila nevada || Schneedorf || बर्फ़ीला गाँव
+Neon city || Ciudad neón || Ville néon || Cidade neon || Neonstadt || नियॉन शहर
+Desert fort || Fuerte del desierto || Fort du désert || Forte do deserto || Wüstenfort || रेगिस्तानी क़िला

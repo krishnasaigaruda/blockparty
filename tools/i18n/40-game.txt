@@ -1,0 +1,541 @@
+# In-game: HUD, pause, tab list, inventory, deaths, generic messages
+Loading mods… || Cargando mods… || Chargement des mods… || Carregando mods… || Mods laden… || मॉड लोड हो रहे हैं…
+Connecting… || Conectando… || Connexion… || Conectando… || Verbinde… || जुड़ रहे हैं…
+HP || PV || PV || PV || LP || HP
+{n} players || {n} jugadores || {n} joueurs || {n} jogadores || {n} Spieler || {n} खिलाड़ी
+RANK || RANGO || RANG || RANK || RANG || रैंक
+PLAYER || JUGADOR || JOUEUR || JOGADOR || SPIELER || खिलाड़ी
+PING || PING || PING || PING || PING || पिंग
+YOU || TÚ || TOI || VOCÊ || DU || आप
+Inventory || Inventario || Inventaire || Inventário || Inventar || इन्वेंटरी
+Click to move · Right-click to split · Shift-click quick move · E to close || Clic para mover · Clic der. para dividir · Shift+clic mover rápido · E para cerrar || Clic pour déplacer · Clic droit pour diviser · Maj+clic déplacement rapide · E pour fermer || Clique para mover · Clique dir. para dividir · Shift+clique mover rápido · E para fechar || Klicken zum Verschieben · Rechtsklick zum Teilen · Shift-Klick schnell verschieben · E zum Schließen || हिलाने के लिए क्लिक · बाँटने के लिए राइट-क्लिक · Shift-क्लिक जल्दी हिलाएँ · बंद करने के लिए E
+SKINS || ASPECTOS || SKINS || SKINS || SKINS || स्किन
+Outfits || Atuendos || Tenues || Roupas || Outfits || पोशाक
+Menu || Menú || Menu || Menu || Menü || मेनू
+Mic on || Micro activo || Micro activé || Microfone ligado || Mikro an || माइक चालू
+Muted || Silenciado || Muet || Mudo || Stumm || म्यूट
+Talk || Hablar || Parler || Falar || Sprechen || बोलें
+LEVEL {n} || NIVEL {n} || NIVEAU {n} || NÍVEL {n} || LEVEL {n} || लेवल {n}
+LV {n} || NV {n} || NIV {n} || NV {n} || LV {n} || LV {n}
+NEEDED || NECESARIO || REQUIS || NECESSÁRIO || BENÖTIGT || ज़रूरी
+LEVEL {n} NEEDED || NIVEL {n} NECESARIO || NIVEAU {n} REQUIS || NÍVEL {n} NECESSÁRIO || LEVEL {n} BENÖTIGT || लेवल {n} ज़रूरी
+HUB SHOP || TIENDA DEL INICIO || BOUTIQUE DU HUB || LOJA DO HUB || HUB-SHOP || हब दुकान
+{t} Shop || Tienda de {t} || Boutique {t} || Loja de {t} || {t}-Shop || {t} दुकान
+Nothing here right now. || Ahora mismo no hay nada. || Rien pour le moment. || Nada aqui agora. || Gerade ist hier nichts. || अभी यहाँ कुछ नहीं।
+Click to equip. Locked items open as you level up. || Clic para equipar. Los objetos bloqueados se abren al subir de nivel. || Clic pour équiper. Les objets verrouillés se débloquent en montant de niveau. || Clique para equipar. Itens bloqueados abrem conforme você sobe de nível. || Klicken zum Ausrüsten. Gesperrte Items öffnen sich mit steigendem Level. || पहनने के लिए क्लिक करें। लेवल बढ़ने पर बंद आइटम खुलते हैं।
+· {n} real players || · {n} jugadores reales || · {n} vrais joueurs || · {n} jogadores reais || · {n} echte Spieler || · {n} असली खिलाड़ी
+· Room || · Sala || · Salon || · Sala || · Raum || · रूम
+{n} in this room || {n} en esta sala || {n} dans ce salon || {n} nesta sala || {n} in diesem Raum || इस रूम में {n}
+ON || SÍ || OUI || SIM || AN || चालू
+OFF || NO || NON || NÃO || AUS || बंद
+Placing || Colocar || Poser || Colocar || Setzen || रखना
+Breaking || Romper || Casser || Quebrar || Abbauen || तोड़ना
+ROOM RULES || REGLAS DE LA SALA || RÈGLES DU SALON || REGRAS DA SALA || RAUMREGELN || रूम के नियम
+NO BUILD || SIN CONSTRUIR || PAS DE CONSTRUCTION || SEM CONSTRUIR || KEIN BAUEN || निर्माण बंद
+CAN BUILD || PUEDE CONSTRUIR || PEUT CONSTRUIRE || PODE CONSTRUIR || DARF BAUEN || निर्माण चालू
+OP || OP || OP || OP || OP || OP
+MAKE OP || DAR OP || RENDRE OP || DAR OP || ZUM OP MACHEN || OP बनाएँ
+KICK || EXPULSAR || EXPULSER || EXPULSAR || KICKEN || निकालें
+TP TO || IR A || TP VERS || IR ATÉ || TP ZU || पास जाएँ
+BRING || TRAER || AMENER || TRAZER || HOLEN || बुलाएँ
+HEAL || CURAR || SOIGNER || CURAR || HEILEN || ठीक करें
+KILL || ELIMINAR || TUER || ELIMINAR || TÖTEN || ख़त्म करें
+KILLS || BAJAS || ÉLIMS || ABATES || KILLS || किल
+DEATHS || MUERTES || MORTS || MORTES || TODE || मौतें
+Click a player to see their profile and add them as a friend. || Haz clic en un jugador para ver su perfil y añadirlo como amigo. || Clique sur un joueur pour voir son profil et l'ajouter en ami. || Clique num jogador para ver o perfil e adicionar como amigo. || Klicke einen Spieler an, um sein Profil zu sehen und ihn als Freund hinzuzufügen. || प्रोफ़ाइल देखने और दोस्त बनाने के लिए खिलाड़ी पर क्लिक करें।
+ROOM OWNER || DUEÑO DE LA SALA || PROPRIO DU SALON || DONO DA SALA || RAUMBESITZER || रूम मालिक
+ACCEPT REQUEST || ACEPTAR SOLICITUD || ACCEPTER LA DEMANDE || ACEITAR PEDIDO || ANFRAGE ANNEHMEN || रिक्वेस्ट मानें
+ADD FRIEND || AÑADIR AMIGO || AJOUTER EN AMI || ADICIONAR AMIGO || FREUND HINZUFÜGEN || दोस्त जोड़ें
+SENDING… || ENVIANDO… || ENVOI… || ENVIANDO… || SENDE… || भेज रहे हैं…
+View profile || Ver perfil || Voir le profil || Ver perfil || Profil ansehen || प्रोफ़ाइल देखें
+Everyone healed || Todos curados || Tout le monde est soigné || Todos curados || Alle geheilt || सब ठीक हो गए
+Infected || Infectado || Infecté || Infectado || Infiziert || संक्रमित
+Survivors || Supervivientes || Survivants || Sobreviventes || Überlebende || सर्वाइवर
+Team || Equipo || Équipe || Time || Team || टीम
+HOST || ANFITRIÓN || HÔTE || ANFITRIÃO || HOST || होस्ट
+Your look when you get infected. || Tu aspecto cuando te infectan. || Ton look quand tu es infecté. || Seu visual quando for infectado. || Dein Aussehen, wenn du infiziert wirst. || संक्रमित होने पर आपका लुक।
+Changes show on your character right away. || Los cambios se ven en tu personaje al instante. || Les changements s'affichent tout de suite sur ton perso. || As mudanças aparecem no personagem na hora. || Änderungen siehst du sofort an deiner Figur. || बदलाव तुरंत आपके किरदार पर दिखते हैं।
+in game || en el juego || en jeu || no jogo || im Spiel || गेम में
+Empty || Vacío || Vide || Vazio || Leer || ख़ाली
+WHEEL || RUEDA || ROUE || RODA || RAD || व्हील
+Pick a slot, then click an emote || Elige un hueco y luego un gesto || Choisis un emplacement, puis un emote || Escolha um espaço e depois um emote || Wähle einen Platz, dann ein Emote || एक स्लॉट चुनें, फिर इमोट पर क्लिक करें
+SLOT {n} || HUECO {n} || EMPL. {n} || ESPAÇO {n} || PLATZ {n} || स्लॉट {n}
+Owned emotes go into the selected wheel slot. || Los gestos que tienes van al hueco elegido de la rueda. || Tes emotes vont dans l'emplacement choisi de la roue. || Seus emotes vão para o espaço escolhido da roda. || Deine Emotes kommen in den gewählten Radplatz. || आपके इमोट चुने गए व्हील स्लॉट में जाते हैं।
+Buy it in the hub shop, then equip it here || Cómpralo en la tienda del inicio y equípalo aquí || Achète-le dans la boutique du hub, puis équipe-le ici || Compre na loja do hub e equipe aqui || Kauf es im Hub-Shop und rüste es hier aus || हब दुकान से ख़रीदें, फिर यहाँ पहनें
+Damage || Daño || Dégâts || Dano || Schaden || नुक़सान
+Fire rate || Cadencia || Cadence || Cadência || Feuerrate || फ़ायर रेट
+Magazine || Cargador || Chargeur || Pente || Magazin || मैगज़ीन
+Range || Alcance || Portée || Alcance || Reichweite || रेंज
+Accuracy || Precisión || Précision || Precisão || Genauigkeit || सटीकता
+· not owned yet || · aún no es tuyo || · pas encore acquis || · ainda não é seu || · noch nicht in deinem Besitz || · अभी आपका नहीं
+Loops || En bucle || En boucle || Em loop || Wiederholt || दोहराता है
+PUT IN SLOT {n} || PONER EN HUECO {n} || METTRE EN EMPL. {n} || PÔR NO ESPAÇO {n} || IN PLATZ {n} || स्लॉट {n} में रखें
+IN SLOT {n} || EN HUECO {n} || EN EMPL. {n} || NO ESPAÇO {n} || IN PLATZ {n} || स्लॉट {n} में
+Reach level {n} to unlock {t} || Llega al nivel {n} para desbloquear {t} || Atteins le niveau {n} pour débloquer {t} || Chegue ao nível {n} para desbloquear {t} || Erreiche Level {n}, um {t} freizuschalten || {t} खोलने के लिए लेवल {n} तक पहुँचें
+{t} is sold in the hub shop || {t} se vende en la tienda del inicio || {t} est vendu dans la boutique du hub || {t} é vendido na loja do hub || {t} gibt es im Hub-Shop || {t} हब दुकान में बिकता है
+{t} unlocked! || ¡{t} desbloqueado! || {t} débloqué ! || {t} desbloqueado! || {t} freigeschaltet! || {t} अनलॉक!
+Not enough money || No tienes suficiente dinero || Pas assez d'argent || Dinheiro insuficiente || Nicht genug Geld || पैसे कम हैं
+Not available || No disponible || Indisponible || Indisponível || Nicht verfügbar || उपलब्ध नहीं
+Release Q to play || Suelta Q para reproducir || Relâche Q pour jouer || Solte Q para tocar || Q loslassen zum Abspielen || चलाने के लिए Q छोड़ें
+Move the mouse, then click || Mueve el ratón y haz clic || Bouge la souris, puis clique || Mova o mouse e clique || Bewege die Maus, dann klicke || माउस हिलाएँ, फिर क्लिक करें
+Aim with the mouse || Apunta con el ratón || Vise avec la souris || Mire com o mouse || Mit der Maus zielen || माउस से निशाना लगाएँ
+You can't emote right now || Ahora no puedes hacer gestos || Tu ne peux pas faire d'emote maintenant || Você não pode fazer emotes agora || Du kannst gerade kein Emote machen || अभी इमोट नहीं कर सकते
+NO TEAM || SIN EQUIPO || SANS ÉQUIPE || SEM TIME || KEIN TEAM || कोई टीम नहीं
+· {n} online || · {n} en línea || · {n} en ligne || · {n} online || · {n} online || · {n} ऑनलाइन
+Online wasn't available, so this is an offline game with bots. || El modo en línea no estaba disponible, así que es una partida sin conexión con bots. || Le jeu en ligne n'était pas dispo, c'est donc une partie hors ligne avec des bots. || O online não estava disponível, então é um jogo offline com bots. || Online war nicht verfügbar, deshalb ist das ein Offline-Spiel mit Bots. || ऑनलाइन उपलब्ध नहीं था, इसलिए यह बॉट्स के साथ ऑफ़लाइन गेम है।
+Room code || Código de sala || Code du salon || Código da sala || Raumcode || रूम कोड
+· share it with friends · press || · compártelo con amigos · pulsa || · partage-le avec tes amis · appuie sur || · compartilhe com amigos · aperte || · teile ihn mit Freunden · drücke || · दोस्तों से शेयर करें · दबाएँ
+to start || para empezar || pour commencer || para começar || zum Starten || शुरू करने के लिए
+Looking for players… bots will fill empty spots when the countdown ends || Buscando jugadores… los bots ocuparán los huecos cuando acabe la cuenta atrás || Recherche de joueurs… des bots rempliront les places à la fin du compte à rebours || Procurando jogadores… bots vão preencher as vagas quando a contagem acabar || Suche Spieler… Bots füllen freie Plätze, wenn der Countdown endet || खिलाड़ी ढूँढ रहे हैं… काउंटडाउन ख़त्म होने पर बॉट ख़ाली जगह भरेंगे
+You are banned from this room || Tienes prohibido entrar en esta sala || Tu es banni de ce salon || Você foi banido desta sala || Du bist aus diesem Raum verbannt || आप इस रूम से बैन हैं
+Game is full or already started || La partida está llena o ya empezó || La partie est pleine ou déjà commencée || O jogo está cheio ou já começou || Spiel ist voll oder läuft schon || गेम भरा है या शुरू हो चुका है
+joined the game || se unió a la partida || a rejoint la partie || entrou no jogo || ist beigetreten || गेम में आए
+left the game || salió de la partida || a quitté la partie || saiu do jogo || hat das Spiel verlassen || गेम छोड़कर गए
+{p} joined the game || {p} se unió a la partida || {p} a rejoint la partie || {p} entrou no jogo || {p} ist beigetreten || {p} गेम में आए
+{p} left the game || {p} salió de la partida || {p} a quitté la partie || {p} saiu do jogo || {p} hat das Spiel verlassen || {p} गेम छोड़कर गए
+The host did not answer || El anfitrión no respondió || L'hôte n'a pas répondu || O anfitrião não respondeu || Der Host hat nicht geantwortet || होस्ट ने जवाब नहीं दिया
+Lost connection to the host || Se perdió la conexión con el anfitrión || Connexion à l'hôte perdue || Conexão com o anfitrião perdida || Verbindung zum Host verloren || होस्ट से कनेक्शन टूट गया
+Lost connection to the host. || Se perdió la conexión con el anfitrión. || Connexion à l'hôte perdue. || Conexão com o anfitrião perdida. || Verbindung zum Host verloren. || होस्ट से कनेक्शन टूट गया।
+KICKED || EXPULSADO || EXPULSÉ || EXPULSO || GEKICKT || निकाला गया
+DISCONNECTED || DESCONECTADO || DÉCONNECTÉ || DESCONECTADO || GETRENNT || डिस्कनेक्ट
+The host refused the connection || El anfitrión rechazó la conexión || L'hôte a refusé la connexion || O anfitrião recusou a conexão || Der Host hat die Verbindung abgelehnt || होस्ट ने कनेक्शन मना किया
+The host removed you from the room || El anfitrión te sacó de la sala || L'hôte t'a retiré du salon || O anfitrião te removeu da sala || Der Host hat dich aus dem Raum entfernt || होस्ट ने आपको रूम से हटाया
+You were banned from this room || Te han prohibido entrar en esta sala || Tu as été banni de ce salon || Você foi banido desta sala || Du wurdest aus diesem Raum verbannt || आपको इस रूम से बैन किया गया
+The host kicked you || El anfitrión te expulsó || L'hôte t'a expulsé || O anfitrião te expulsou || Der Host hat dich gekickt || होस्ट ने आपको निकाला
+Totem used! || ¡Tótem usado! || Totem utilisé ! || Totem usado! || Totem benutzt! || टोटेम इस्तेमाल हुआ!
+You cheated death || Has engañado a la muerte || Tu as échappé à la mort || Você enganou a morte || Du bist dem Tod entkommen || आप मौत से बच गए
+was saved by a Totem of Second Wind || fue salvado por un Tótem de segunda vida || a été sauvé par un Totem du second souffle || foi salvo por um Totem do segundo fôlego || wurde von einem Totem der zweiten Chance gerettet || दूसरी साँस के टोटेम ने बचा लिया
+knocked into the void || cayó al vacío de un golpe || a été poussé dans le vide || foi derrubado no vazio || wurde in die Leere gestoßen || शून्य में धकेला गया
+fell too far || cayó desde muy alto || est tombé de trop haut || caiu de muito alto || ist zu tief gefallen || बहुत ऊँचे से गिरा
+tried to swim in lava || intentó nadar en lava || a voulu nager dans la lave || tentou nadar na lava || wollte in Lava schwimmen || लावा में तैरने चला
+burned to a crisp || acabó chamuscado || a fini carbonisé || virou carvão || ist verbrannt || जलकर राख हो गया
+hugged a cactus || abrazó un cactus || a fait un câlin à un cactus || abraçou um cacto || hat einen Kaktus umarmt || कैक्टस से लिपट गया
+got run over || fue atropellado || s'est fait écraser || foi atropelado || wurde überfahren || कुचला गया
+blew up || explotó || a explosé || explodiu || ist explodiert || उड़ गया
+died || murió || est mort || morreu || ist gestorben || मर गया
+You are out! Spectating… || ¡Estás fuera! Observando… || Tu es éliminé ! Spectateur… || Você está fora! Assistindo… || Du bist raus! Zuschauen… || आप बाहर हैं! देख रहे हैं…
+Respawning in {n}… || Reapareces en {n}… || Réapparition dans {n}… || Renascendo em {n}… || Respawn in {n}… || {n} में वापसी…
+You are out! Fly around and watch · || ¡Estás fuera! Vuela y observa · || Tu es éliminé ! Vole et regarde · || Você está fora! Voe por aí e assista · || Du bist raus! Flieg herum und schau zu · || आप बाहर हैं! उड़कर देखें ·
+to leave || para salir || pour quitter || para sair || zum Verlassen || छोड़ने के लिए
+The host turned off {t} || El anfitrión desactivó {t} || L'hôte a désactivé {t} || O anfitrião desativou {t} || Der Host hat {t} ausgeschaltet || होस्ट ने {t} बंद किया
+placing blocks || colocar bloques || la pose de blocs || colocar blocos || Blöcke setzen || ब्लॉक रखना
+breaking blocks || romper bloques || la casse de blocs || quebrar blocos || Blöcke abbauen || ब्लॉक तोड़ना
+Portals only open in Survival World and Raid (the worlds with the Ember Depths) || Los portales solo se abren en Mundo de Supervivencia y Asalto (los mundos con las Profundidades de Brasa) || Les portails ne s'ouvrent que dans Monde Survie et Raid (les mondes avec les Profondeurs de Braise) || Portais só abrem em Mundo Sobrevivência e Invasão (os mundos com as Profundezas de Brasa) || Portale öffnen sich nur in Überlebenswelt und Raid (den Welten mit den Gluttiefen) || पोर्टल सिर्फ़ सर्वाइवल दुनिया और रेड में खुलते हैं (जहाँ अंगार गहराइयाँ हैं)
+Ender Chest (only you can see this) || Cofre de Ender (solo tú lo ves) || Coffre de l'Ender (toi seul le vois) || Baú do Ender (só você vê) || Endertruhe (nur du siehst sie) || एंडर संदूक (सिर्फ़ आप देख सकते हैं)
+Say something… (Enter to send) || Di algo… (Enter para enviar) || Dis quelque chose… (Entrée pour envoyer) || Diga algo… (Enter para enviar) || Sag etwas… (Enter zum Senden) || कुछ कहें… (भेजने के लिए Enter)
+Room || Sala || Salon || Sala || Raum || रूम
+START NOW || EMPEZAR YA || LANCER || COMEÇAR AGORA || JETZT STARTEN || अभी शुरू करें
+HIT / BREAK || GOLPEAR / ROMPER || FRAPPER / CASSER || BATER / QUEBRAR || SCHLAGEN / ABBAUEN || मारें / तोड़ें
+PLACE / USE || COLOCAR / USAR || POSER / UTILISER || COLOCAR / USAR || SETZEN / BENUTZEN || रखें / इस्तेमाल
+SPACE || ESPACIO || ESPACE || ESPAÇO || LEER || SPACE
+SHIFT || SHIFT || MAJ || SHIFT || SHIFT || SHIFT
+ENTER || ENTER || ENTRÉE || ENTER || ENTER || ENTER
+TAB || TAB || TAB || TAB || TAB || TAB
+CTRL || CTRL || CTRL || CTRL || STRG || CTRL
+DROP || SOLTAR || JETER || SOLTAR || FALLEN LASSEN || गिराएँ
+FLY || VOLAR || VOLER || VOAR || FLIEGEN || उड़ें
+open chest || abrir cofre || ouvrir le coffre || abrir baú || Truhe öffnen || संदूक खोलें
+open ender chest || abrir cofre de Ender || ouvrir le coffre de l'Ender || abrir baú do Ender || Endertruhe öffnen || एंडर संदूक खोलें
+use furnace || usar horno || utiliser le fourneau || usar fornalha || Ofen benutzen || भट्ठी इस्तेमाल करें
+edit command block || editar bloque de comandos || modifier le bloc de commande || editar bloco de comando || Befehlsblock bearbeiten || कमांड ब्लॉक एडिट करें
+open gold chest || abrir cofre de oro || ouvrir le coffre en or || abrir baú de ouro || Goldtruhe öffnen || सोने का संदूक खोलें
+open diamond chest || abrir cofre de diamante || ouvrir le coffre en diamant || abrir baú de diamante || Diamanttruhe öffnen || हीरे का संदूक खोलें
+use loom || usar telar || utiliser le métier à tisser || usar tear || Webstuhl benutzen || करघा इस्तेमाल करें
+Grass || Hierba || Herbe || Grama || Gras || घास
+Trees || Árboles || Arbres || Árvores || Bäume || पेड़
+Snow / ice || Nieve / hielo || Neige / glace || Neve / gelo || Schnee / Eis || बर्फ़
+Wood / buildings || Madera / edificios || Bois / bâtiments || Madeira / prédios || Holz / Gebäude || लकड़ी / इमारतें
+Dirt / paths || Tierra / caminos || Terre / chemins || Terra / caminhos || Erde / Wege || मिट्टी / रास्ते
+You || Tú || Toi || Você || Du || आप
+Monsters || Monstruos || Monstres || Monstros || Monster || राक्षस
+Supply drop || Suministros || Ravitaillement || Suprimentos || Versorgungsabwurf || सप्लाई ड्रॉप
+MAP || MAPA || CARTE || MAPA || KARTE || नक्शा
+M to close · follows you || M para cerrar · te sigue || M pour fermer · te suit || M para fechar · te segue || M zum Schließen · folgt dir || बंद करने के लिए M · आपके साथ चलता है
+Speed || Velocidad || Vitesse || Velocidade || Tempo || गति
+Jump Boost || Supersalto || Saut amélioré || Super pulo || Sprungkraft || ऊँची छलांग
+Invisible || Invisible || Invisible || Invisível || Unsichtbar || अदृश्य
+Regeneration || Regeneración || Régénération || Regeneração || Regeneration || पुनर्जीवन
+Strength || Fuerza || Force || Força || Stärke || ताक़त
+Fire Resistance || Resistencia al fuego || Résistance au feu || Resistência ao fogo || Feuerschutz || आग प्रतिरोध
+Night Vision || Visión nocturna || Vision nocturne || Visão noturna || Nachtsicht || रात्रि दृष्टि
+Slowness || Lentitud || Lenteur || Lentidão || Langsamkeit || धीमापन
+Absorption || Absorción || Absorption || Absorção || Absorption || अवशोषण
+Poison || Veneno || Poison || Veneno || Gift || ज़हर
+Levitation || Levitación || Lévitation || Levitação || Schweben || हवा में तैरना
+Bag || Mochila || Sac || Mochila || Tasche || बैग
+Coords || Coordenadas || Coordonnées || Coordenadas || Koordinaten || निर्देशांक
+facing {t} || mirando al {t} || face au {t} || virado para {t} || Blick nach {t} || {t} की ओर
+NE || NE || NE || NE || NO || उ-पू
+NW || NO || NO || NO || NW || उ-प
+SE || SE || SE || SE || SO || द-पू
+SW || SO || SO || SO || SW || द-प
+Looking at || Mirando || Regarde || Olhando para || Blick auf || देख रहे हैं
+Waiting for the host to start… || Esperando a que el anfitrión empiece… || En attente du lancement par l'hôte… || Esperando o anfitrião começar… || Warte, bis der Host startet… || होस्ट के शुरू करने का इंतज़ार…
+{n} players here · starting in || {n} jugadores aquí · empieza en || {n} joueurs ici · début dans || {n} jogadores aqui · começa em || {n} Spieler hier · Start in || यहाँ {n} खिलाड़ी · शुरू होगा
+1 player here · starting in || 1 jugador aquí · empieza en || 1 joueur ici · début dans || 1 jogador aqui · começa em || 1 Spieler hier · Start in || यहाँ 1 खिलाड़ी · शुरू होगा
+start now || empezar ya || lancer maintenant || começar agora || jetzt starten || अभी शुरू करें
+YOU DIED || HAS MUERTO || TU ES MORT || VOCÊ MORREU || DU BIST GESTORBEN || आप मर गए
+respawning somewhere new || reapareciendo en otro sitio || réapparition ailleurs || renascendo em outro lugar || Respawn an neuem Ort || कहीं नई जगह वापसी
+or || o || ou || ou || oder || या
+close || cerrar || fermer || fechar || schließen || बंद करें
+GO! || ¡YA! || GO ! || JÁ! || LOS! || चलो!
+FIGHT! || ¡A LUCHAR! || COMBATTEZ ! || LUTEM! || KÄMPFT! || लड़ो!
+Get ready || Prepárate || Prépare-toi || Prepare-se || Mach dich bereit || तैयार हो जाओ
+Health || Salud || Vie || Vida || Gesundheit || हेल्थ
+Jump || Salto || Saut || Pulo || Sprung || छलांग
+Recharge || Recarga || Recharge || Recarga || Aufladen || रिचार्ज
+Huge || Enorme || Énorme || Enorme || Riesig || बहुत ज़्यादा
+Bite || Mordisco || Morsure || Mordida || Biss || काट
+Next || Siguiente || Suivant || Próximo || Nächstes || अगला
+Players left || Jugadores restantes || Joueurs restants || Jogadores restantes || Spieler übrig || बचे खिलाड़ी
+players left || jugadores restantes || joueurs restants || jogadores restantes || Spieler übrig || खिलाड़ी बचे
+{n} players left || quedan {n} jugadores || {n} joueurs restants || restam {n} jogadores || noch {n} Spieler || {n} खिलाड़ी बचे
+{n} PLAYERS LEFT || QUEDAN {n} JUGADORES || {n} JOUEURS RESTANTS || RESTAM {n} JOGADORES || NOCH {n} SPIELER || {n} खिलाड़ी बचे
+ELIMINATED || ELIMINADO || ÉLIMINÉ || ELIMINADO || ELIMINIERT || बाहर
+You placed #{n} || Quedaste #{n} || Tu finis #{n} || Você ficou em #{n} || Du bist auf Platz {n} || आप #{n} पर रहे
+You placed || Quedaste || Tu finis || Você ficou em || Du bist auf Platz || आप रहे
+of {n} || de {n} || sur {n} || de {n} || von {n} || {n} में से
+Spectating || Observando || Spectateur || Assistindo || Zuschauen || देख रहे हैं
+Alive || Vivos || En vie || Vivos || Am Leben || ज़िंदा
+Zone || Zona || Zone || Zona || Zone || ज़ोन
+Status || Estado || Statut || Status || Status || स्थिति
+Safe || A salvo || En sécurité || Seguro || Sicher || सुरक्षित
+Inside || Dentro || Dedans || Dentro || Drinnen || अंदर
+Kills || Bajas || Éliminations || Abates || Kills || किल
+Deaths || Muertes || Morts || Mortes || Tode || मौतें
+Time || Tiempo || Temps || Tempo || Zeit || समय
+Day || Día || Jour || Dia || Tag || दिन
+Night || Noche || Nuit || Noite || Nacht || रात
+DAY || DÍA || JOUR || DIA || TAG || दिन
+NIGHT || NOCHE || NUIT || NOITE || NACHT || रात
+Biome || Bioma || Biome || Bioma || Biom || बायोम
+Best || Mejor || Meilleur || Melhor || Beste || बेस्ट
+Stage || Etapa || Étape || Etapa || Etappe || चरण
+Falls || Caídas || Chutes || Quedas || Stürze || गिरना
+Found || Encontrados || Trouvés || Encontrados || Gefunden || मिले
+Place || Puesto || Place || Posição || Platz || स्थान
+Primary || Principal || Principale || Principal || Primär || मुख्य
+Sidearm || Secundaria || Arme de poing || Secundária || Zweitwaffe || साइड हथियार
+Gun || Arma || Arme || Arma || Waffe || बंदूक
+Kits || Kits || Kits || Kits || Kits || किट
+Recipe book || Libro de recetas || Livre de recettes || Livro de receitas || Rezeptbuch || रेसिपी बुक
+Crafting || Fabricación || Fabrication || Criação || Herstellen || क्राफ़्टिंग
+needs table || necesita mesa || établi requis || precisa de bancada || braucht Werkbank || टेबल चाहिए
+Bigger recipes ({n}x{n2}) need a Crafting Table || Las recetas grandes ({n}x{n2}) necesitan una mesa de trabajo || Les grandes recettes ({n}x{n2}) demandent un établi || Receitas maiores ({n}x{n2}) precisam de uma bancada || Größere Rezepte ({n}x{n2}) brauchen eine Werkbank || बड़ी रेसिपी ({n}x{n2}) के लिए क्राफ़्टिंग टेबल चाहिए
+Click a recipe to fill the grid · Shift-click to craft all you can || Haz clic en una receta para llenar la cuadrícula · Shift+clic para fabricar todo lo posible || Clique sur une recette pour remplir la grille · Maj+clic pour tout fabriquer || Clique numa receita para preencher a grade · Shift+clique para criar tudo que puder || Klicke ein Rezept, um das Raster zu füllen · Shift-Klick stellt so viel her wie möglich || ग्रिड भरने के लिए रेसिपी पर क्लिक करें · जितना हो सके बनाने के लिए Shift-क्लिक
+Helmet || Casco || Casque || Capacete || Helm || हेलमेट
+Chestplate || Peto || Plastron || Peitoral || Brustplatte || कवच
+Leggings || Pantalones || Jambières || Calças || Hose || टाँगरक्षा
+All || Todo || Tout || Tudo || Alle || सब
+Colours || Colores || Couleurs || Cores || Farben || रंग
+Furniture || Muebles || Meubles || Móveis || Möbel || फ़र्नीचर
+Decor || Decoración || Déco || Decoração || Deko || सजावट
+Lights || Luces || Lumières || Luzes || Lichter || लाइटें
+Industrial || Industrial || Industriel || Industrial || Industrie || औद्योगिक
+Items || Objetos || Objets || Itens || Items || आइटम
+All Blocks & Items || Todos los bloques y objetos || Tous les blocs et objets || Todos os blocos e itens || Alle Blöcke & Items || सभी ब्लॉक और आइटम
+Wood || Madera || Bois || Madeira || Holz || लकड़ी
+Snow || Nieve || Neige || Neve || Schnee || बर्फ़
+# Team colors
+GREEN || VERDE || VERT || VERDE || GRÜN || हरा
+YELLOW || AMARILLO || JAUNE || AMARELO || GELB || पीला
+AQUA || AGUAMARINA || TURQUOISE || TURQUESA || AQUA || आसमानी
+WHITE || BLANCO || BLANC || BRANCO || WEISS || सफ़ेद
+PINK || ROSA || ROSE || ROSA || PINK || गुलाबी
+GRAY || GRIS || GRIS || CINZA || GRAU || स्लेटी
+Red || Rojo || Rouge || Vermelho || Rot || लाल
+Blue || Azul || Bleu || Azul || Blau || नीला
+Green || Verde || Vert || Verde || Grün || हरा
+Yellow || Amarillo || Jaune || Amarelo || Gelb || पीला
+Aqua || Aguamarina || Turquoise || Turquesa || Aqua || आसमानी
+White || Blanco || Blanc || Branco || Weiß || सफ़ेद
+Pink || Rosa || Rose || Rosa || Pink || गुलाबी
+Gray || Gris || Gris || Cinza || Grau || स्लेटी
+BLUE TEAM || EQUIPO AZUL || ÉQUIPE BLEUE || TIME AZUL || TEAM BLAU || नीली टीम
+GREEN TEAM || EQUIPO VERDE || ÉQUIPE VERTE || TIME VERDE || TEAM GRÜN || हरी टीम
+YELLOW TEAM || EQUIPO AMARILLO || ÉQUIPE JAUNE || TIME AMARELO || TEAM GELB || पीली टीम
+AQUA TEAM || EQUIPO AGUAMARINA || ÉQUIPE TURQUOISE || TIME TURQUESA || TEAM AQUA || आसमानी टीम
+WHITE TEAM || EQUIPO BLANCO || ÉQUIPE BLANCHE || TIME BRANCO || TEAM WEISS || सफ़ेद टीम
+PINK TEAM || EQUIPO ROSA || ÉQUIPE ROSE || TIME ROSA || TEAM PINK || गुलाबी टीम
+GRAY TEAM || EQUIPO GRIS || ÉQUIPE GRISE || TIME CINZA || TEAM GRAU || स्लेटी टीम
+RED TEAM WINS || GANA EL EQUIPO ROJO || L'ÉQUIPE ROUGE GAGNE || TIME VERMELHO VENCE || TEAM ROT GEWINNT || लाल टीम जीती
+BLUE TEAM WINS || GANA EL EQUIPO AZUL || L'ÉQUIPE BLEUE GAGNE || TIME AZUL VENCE || TEAM BLAU GEWINNT || नीली टीम जीती
+GREEN TEAM WINS || GANA EL EQUIPO VERDE || L'ÉQUIPE VERTE GAGNE || TIME VERDE VENCE || TEAM GRÜN GEWINNT || हरी टीम जीती
+YELLOW TEAM WINS || GANA EL EQUIPO AMARILLO || L'ÉQUIPE JAUNE GAGNE || TIME AMARELO VENCE || TEAM GELB GEWINNT || पीली टीम जीती
+AQUA TEAM WINS || GANA EL EQUIPO AGUAMARINA || L'ÉQUIPE TURQUOISE GAGNE || TIME TURQUESA VENCE || TEAM AQUA GEWINNT || आसमानी टीम जीती
+WHITE TEAM WINS || GANA EL EQUIPO BLANCO || L'ÉQUIPE BLANCHE GAGNE || TIME BRANCO VENCE || TEAM WEISS GEWINNT || सफ़ेद टीम जीती
+PINK TEAM WINS || GANA EL EQUIPO ROSA || L'ÉQUIPE ROSE GAGNE || TIME ROSA VENCE || TEAM PINK GEWINNT || गुलाबी टीम जीती
+GRAY TEAM WINS || GANA EL EQUIPO GRIS || L'ÉQUIPE GRISE GAGNE || TIME CINZA VENCE || TEAM GRAU GEWINNT || स्लेटी टीम जीती
+{t} TEAM || EQUIPO {t} || ÉQUIPE {t} || TIME {t} || TEAM {t} || {t} टीम
+{t} Team || Equipo {t} || Équipe {t} || Time {t} || Team {t} || {t} टीम
+{t} TEAM WINS || GANA EL EQUIPO {t} || L'ÉQUIPE {t} GAGNE || TIME {t} VENCE || TEAM {t} GEWINNT || {t} टीम जीती
+{p} WINS || GANA {p} || {p} GAGNE || {p} VENCE || {p} GEWINNT || {p} जीता
+YOU ARE {t} || ERES {t} || TU ES {t} || VOCÊ É {t} || DU BIST {t} || आप {t} हैं
+DRAW || EMPATE || ÉGALITÉ || EMPATE || UNENTSCHIEDEN || बराबरी
+1 MINUTE LEFT || QUEDA 1 MINUTO || PLUS QU'UNE MINUTE || FALTA 1 MINUTO || NOCH 1 MINUTE || 1 मिनट बाकी
+ONE MINUTE LEFT || QUEDA UN MINUTO || PLUS QU'UNE MINUTE || FALTA UM MINUTO || NOCH EINE MINUTE || एक मिनट बाकी
+OVERTIME || PRÓRROGA || PROLONGATIONS || PRORROGAÇÃO || VERLÄNGERUNG || ओवरटाइम
+OVERTIME · || PRÓRROGA · || PROLONGATIONS · || PRORROGAÇÃO · || VERLÄNGERUNG · || ओवरटाइम ·
+SPAWN PROTECTION || PROTECCIÓN DE APARICIÓN || PROTECTION D'APPARITION || PROTEÇÃO DE SPAWN || SPAWNSCHUTZ || स्पॉन सुरक्षा
+LOCK IN || FIJAR || VERROUILLER || FIXAR || FESTLEGEN || लॉक करें
+LOCKED IN || FIJADO || VERROUILLÉ || FIXADO || FESTGELEGT || लॉक हुआ
+Rotate Kits || Kits rotativos || Kits tournants || Kits rotativos || Kits wechseln || किट बदलते रहें
+EVERY LIFE || CADA VIDA || CHAQUE VIE || CADA VIDA || JEDES LEBEN || हर जीवन
+A new kit and new guns every time you respawn. || Un kit y armas nuevas cada vez que reapareces. || Un nouveau kit et de nouvelles armes à chaque réapparition. || Um kit e armas novas toda vez que renascer. || Bei jedem Respawn ein neues Kit und neue Waffen. || हर वापसी पर नया किट और नई बंदूकें।
+ROTATE || ROTAR || TOURNER || ROTACIONAR || WECHSELN || बदलें
+ROTATING || ROTANDO || EN ROTATION || ROTACIONANDO || WECHSELND || बदल रहा है
+Next kit: || Próximo kit: || Kit suivant : || Próximo kit: || Nächstes Kit: || अगला किट:
+· press || · pulsa || · appuie sur || · aperte || · drücke || · दबाएँ
+to choose || para elegir || pour choisir || para escolher || zum Wählen || चुनने के लिए
+A kit swaps in right away (once every {n} seconds in a match, health stays the same). Rotate changes kits each life. || El kit cambia al instante (una vez cada {n} segundos en partida, la salud no cambia). Rotar cambia de kit en cada vida. || Le kit change tout de suite (une fois toutes les {n} secondes en partie, ta vie ne change pas). Tourner change de kit à chaque vie. || O kit troca na hora (uma vez a cada {n} segundos na partida, a vida continua igual). Rotacionar troca de kit a cada vida. || Ein Kit wechselt sofort (im Match einmal alle {n} Sekunden, Gesundheit bleibt gleich). Wechseln ändert das Kit jedes Leben. || किट तुरंत बदलता है (मैच में हर {n} सेकंड में एक बार, हेल्थ वैसी ही रहती है)। बदलें हर जीवन में किट बदलता है।
+{t} picked || {t} elegido || {t} choisi || {t} escolhido || {t} gewählt || {t} चुना
+Kits rotate every life || Los kits rotan cada vida || Les kits changent à chaque vie || Kits mudam a cada vida || Kits wechseln jedes Leben || हर जीवन में किट बदलता है
+{t} equipped || {t} equipado || {t} équipé || {t} equipado || {t} ausgerüstet || {t} पहना
+{t} locked in for your next life || {t} fijado para tu próxima vida || {t} verrouillé pour ta prochaine vie || {t} fixado para a próxima vida || {t} für dein nächstes Leben festgelegt || {t} अगले जीवन के लिए लॉक
+from your next life || desde tu próxima vida || dès ta prochaine vie || a partir da próxima vida || ab deinem nächsten Leben || अगले जीवन से
+Wait {n}s to switch kits again || Espera {n} s para cambiar de kit otra vez || Attends {n} s pour changer de kit || Espere {n}s para trocar de kit de novo || Warte {n} s, um das Kit erneut zu wechseln || दोबारा किट बदलने के लिए {n} सेकंड रुकें
+Wait || Espera || Attends || Espere || Warte || रुकें
+to swap guns again || para volver a cambiar de arma || pour changer d'arme à nouveau || para trocar de arma de novo || , um die Waffe erneut zu wechseln || दोबारा बंदूक बदलने के लिए
+Wait {n}s to swap guns again || Espera {n} s para volver a cambiar de arma || Attends {n} s pour changer d'arme à nouveau || Espere {n}s para trocar de arma de novo || Warte {n} s, um die Waffe erneut zu wechseln || दोबारा बंदूक बदलने के लिए {n} सेकंड रुकें
+Swapped to || Cambiado a || Passé à || Trocado para || Gewechselt zu || बदलकर
+Swapped to {t} || Cambiado a {t} || Passé à {t} || Trocado para {t} || Gewechselt zu {t} || {t} पर बदला
+# Infection
+INFECTION LOADOUT || EQUIPO DE INFECCIÓN || ÉQUIPEMENT INFECTION || EQUIPAMENTO DA INFECÇÃO || INFEKTIONS-AUSRÜSTUNG || संक्रमण लोडआउट
+Infection Loadout || Equipo de Infección || Équipement Infection || Equipamento da Infecção || Infektions-Ausrüstung || संक्रमण लोडआउट
+Zombie Class || Clase zombi || Classe zombie || Classe zumbi || Zombieklasse || ज़ॉम्बी क्लास
+Your main gun as a survivor. Swaps in right away during the countdown. || Tu arma principal como superviviente. Cambia al instante durante la cuenta atrás. || Ton arme principale en survivant. Change tout de suite pendant le compte à rebours. || Sua arma principal como sobrevivente. Troca na hora durante a contagem. || Deine Hauptwaffe als Überlebender. Wechselt im Countdown sofort. || सर्वाइवर के रूप में आपकी मुख्य बंदूक। काउंटडाउन में तुरंत बदलती है।
+Your main gun as a survivor. Swaps in right away (keeps your share of ammo, once every {n} seconds). || Tu arma principal como superviviente. Cambia al instante (conserva tu munición, una vez cada {n} segundos). || Ton arme principale en survivant. Change tout de suite (garde tes munitions, une fois toutes les {n} secondes). || Sua arma principal como sobrevivente. Troca na hora (mantém sua munição, uma vez a cada {n} segundos). || Deine Hauptwaffe als Überlebender. Wechselt sofort (Munition bleibt, einmal alle {n} Sekunden). || सर्वाइवर के रूप में मुख्य बंदूक। तुरंत बदलती है (गोलियाँ बनी रहती हैं, हर {n} सेकंड में एक बार)।
+Backup pistol in slot {n}. Switch to it when your primary runs dry. Swaps in right away. || Pistola de reserva en el hueco {n}. Cámbiate a ella cuando se acabe la principal. Cambia al instante. || Pistolet de secours dans l'emplacement {n}. Passe dessus quand ta principale est vide. Change tout de suite. || Pistola reserva no espaço {n}. Troque quando a principal acabar. Troca na hora. || Ersatzpistole in Platz {n}. Wechsle, wenn die Hauptwaffe leer ist. Wechselt sofort. || स्लॉट {n} में बैकअप पिस्तौल। मुख्य ख़ाली हो तो इस पर जाएँ। तुरंत बदलती है।
+What you turn into when infected. Right-click with your claws to use the class ability. || En lo que te conviertes al infectarte. Clic derecho con las garras para usar la habilidad. || Ce que tu deviens une fois infecté. Clic droit avec tes griffes pour utiliser le pouvoir de classe. || O que você vira quando infectado. Clique direito com as garras para usar a habilidade. || Was du wirst, wenn du infiziert bist. Rechtsklick mit den Klauen für die Klassenfähigkeit. || संक्रमित होने पर आप क्या बनेंगे। क्लास शक्ति के लिए पंजों से राइट-क्लिक करें।
+Runner || Corredor || Coureur || Corredor || Läufer || धावक
+Sprint Burst || Acelerón || Sprint éclair || Arrancada || Sprintschub || तेज़ दौड़
+Light and quick off the mark. Right-click: a {n} second burst of extra speed. || Ligero y rápido al arrancar. Clic derecho: {n} segundos de velocidad extra. || Léger et vif au départ. Clic droit : {n} secondes de vitesse en plus. || Leve e rápido na largada. Clique direito: {n} segundos de velocidade extra. || Leicht und schnell im Antritt. Rechtsklick: {n} Sekunden extra Tempo. || हल्का और फुर्तीला। राइट-क्लिक: {n} सेकंड की अतिरिक्त गति।
+Tank || Tanque || Tank || Tanque || Panzer || टैंक
+Iron Hide || Piel de hierro || Peau de fer || Pele de ferro || Eisenhaut || लोहे की खाल
+Huge health. Right-click: take {n}% less damage for {n2} seconds. || Salud enorme. Clic derecho: recibe un {n}% menos de daño durante {n2} segundos. || Énormément de vie. Clic droit : {n} % de dégâts en moins pendant {n2} secondes. || Vida enorme. Clique direito: {n}% menos dano por {n2} segundos. || Riesige Gesundheit. Rechtsklick: {n} % weniger Schaden für {n2} Sekunden. || बहुत ज़्यादा हेल्थ। राइट-क्लिक: {n2} सेकंड तक {n}% कम नुक़सान।
+Leaper || Saltador || Bondisseur || Saltador || Springer || छलांगबाज़
+Pounce || Abalanzarse || Bond || Bote || Sprungangriff || झपट्टा
+Jumps three blocks high and takes no fall damage. Right-click: pounce forward. || Salta tres bloques de alto y no recibe daño por caída. Clic derecho: abalánzate hacia delante. || Saute à trois blocs de haut et ne prend pas de dégâts de chute. Clic droit : bondis en avant. || Pula três blocos de altura e não leva dano de queda. Clique direito: dá um bote para frente. || Springt drei Blöcke hoch, kein Fallschaden. Rechtsklick: nach vorn springen. || तीन ब्लॉक ऊँचा कूदता है, गिरने से नुक़सान नहीं। राइट-क्लिक: आगे झपटें।
+Lurker || Acechador || Rôdeur || Espreitador || Lauerer || छिपा शिकारी
+Shroud || Sudario || Voile || Véu || Schleier || परदा
+Half see-through, no name tag, never roars. Right-click: nearly invisible for {n} seconds. || Medio transparente, sin nombre visible, nunca ruge. Clic derecho: casi invisible durante {n} segundos. || À moitié transparent, sans nom affiché, ne rugit jamais. Clic droit : presque invisible pendant {n} secondes. || Meio transparente, sem nome, nunca ruge. Clique direito: quase invisível por {n} segundos. || Halb durchsichtig, kein Namensschild, brüllt nie. Rechtsklick: {n} Sekunden fast unsichtbar. || आधा पारदर्शी, नाम नहीं दिखता, कभी दहाड़ता नहीं। राइट-क्लिक: {n} सेकंड लगभग अदृश्य।
+YOU ARE PATIENT ZERO || ERES EL PACIENTE CERO || TU ES LE PATIENT ZÉRO || VOCÊ É O PACIENTE ZERO || DU BIST PATIENT NULL || आप पेशेंट ज़ीरो हैं
+INFECTED! || ¡INFECTADO! || INFECTÉ ! || INFECTADO! || INFIZIERT! || संक्रमित!
+{n} infected || {n} infectados || {n} infectés || {n} infectados || {n} infiziert || {n} संक्रमित
+· {n} infected || · {n} infectados || · {n} infectés || · {n} infectados || · {n} infiziert || · {n} संक्रमित
+IS PATIENT ZERO || ES EL PACIENTE CERO || EST LE PATIENT ZÉRO || É O PACIENTE ZERO || IST PATIENT NULL || पेशेंट ज़ीरो है
+ZOMBIE! || ¡ZOMBI! || ZOMBIE ! || ZUMBI! || ZOMBIE! || ज़ॉम्बी!
+HUNT! || ¡A CAZAR! || CHASSE ! || CACEM! || JAGT! || शिकार करो!
+Catch the survivors || Atrapa a los supervivientes || Attrape les survivants || Pegue os sobreviventes || Fang die Überlebenden || सर्वाइवर्स को पकड़ो
+THE HORDE GROWS ANGRY || LA HORDA SE ENFURECE || LA HORDE S'ÉNERVE || A HORDA FICA FURIOSA || DIE HORDE WIRD WÜTEND || भीड़ ग़ुस्से में है
+{n} SURVIVORS LEFT || QUEDAN {n} SUPERVIVIENTES || {n} SURVIVANTS RESTANTS || RESTAM {n} SOBREVIVENTES || NOCH {n} ÜBERLEBENDE || {n} सर्वाइवर बचे
+LAST SURVIVOR! || ¡ÚLTIMO SUPERVIVIENTE! || DERNIER SURVIVANT ! || ÚLTIMO SOBREVIVENTE! || LETZTER ÜBERLEBENDER! || आख़िरी सर्वाइवर!
+{p} picked up the LAST STAND MINIGUN || {p} cogió la MINIGUN DE ÚLTIMA RESISTENCIA || {p} a pris la MINIGUN DU DERNIER SURVIVANT || {p} pegou a MINIGUN DA ÚLTIMA RESISTÊNCIA || {p} hat die LETZTES-GEFECHT-MINIGUN || {p} ने आख़िरी मोर्चा मिनीगन उठाई
+picked up the LAST STAND MINIGUN || cogió la MINIGUN DE ÚLTIMA RESISTENCIA || a pris la MINIGUN DU DERNIER SURVIVANT || pegou a MINIGUN DA ÚLTIMA RESISTÊNCIA || hat die LETZTES-GEFECHT-MINIGUN || ने आख़िरी मोर्चा मिनीगन उठाई
+THE INFECTION HAS BEGUN || LA INFECCIÓN HA EMPEZADO || L'INFECTION A COMMENCÉ || A INFECÇÃO COMEÇOU || DIE INFEKTION HAT BEGONNEN || संक्रमण शुरू हो गया
+Survive until the timer runs out! || ¡Sobrevive hasta que se acabe el tiempo! || Survis jusqu'à la fin du chrono ! || Sobreviva até o tempo acabar! || Überlebe, bis die Zeit abläuft! || समय ख़त्म होने तक बचे रहो!
+Round score || Puntuación de la ronda || Score de la manche || Pontuação da rodada || Rundenpunkte || राउंड स्कोर
+· {n} eliminations || · {n} eliminaciones || · {n} éliminations || · {n} eliminações || · {n} Eliminierungen || · {n} एलिमिनेशन
+· 1 elimination || · 1 eliminación || · 1 élimination || · 1 eliminação || · 1 Eliminierung || · 1 एलिमिनेशन
+YOU SURVIVED! || ¡HAS SOBREVIVIDO! || TU AS SURVÉCU ! || VOCÊ SOBREVIVEU! || DU HAST ÜBERLEBT! || आप बच गए!
+ZOMBIES WIN! || ¡GANAN LOS ZOMBIS! || LES ZOMBIES GAGNENT ! || OS ZUMBIS VENCEM! || DIE ZOMBIES GEWINNEN! || ज़ॉम्बी जीते!
+SURVIVORS WIN || GANAN LOS SUPERVIVIENTES || LES SURVIVANTS GAGNENT || OS SOBREVIVENTES VENCEM || DIE ÜBERLEBENDEN GEWINNEN || सर्वाइवर जीते
+EVERYONE GOT INFECTED || TODOS FUERON INFECTADOS || TOUT LE MONDE A ÉTÉ INFECTÉ || TODOS FORAM INFECTADOS || ALLE WURDEN INFIZIERT || सब संक्रमित हो गए
+{n} survivors made it out of {n2} || {n} de {n2} supervivientes lo lograron || {n} survivants sur {n2} s'en sont sortis || {n} de {n2} sobreviventes escaparam || {n} von {n2} Überlebenden haben es geschafft || {n2} में से {n} सर्वाइवर बचे
+1 survivor made it out of {n} || 1 de {n} supervivientes lo logró || 1 survivant sur {n} s'en est sorti || 1 de {n} sobreviventes escapou || 1 von {n} Überlebenden hat es geschafft || {n} में से 1 सर्वाइवर बचा
+{p} has fallen || {p} ha caído || {p} est tombé || {p} caiu || {p} ist gefallen || {p} गिर गया
+has fallen || ha caído || est tombé || caiu || ist gefallen || गिर गया
+YOU JOINED AS A ZOMBIE || ENTRASTE COMO ZOMBI || TU AS REJOINT EN ZOMBIE || VOCÊ ENTROU COMO ZUMBI || DU BIST ALS ZOMBIE BEIGETRETEN || आप ज़ॉम्बी बनकर आए
+The infection already started · catch the survivors || La infección ya empezó · atrapa a los supervivientes || L'infection a déjà commencé · attrape les survivants || A infecção já começou · pegue os sobreviventes || Die Infektion läuft schon · fang die Überlebenden || संक्रमण शुरू हो चुका · सर्वाइवर्स को पकड़ो
+from the next round || desde la próxima ronda || dès la prochaine manche || a partir da próxima rodada || ab der nächsten Runde || अगले राउंड से
+Guns are for survivors. Saved for the next round || Las armas son para supervivientes. Guardado para la próxima ronda || Les armes sont pour les survivants. Gardé pour la prochaine manche || Armas são para sobreviventes. Salvo para a próxima rodada || Waffen sind für Überlebende. Für die nächste Runde gespeichert || बंदूकें सर्वाइवर्स के लिए हैं। अगले राउंड के लिए सेव
+You are now a || Ahora eres || Tu es maintenant || Agora você é || Du bist jetzt || अब आप हैं
+from your next respawn || desde tu próxima reaparición || dès ta prochaine réapparition || a partir do próximo renascimento || ab deinem nächsten Respawn || अगली वापसी से
+You will rise as a || Te levantarás como || Tu reviendras en || Você vai voltar como || Du erhebst dich als || आप उठेंगे बनकर
+if you get infected || si te infectan || si tu es infecté || se for infectado || wenn du infiziert wirst || अगर संक्रमित हुए
+TURNING... || TRANSFORMÁNDOTE... || TRANSFORMATION... || TRANSFORMANDO... || VERWANDLUNG... || बदल रहे हैं...
+{t} READY · RIGHT-CLICK || {t} LISTO · CLIC DERECHO || {t} PRÊT · CLIC DROIT || {t} PRONTO · CLIQUE DIREITO || {t} BEREIT · RECHTSKLICK || {t} तैयार · राइट-क्लिक
+{t} · {t2} on right-click || {t} · {t2} con clic derecho || {t} · {t2} au clic droit || {t} · {t2} com clique direito || {t} · {t2} per Rechtsklick || {t} · राइट-क्लिक पर {t2}
+# War
+WAR || GUERRA || GUERRE || GUERRA || KRIEG || युद्ध
+WAR KITS || KITS DE GUERRA || KITS DE GUERRE || KITS DE GUERRA || KRIEGS-KITS || युद्ध किट
+War Kits || Kits de guerra || Kits de guerre || Kits de guerra || Kriegs-Kits || युद्ध किट
+Rifleman || Fusilero || Fusilier || Fuzileiro || Schütze || राइफ़लमैन
+AUTO RIFLE || RIFLE AUTOMÁTICO || FUSIL AUTO || RIFLE AUTOMÁTICO || AUTOMATIKGEWEHR || ऑटो राइफ़ल
+Auto rifle for any range || Rifle automático para cualquier distancia || Fusil auto pour toutes les portées || Rifle automático para qualquer distância || Automatikgewehr für jede Distanz || हर दूरी के लिए ऑटो राइफ़ल
+Scout || Explorador || Éclaireur || Batedor || Späher || स्काउट
+FAST + SHOTGUN || RÁPIDO + ESCOPETA || RAPIDE + POMPE || RÁPIDO + ESPINGARDA || SCHNELL + SCHROT || तेज़ + शॉटगन
+Runs {n}% faster, shotgun up close || Corre un {n}% más rápido, escopeta de cerca || Court {n} % plus vite, fusil à pompe de près || Corre {n}% mais rápido, espingarda de perto || Läuft {n} % schneller, Schrotflinte für die Nähe || {n}% तेज़ दौड़ता है, पास से शॉटगन
+LONG RANGE || LARGO ALCANCE || LONGUE PORTÉE || LONGO ALCANCE || GROSSE REICHWEITE || लंबी दूरी
+Scoped rifle, huge damage || Rifle con mira, daño enorme || Fusil à lunette, dégâts énormes || Rifle com mira, dano enorme || Zielfernrohrgewehr, riesiger Schaden || स्कोप राइफ़ल, भारी नुक़सान
+SWORD + ARMOR || ESPADA + ARMADURA || ÉPÉE + ARMURE || ESPADA + ARMADURA || SCHWERT + RÜSTUNG || तलवार + कवच
+Heavy armor and a big sword || Armadura pesada y una gran espada || Armure lourde et grande épée || Armadura pesada e uma espada grande || Schwere Rüstung und ein großes Schwert || भारी कवच और बड़ी तलवार
+wins the war! || ¡gana la guerra! || gagne la guerre ! || vence a guerra! || gewinnt den Krieg! || युद्ध जीता!
+Red {n} - {n2} Blue || Rojo {n} - {n2} Azul || Rouge {n} - {n2} Bleu || Vermelho {n} - {n2} Azul || Rot {n} - {n2} Blau || लाल {n} - {n2} नीला
+takes the lead || toma la delantera || prend la tête || assume a liderança || geht in Führung || आगे निकला
+Break the tie: next elimination wins! || Desempate: ¡la próxima eliminación gana! || Départage : la prochaine élimination gagne ! || Desempate: a próxima eliminação vence! || Gleichstand brechen: Die nächste Eliminierung gewinnt! || बराबरी तोड़ो: अगला एलिमिनेशन जीतेगा!
+FREE FOR ALL || TODOS CONTRA TODOS || CHACUN POUR SOI || TODOS CONTRA TODOS || JEDER GEGEN JEDEN || सब के ख़िलाफ़ सब
+Everyone is an enemy · {t} · B to lock a kit || Todos son enemigos · {t} · B para fijar un kit || Tout le monde est ennemi · {t} · B pour verrouiller un kit || Todos são inimigos · {t} · B para fixar um kit || Alle sind Feinde · {t} · B zum Festlegen eines Kits || सब दुश्मन हैं · {t} · किट लॉक करने के लिए B
+{t} · press B to lock a kit || {t} · pulsa B para fijar un kit || {t} · appuie sur B pour verrouiller un kit || {t} · aperte B para fixar um kit || {t} · drücke B zum Festlegen eines Kits || {t} · किट लॉक करने के लिए B दबाएँ
+First to {n} eliminations wins || Gana el primero en llegar a {n} eliminaciones || Le premier à {n} éliminations gagne || Vence quem fizer {n} eliminações primeiro || Wer zuerst {n} Eliminierungen hat, gewinnt || पहले {n} एलिमिनेशन वाला जीतेगा
+First team to {n} eliminations wins || Gana el primer equipo en llegar a {n} eliminaciones || La première équipe à {n} éliminations gagne || Vence o time que fizer {n} eliminações primeiro || Das erste Team mit {n} Eliminierungen gewinnt || पहले {n} एलिमिनेशन वाली टीम जीतेगी
+Enemy base! Turn back || ¡Base enemiga! Da la vuelta || Base ennemie ! Fais demi-tour || Base inimiga! Volte || Feindliche Basis! Kehr um || दुश्मन का बेस! वापस मुड़ो
+Next elimination wins! || ¡La próxima eliminación gana! || La prochaine élimination gagne ! || A próxima eliminação vence! || Die nächste Eliminierung gewinnt! || अगला एलिमिनेशन जीतेगा!
+NEXT ELIMINATION WINS || LA PRÓXIMA ELIMINACIÓN GANA || LA PROCHAINE ÉLIMINATION GAGNE || A PRÓXIMA ELIMINAÇÃO VENCE || NÄCHSTE ELIMINIERUNG GEWINNT || अगला एलिमिनेशन जीतेगा
+{t} (locked) || {t} (bloqueado) || {t} (verrouillé) || {t} (bloqueado) || {t} (gesperrt) || {t} (बंद)
+2ND || 2.º || 2E || 2º || 2. || दूसरा
+TOP || 1.º || 1ER || 1º || 1. || सबसे ऊपर
+is on a roll || está en racha || est en feu || está embalado || ist im Lauf || लय में है
+is unstoppable || es imparable || est inarrêtable || está imparável || ist nicht zu stoppen || रुक नहीं रहा
+is a war machine || es una máquina de guerra || est une machine de guerre || é uma máquina de guerra || ist eine Kriegsmaschine || युद्ध मशीन है
+Rifleman · press B to lock a kit || Fusilero · pulsa B para fijar un kit || Fusilier · appuie sur B pour verrouiller un kit || Fuzileiro · aperte B para fixar um kit || Schütze · drücke B zum Festlegen eines Kits || राइफ़लमैन · किट लॉक करने के लिए B दबाएँ
+# Capture the Flag
+CAPTURE THE FLAG || CAPTURA LA BANDERA || CAPTURE DU DRAPEAU || CAPTURE A BANDEIRA || FLAGGENJAGD || झंडा पकड़ो
+CAPTURE THE FLAG! || ¡CAPTURA LA BANDERA! || CAPTURE DU DRAPEAU ! || CAPTURE A BANDEIRA! || FLAGGENJAGD! || झंडा पकड़ो!
+FLAG KITS || KITS DE BANDERA || KITS DRAPEAU || KITS DE BANDEIRA || FLAGGEN-KITS || झंडा किट
+Flag Kits || Kits de bandera || Kits drapeau || Kits de bandeira || Flaggen-Kits || झंडा किट
+Steady auto rifle for any range || Rifle automático estable para cualquier distancia || Fusil auto stable pour toutes les portées || Rifle automático estável para qualquer distância || Ruhiges Automatikgewehr für jede Distanz || हर दूरी के लिए स्थिर ऑटो राइफ़ल
+FAST + SMG || RÁPIDO + SUBFUSIL || RAPIDE + SMG || RÁPIDO + SUBMETRALHADORA || SCHNELL + MP || तेज़ + SMG
+Runs {n}% faster with a buzzing SMG, made for flag runs || Corre un {n}% más rápido con un subfusil zumbador, hecho para llevar banderas || Court {n} % plus vite avec un SMG bourdonnant, idéal pour porter le drapeau || Corre {n}% mais rápido com uma submetralhadora zunindo, feito para levar bandeiras || Läuft {n} % schneller mit surrender MP, gemacht für Flaggenläufe || झनझनाती SMG के साथ {n}% तेज़ दौड़ता है, झंडा ले जाने के लिए
+Breacher || Asaltante || Brèche || Arrombador || Brecher || तोड़क
+SHOTGUN + ARMOR || ESCOPETA + ARMADURA || POMPE + ARMURE || ESPINGARDA + ARMADURA || SCHROT + RÜSTUNG || शॉटगन + कवच
+Shotgun and armor for clearing a fort || Escopeta y armadura para limpiar un fuerte || Fusil à pompe et armure pour nettoyer un fort || Espingarda e armadura para limpar um forte || Schrotflinte und Rüstung zum Räumen einer Festung || क़िला साफ़ करने के लिए शॉटगन और कवच
+Marksman || Tirador || Tireur d'élite || Atirador || Präzisionsschütze || निशानेबाज़
+Scoped rifle to cover the field from the walls || Rifle con mira para cubrir el campo desde las murallas || Fusil à lunette pour couvrir le terrain depuis les remparts || Rifle com mira para cobrir o campo das muralhas || Zielfernrohrgewehr, um das Feld von den Mauern zu decken || दीवारों से मैदान ढकने के लिए स्कोप राइफ़ल
+Drop the flag before switching kits || Suelta la bandera antes de cambiar de kit || Lâche le drapeau avant de changer de kit || Solte a bandeira antes de trocar de kit || Lass die Flagge fallen, bevor du das Kit wechselst || किट बदलने से पहले झंडा गिराओ
+picked up || cogió || a pris || pegou || hat aufgenommen || ने उठाया
+YOU HAVE THE FLAG! || ¡TIENES LA BANDERA! || TU AS LE DRAPEAU ! || VOCÊ ESTÁ COM A BANDEIRA! || DU HAST DIE FLAGGE! || झंडा आपके पास है!
+Bring it to your flag stand || Llévala a tu base de bandera || Ramène-le à ton socle || Leve até seu suporte de bandeira || Bring sie zu deinem Flaggenständer || इसे अपने झंडा स्टैंड तक ले जाओ
+{p} HAS YOUR FLAG! || ¡{p} TIENE TU BANDERA! || {p} A TON DRAPEAU ! || {p} ESTÁ COM SUA BANDEIRA! || {p} HAT DEINE FLAGGE! || {p} के पास आपका झंडा है!
+Stop {p} before they score || Para a {p} antes de que marque || Arrête {p} avant qu'il marque || Pare {p} antes que pontue || Stopp {p}, bevor gepunktet wird || {p} के स्कोर करने से पहले रोको
+WE HAVE THE FLAG! || ¡TENEMOS LA BANDERA! || ON A LE DRAPEAU ! || ESTAMOS COM A BANDEIRA! || WIR HABEN DIE FLAGGE! || झंडा हमारे पास है!
+Cover {p} on the way home || Cubre a {p} de camino a casa || Couvre {p} sur le chemin du retour || Proteja {p} no caminho de volta || Gib {p} Deckung auf dem Heimweg || घर लौटते {p} को कवर करो
+flag dropped || bandera soltada || drapeau lâché || bandeira solta || Flagge fallen gelassen || झंडा गिरा
+{t} FLAG || BANDERA {t} || DRAPEAU {t} || BANDEIRA {t} || FLAGGE {t} || {t} झंडा
+returned the || devolvió la || a ramené le || devolveu a || hat zurückgebracht: || ने लौटाया
+flag returned to base || bandera devuelta a la base || drapeau ramené à la base || bandeira devolvida à base || Flagge zurück an der Basis || झंडा बेस पर लौटा
+is back home || ha vuelto a casa || est de retour || voltou para casa || ist wieder zu Hause || घर लौट आया
+{t} SCORES! || ¡{t} MARCA! || {t} MARQUE ! || {t} PONTUA! || {t} PUNKTET! || {t} ने स्कोर किया!
+{t} SCORES || {t} MARCA || {t} MARQUE || {t} PONTUA || {t} PUNKTET || {t} ने स्कोर किया
+{p} captured the flag · Red {n} - {n2} Blue || {p} capturó la bandera · Rojo {n} - {n2} Azul || {p} a capturé le drapeau · Rouge {n} - {n2} Bleu || {p} capturou a bandeira · Vermelho {n} - {n2} Azul || {p} hat die Flagge erobert · Rot {n} - {n2} Blau || {p} ने झंडा पकड़ा · लाल {n} - {n2} नीला
+wins Capture the Flag! || ¡gana Captura la Bandera! || gagne Capture du Drapeau ! || vence Capture a Bandeira! || gewinnt Flaggenjagd! || झंडा पकड़ो जीता!
+Captures: Red {n} - {n2} Blue || Capturas: Rojo {n} - {n2} Azul || Captures : Rouge {n} - {n2} Bleu || Capturas: Vermelho {n} - {n2} Azul || Eroberungen: Rot {n} - {n2} Blau || कैप्चर: लाल {n} - {n2} नीला
+BRING IT HOME || LLÉVALA A CASA || RAMÈNE-LE || LEVE PARA CASA || BRING SIE HEIM || घर ले चलो
+HOLD ON: YOUR FLAG IS GONE || ESPERA: TU BANDERA NO ESTÁ || ATTENDS : TON DRAPEAU A DISPARU || ESPERE: SUA BANDEIRA SUMIU || HALT: DEINE FLAGGE IST WEG || रुको: आपका झंडा गया
+STOP THE CARRIER || PARA AL PORTADOR || ARRÊTE LE PORTEUR || PARE O CARREGADOR || STOPP DEN TRÄGER || झंडे वाले को रोको
+RETURN YOUR FLAG {n}s || DEVUELVE TU BANDERA {n}s || RAMÈNE TON DRAPEAU {n}s || DEVOLVA SUA BANDEIRA {n}s || BRING DEINE FLAGGE ZURÜCK {n}s || अपना झंडा लौटाओ {n}s
+THE CARRIER || EL PORTADOR || LE PORTEUR || O CARREGADOR || DER TRÄGER || झंडे वाला
+ESCORT {p} || ESCOLTA A {p} || ESCORTE {p} || ESCOLTE {p} || ESKORTIERE {p} || {p} की रक्षा करो
+GRAB THE FLAG {n}s || COGE LA BANDERA {n}s || PRENDS LE DRAPEAU {n}s || PEGUE A BANDEIRA {n}s || SCHNAPP DIE FLAGGE {n}s || झंडा उठाओ {n}s
+ENEMY FLAG || BANDERA ENEMIGA || DRAPEAU ENNEMI || BANDEIRA INIMIGA || FEINDLICHE FLAGGE || दुश्मन का झंडा
+HOME || EN CASA || À LA BASE || EM CASA || DAHEIM || घर पर
+TAKEN || ROBADA || PRIS || ROUBADA || GENOMMEN || छिन गया
+DROPPED {n}s || SOLTADA {n}s || LÂCHÉ {n}s || SOLTA {n}s || FALLEN GELASSEN {n}s || गिरा {n}s
+No guns while carrying the flag! || ¡No hay armas mientras llevas la bandera! || Pas d'armes en portant le drapeau ! || Sem armas carregando a bandeira! || Keine Waffen, solange du die Flagge trägst! || झंडा उठाए हुए बंदूक नहीं!
+You can only build on your own half || Solo puedes construir en tu mitad || Tu ne peux construire que sur ta moitié || Você só pode construir na sua metade || Du kannst nur auf deiner Hälfte bauen || आप सिर्फ़ अपने आधे हिस्से में बना सकते हैं
+{n} s build time: wall in your flag! · B to pick a kit || {n} s para construir: ¡amuralla tu bandera! · B para elegir kit || {n} s de construction : emmure ton drapeau ! · B pour choisir un kit || {n} s para construir: cerque sua bandeira! · B para escolher kit || {n} s Bauzeit: mauere deine Flagge ein! · B für ein Kit || {n} सेकंड निर्माण समय: अपने झंडे के चारों ओर दीवार बनाओ! · किट के लिए B
+First team to {n} captures wins || Gana el primer equipo en llegar a {n} capturas || La première équipe à {n} captures gagne || Vence o time que fizer {n} capturas primeiro || Das erste Team mit {n} Eroberungen gewinnt || पहले {n} कैप्चर वाली टीम जीतेगी
+Blocks break fast: dig through walls to reach their flag || Los bloques se rompen rápido: cava por las paredes hasta su bandera || Les blocs cassent vite : creuse les murs pour atteindre leur drapeau || Blocos quebram rápido: cave as paredes até a bandeira deles || Blöcke brechen schnell: grab dich zu ihrer Flagge durch || ब्लॉक जल्दी टूटते हैं: उनके झंडे तक दीवार खोदो
+Your flag must be home to score! || ¡Tu bandera debe estar en casa para marcar! || Ton drapeau doit être à la base pour marquer ! || Sua bandeira precisa estar em casa para pontuar! || Deine Flagge muss daheim sein, um zu punkten! || स्कोर के लिए आपका झंडा घर पर होना चाहिए!
+YOU HAVE THE FLAG || TIENES LA BANDERA || TU AS LE DRAPEAU || VOCÊ ESTÁ COM A BANDEIRA || DU HAST DIE FLAGGE || झंडा आपके पास है
+· bring it home || · llévala a casa || · ramène-le || · leve para casa || · bring sie heim || · घर ले चलो
+Enemy spawn hall! Get out || ¡Sala de aparición enemiga! Sal de aquí || Salle d'apparition ennemie ! Sors || Salão de spawn inimigo! Saia || Feindliche Spawnhalle! Raus hier || दुश्मन का स्पॉन हॉल! बाहर निकलो
+Next capture wins! || ¡La próxima captura gana! || La prochaine capture gagne ! || A próxima captura vence! || Die nächste Eroberung gewinnt! || अगला कैप्चर जीतेगा!
+FLAGS GO LIVE IN || LAS BANDERAS SE ACTIVAN EN || LES DRAPEAUX S'ACTIVENT DANS || AS BANDEIRAS ATIVAM EM || FLAGGEN AKTIV IN || झंडे चालू होंगे
+NEXT CAPTURE WINS || LA PRÓXIMA CAPTURA GANA || LA PROCHAINE CAPTURE GAGNE || A PRÓXIMA CAPTURA VENCE || NÄCHSTE EROBERUNG GEWINNT || अगला कैप्चर जीतेगा
+{n} captures || {n} capturas || {n} captures || {n} capturas || {n} Eroberungen || {n} कैप्चर
+Caps / Returns || Capturas / Devoluciones || Captures / Retours || Capturas / Devoluções || Eroberungen / Rückholungen || कैप्चर / वापसी
+stopped the flag carrier || detuvo al portador de la bandera || a arrêté le porteur du drapeau || parou o carregador da bandeira || hat den Flaggenträger gestoppt || ने झंडे वाले को रोका
+{t}. Sidearm and sword included. || {t}. Incluye arma secundaria y espada. || {t}. Arme de poing et épée incluses. || {t}. Arma secundária e espada incluídas. || {t}. Zweitwaffe und Schwert inklusive. || {t}। साइड हथियार और तलवार शामिल।
+# Sky Wars
+SKY WARS || GUERRA EN EL CIELO || GUERRE DU CIEL || GUERRA NOS CÉUS || HIMMELSKRIEG || स्काई वॉर्स
+FULL DRAW || TENSADO || TENDU || PUXADO || GESPANNT || पूरा खिंचा
+DRAWING || TENSANDO || TENSION || PUXANDO || SPANNEN || खींच रहे हैं
+Loot your chests, bridge out, be the last one standing || Saquea tus cofres, tiende puentes, sé el último en pie || Pille tes coffres, construis des ponts, sois le dernier debout || Saqueie seus baús, faça pontes, seja o último de pé || Plündere deine Truhen, bau Brücken, sei der Letzte || अपने संदूक लूटो, पुल बनाओ, आख़िर तक बचे रहो
+Open the chests · right-click armor to wear it · hold right-click to draw a bow || Abre los cofres · clic derecho en la armadura para ponértela · mantén clic derecho para tensar el arco || Ouvre les coffres · clic droit sur l'armure pour la porter · maintiens clic droit pour tendre l'arc || Abra os baús · clique direito na armadura para vestir · segure clique direito para puxar o arco || Öffne die Truhen · Rechtsklick auf Rüstung zum Anziehen · Rechtsklick halten zum Bogenspannen || संदूक खोलो · कवच पहनने के लिए राइट-क्लिक · धनुष खींचने के लिए राइट-क्लिक दबाए रखो
+CHESTS REFILLED || COFRES RELLENADOS || COFFRES REMPLIS || BAÚS REABASTECIDOS || TRUHEN AUFGEFÜLLT || संदूक फिर भरे
+Every chest has new loot || Todos los cofres tienen botín nuevo || Chaque coffre a un nouveau butin || Todo baú tem saque novo || Jede Truhe hat neue Beute || हर संदूक में नई लूट
+is the last one standing! || ¡es el último en pie! || est le dernier debout ! || é o último de pé! || ist der Letzte, der steht! || आख़िर तक बचा!
+SKY CHAMPION! || ¡CAMPEÓN DEL CIELO! || CHAMPION DU CIEL ! || CAMPEÃO DOS CÉUS! || HIMMELSCHAMPION! || आसमान का चैंपियन!
+SKY CHAMPIONS! || ¡CAMPEONES DEL CIELO! || CHAMPIONS DU CIEL ! || CAMPEÕES DOS CÉUS! || HIMMELSCHAMPIONS! || आसमान के चैंपियन!
+NOBODY SURVIVED || NADIE SOBREVIVIÓ || PERSONNE N'A SURVÉCU || NINGUÉM SOBREVIVEU || NIEMAND HAT ÜBERLEBT || कोई नहीं बचा
+{n} eliminations · last one standing || {n} eliminaciones · último en pie || {n} éliminations · dernier debout || {n} eliminações · último de pé || {n} Eliminierungen · Letzter || {n} एलिमिनेशन · आख़िर तक बचा
+1 elimination · last one standing || 1 eliminación · último en pie || 1 élimination · dernier debout || 1 eliminação · último de pé || 1 Eliminierung · Letzter || 1 एलिमिनेशन · आख़िर तक बचा
+The storm took everyone || La tormenta se llevó a todos || La tempête a emporté tout le monde || A tempestade levou todos || Der Sturm hat alle geholt || तूफ़ान सबको ले गया
+is the last team standing! || ¡es el último equipo en pie! || est la dernière équipe debout ! || é o último time de pé! || ist das letzte Team! || आख़िरी बची टीम!
+{t} · cages open in {n} seconds || {t} · las jaulas se abren en {n} segundos || {t} · les cages s'ouvrent dans {n} secondes || {t} · as jaulas abrem em {n} segundos || {t} · Käfige öffnen in {n} Sekunden || {t} · पिंजरे {n} सेकंड में खुलेंगे
+Cages open in {n} seconds || Las jaulas se abren en {n} segundos || Les cages s'ouvrent dans {n} secondes || As jaulas abrem em {n} segundos || Käfige öffnen in {n} Sekunden || पिंजरे {n} सेकंड में खुलेंगे
+STORM IN {n}s || TORMENTA EN {n}s || TEMPÊTE DANS {n}s || TEMPESTADE EM {n}s || STURM IN {n}s || तूफ़ान {n}s में
+Head for the middle island || Ve a la isla central || Va vers l'île du milieu || Vá para a ilha do meio || Ab zur mittleren Insel || बीच वाले द्वीप की ओर जाओ
+THE STORM IS CLOSING || LA TORMENTA SE CIERRA || LA TEMPÊTE SE REFERME || A TEMPESTADE ESTÁ FECHANDO || DER STURM ZIEHT ZU || तूफ़ान सिकुड़ रहा है
+Stay inside the wall || Quédate dentro del muro || Reste à l'intérieur du mur || Fique dentro da parede || Bleib innerhalb der Wand || दीवार के अंदर रहो
+You are in the storm! Get inside the wall || ¡Estás en la tormenta! Entra en el muro || Tu es dans la tempête ! Rentre dans le mur || Você está na tempestade! Entre na parede || Du bist im Sturm! Rein in die Wand || आप तूफ़ान में हो! दीवार के अंदर जाओ
+CAGES OPEN IN || LAS JAULAS SE ABREN EN || OUVERTURE DES CAGES DANS || AS JAULAS ABREM EM || KÄFIGE ÖFFNEN IN || पिंजरे खुलेंगे
+Cages open || Jaulas abiertas || Cages ouvertes || Jaulas abertas || Käfige offen || पिंजरे खुले
+Refill || Recarga || Remplissage || Reabastecer || Auffüllen || फिर भराई
+Storm || Tormenta || Tempête || Tempestade || Sturm || तूफ़ान
+Storm wall || Muro de tormenta || Mur de tempête || Parede da tempestade || Sturmwand || तूफ़ान की दीवार
+Final circle || Círculo final || Cercle final || Círculo final || Letzter Kreis || आख़िरी घेरा
+No arrows || Sin flechas || Pas de flèches || Sem flechas || Keine Pfeile || तीर नहीं
+PLANKS || TABLONES || PLANCHES || TÁBUAS || BRETTER || तख़्ते
+BARREL || BARRIL || TONNEAU || BARRIL || FASS || पीपा
+BASKET || CESTA || PANIER || CESTA || KORB || टोकरी
+THATCH || PAJA || CHAUME || PALHA || STROH || फूस
+TERRACOTTA || TERRACOTA || TERRE CUITE || TERRACOTA || TERRAKOTTA || टेराकोटा
+# Hunger Games
+THE HUNGER GAMES || LOS JUEGOS DEL HAMBRE || HUNGER GAMES || JOGOS VORAZES || HUNGER GAMES || हंगर गेम्स
+THE ZONE CLOSES IN {n} SECONDS || LA ZONA SE CIERRA EN {n} SEGUNDOS || LA ZONE SE FERME DANS {n} SECONDES || A ZONA FECHA EM {n} SEGUNDOS || DIE ZONE SCHLIESST IN {n} SEKUNDEN || ज़ोन {n} सेकंड में बंद होगा
+THE ZONE IS CLOSING || LA ZONA SE CIERRA || LA ZONE SE FERME || A ZONA ESTÁ FECHANDO || DIE ZONE SCHLIESST SICH || ज़ोन बंद हो रहा है
+get inside the circle || entra en el círculo || entre dans le cercle || entre no círculo || rein in den Kreis || घेरे के अंदर जाओ
+FINAL ZONE || ZONA FINAL || ZONE FINALE || ZONA FINAL || LETZTE ZONE || आख़िरी ज़ोन
+ZONE {n} || ZONA {n} || ZONE {n} || ZONA {n} || ZONE {n} || ज़ोन {n}
+the next circle is on your map || el próximo círculo está en tu mapa || le prochain cercle est sur ta carte || o próximo círculo está no seu mapa || der nächste Kreis ist auf deiner Karte || अगला घेरा आपके नक्शे पर है
+Loot fast, stay inside the zone, be the last one standing || Saquea rápido, quédate dentro de la zona, sé el último en pie || Pille vite, reste dans la zone, sois le dernier debout || Saqueie rápido, fique na zona, seja o último de pé || Plündere schnell, bleib in der Zone, sei der Letzte || जल्दी लूटो, ज़ोन में रहो, आख़िर तक बचो
+The Golden Horn in the middle has the best loot; castles, bunkers and mines are worth the trip. Right-click chests to open them || El Cuerno Dorado del centro tiene el mejor botín; los castillos, búnkeres y minas merecen la pena. Clic derecho en los cofres para abrirlos || La Corne d'Or au centre a le meilleur butin ; châteaux, bunkers et mines valent le détour. Clic droit sur les coffres pour les ouvrir || O Chifre Dourado no meio tem o melhor saque; castelos, bunkers e minas valem a viagem. Clique direito nos baús para abrir || Das Goldene Horn in der Mitte hat die beste Beute; Burgen, Bunker und Minen lohnen sich. Rechtsklick auf Truhen zum Öffnen || बीच के सुनहरे सींग में सबसे अच्छी लूट है; क़िले, बंकर और खदानें भी काम की हैं। संदूक खोलने के लिए राइट-क्लिक करें
+Grace period: {n} seconds without fighting || Periodo de gracia: {n} segundos sin combate || Période de grâce : {n} secondes sans combat || Período de trégua: {n} segundos sem luta || Schonfrist: {n} Sekunden ohne Kampf || राहत समय: {n} सेकंड बिना लड़ाई
+Grace period is over || El periodo de gracia ha terminado || La période de grâce est finie || O período de trégua acabou || Die Schonfrist ist vorbei || राहत समय ख़त्म
+You are outside the zone! || ¡Estás fuera de la zona! || Tu es hors de la zone ! || Você está fora da zona! || Du bist außerhalb der Zone! || आप ज़ोन के बाहर हो!
+Run {n}m toward the circle || Corre {n} m hacia el círculo || Cours {n} m vers le cercle || Corra {n}m até o círculo || Lauf {n} m Richtung Kreis || घेरे की ओर {n}मी दौड़ो
+SUPPLY CACHE || ALIJO DE SUMINISTROS || CACHE DE RAVITAILLEMENT || ESTOQUE DE SUPRIMENTOS || VERSORGUNGSLAGER || सप्लाई भंडार
+A crate of top loot landed in the zone. Follow the golden beam || Una caja con el mejor botín aterrizó en la zona. Sigue el rayo dorado || Une caisse de super butin a atterri dans la zone. Suis le rayon doré || Uma caixa com o melhor saque caiu na zona. Siga o raio dourado || Eine Kiste mit Top-Beute ist in der Zone gelandet. Folge dem goldenen Strahl || बढ़िया लूट की पेटी ज़ोन में उतरी। सुनहरी रोशनी के पीछे जाओ
+LAST SQUAD STANDING! || ¡ÚLTIMA ESCUADRA EN PIE! || DERNIÈRE ESCOUADE DEBOUT ! || ÚLTIMO ESQUADRÃO DE PÉ! || LETZTES SQUAD! || आख़िरी बचा स्क्वॉड!
+{t} SQUAD WINS || GANA LA ESCUADRA {t} || L'ESCOUADE {t} GAGNE || ESQUADRÃO {t} VENCE || SQUAD {t} GEWINNT || {t} स्क्वॉड जीता
+Victory! || ¡Victoria! || Victoire ! || Vitória! || Sieg! || जीत!
+LAST ONE STANDING! || ¡ÚLTIMO EN PIE! || DERNIER DEBOUT ! || ÚLTIMO DE PÉ! || DER LETZTE! || आख़िर तक बचा!
+The zone took everyone || La zona se llevó a todos || La zone a emporté tout le monde || A zona levou todos || Die Zone hat alle geholt || ज़ोन सबको ले गया
+RAID IN PROGRESS || PARTIDA EN CURSO || PARTIE EN COURS || PARTIDA EM ANDAMENTO || RUNDE LÄUFT || राउंड चल रहा है
+You are spectating this round || Estás observando esta ronda || Tu regardes cette manche || Você está assistindo esta rodada || Du schaust diese Runde zu || आप यह राउंड देख रहे हैं
+RAID STARTS IN || LA PARTIDA EMPIEZA EN || DÉBUT DANS || A PARTIDA COMEÇA EM || START IN || शुरू होगा
+GRACE PERIOD {n}s || PERIODO DE GRACIA {n}s || GRÂCE {n}s || TRÉGUA {n}s || SCHONFRIST {n}s || राहत समय {n}s
+FINAL || FINAL || FINALE || FINAL || FINALE || आख़िरी
+FINAL ZONE · LAST ONE STANDING WINS || ZONA FINAL · GANA EL ÚLTIMO EN PIE || ZONE FINALE · LE DERNIER DEBOUT GAGNE || ZONA FINAL · O ÚLTIMO DE PÉ VENCE || LETZTE ZONE · DER LETZTE GEWINNT || आख़िरी ज़ोन · आख़िर तक बचा जीतेगा
+ZONE || ZONA || ZONE || ZONA || ZONE || ज़ोन
+ZONE {n} CLOSES IN {p} || LA ZONA {n} SE CIERRA EN {p} || LA ZONE {n} SE FERME DANS {p} || A ZONA {n} FECHA EM {p} || ZONE {n} SCHLIESST IN {p} || ज़ोन {n} बंद होगा {p} में
+OUTSIDE {n}m || FUERA {n} m || DEHORS {n} m || FORA {n}m || DRAUSSEN {n} m || बाहर {n}मी
+eliminated · {n} left || eliminado · quedan {n} || éliminé · {n} restants || eliminado · restam {n} || eliminiert · noch {n} || बाहर · {n} बचे
+· by {p} || · por {p} || · par {p} || · por {p} || · von {p} || · {p} द्वारा
+Wildwood Reach || Bosque Salvaje || Bois Sauvage || Bosque Selvagem || Wildwaldweite || जंगली वन
+WILDWOOD REACH || BOSQUE SALVAJE || BOIS SAUVAGE || BOSQUE SELVAGEM || WILDWALDWEITE || जंगली वन
+The Golden Horn || El Cuerno Dorado || La Corne d'Or || O Chifre Dourado || Das Goldene Horn || सुनहरा सींग
+{t} Square || Plaza de {t} || Place de {t} || Praça de {t} || {t}-Platz || {t} चौक
+Dock || Muelle || Quai || Cais || Anleger || घाट
+Cottage || Cabaña || Chaumière || Chalé || Hütte || कुटिया
+Watchtower || Atalaya || Tour de guet || Torre de vigia || Wachturm || निगरानी टावर
+Old Chapel || Capilla vieja || Vieille chapelle || Capela velha || Alte Kapelle || पुराना गिरजा
+Farmstead || Granja || Ferme || Fazenda || Gehöft || खेत-घर
+Hunters Camp || Campamento de cazadores || Camp de chasseurs || Acampamento de caçadores || Jägerlager || शिकारी शिविर
+Old Market || Mercado viejo || Vieux marché || Mercado velho || Alter Markt || पुराना बाज़ार
+Ruins || Ruinas || Ruines || Ruínas || Ruinen || खंडहर
+Ruined Castle || Castillo en ruinas || Château en ruines || Castelo em ruínas || Burgruine || टूटा क़िला
+Lighthouse || Faro || Phare || Farol || Leuchtturm || लाइटहाउस
+Old Mine || Mina vieja || Vieille mine || Mina velha || Alte Mine || पुरानी खदान
+Windmill || Molino || Moulin || Moinho || Windmühle || पवनचक्की
+Old Bunker || Búnker viejo || Vieux bunker || Bunker velho || Alter Bunker || पुराना बंकर
+# Map names seen in game
+BRICKWATER TOWN || PUEBLO AGUALADRILLO || BOURG BRIQUEDEAU || VILA ÁGUA-TIJOLO || ZIEGELWASSER || ब्रिकवॉटर टाउन
+Cinder Quarry || Cantera de Ceniza || Carrière de Cendre || Pedreira de Cinzas || Aschesteinbruch || राख खदान
+Brightwater Crossing || Cruce de Aguaclara || Passage d'Eauclaire || Travessia Água-Clara || Hellwasser-Übergang || ब्राइटवॉटर क्रॉसिंग
+Skyreach Isles || Islas Celestes || Îles Célestes || Ilhas Celestes || Himmelsinseln || आसमानी द्वीप
+LANTERNFALL ESTATE || FINCA FAROLCAÍDO || DOMAINE DES LANTERNES || MANSÃO DAS LANTERNAS || LATERNENGUT || लालटेन हवेली
+SUNBAKED CANYON || CAÑÓN SOLEADO || CANYON BRÛLÉ || CÂNION ENSOLARADO || SONNENSCHLUCHT || धूप वाली घाटी
+DINO ISLAND || ISLA DINO || ÎLE DINO || ILHA DINO || DINO-INSEL || डायनो द्वीप

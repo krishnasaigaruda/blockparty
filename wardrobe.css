@@ -1,0 +1,33 @@
+/* Wardrobe panel styles (owned by hub/wardrobe.js). */
+.wr-tabs { margin-bottom: 6px; }
+.wr-tabs .tab { font-size: 16px; padding: 6px 11px; }
+.wr-note {
+  font: 600 12px Rubik; color: #6a4a00; background: #fff3c4; border: 2px solid #e8c25a; border-radius: 10px;
+  padding: 5px 9px; margin: 0 2px 6px;
+}
+.wardrobe { flex: 1; min-height: 0; gap: 10px; padding: 4px 4px 8px; }
+.wr-row {
+  background: #fff; border: 3px solid var(--ink); border-radius: 14px; padding: 8px 10px 10px;
+  box-shadow: inset 0 -4px 0 rgba(0, 0, 0, .06), 0 3px 0 rgba(29, 21, 48, .35);
+}
+.wr-row .field-label { font-size: 15px; display: block; margin-bottom: 6px; }
+.wr-choices { gap: 7px; align-items: center; }
+.wr-choices .chip { font-size: 13px; padding: 6px 10px; border-radius: 11px; transition: transform .08s; }
+.wr-choices .chip:hover { transform: translateY(-2px); }
+.wr-choices .chip.active { background: linear-gradient(#ffe872, #ffc21a); transform: translateY(2px); box-shadow: 0 1px 0 var(--ink); }
+.wr-choices .swatch { width: 34px; height: 34px; transition: transform .08s; position: relative; }
+.wr-choices .swatch:hover { transform: translateY(-2px) scale(1.06); }
+.wr-choices .swatch.on::after {
+  content: ''; position: absolute; inset: 0; display: grid; place-items: center; font: 400 16px 'Lilita One';
+  color: #fff; -webkit-text-stroke: 3px var(--ink); paint-order: stroke fill;
+}
+.wr-pick {
+  position: relative; width: 34px; height: 34px; border-radius: 9px; border: 3px dashed var(--ink); cursor: pointer;
+  background: conic-gradient(#ff4b4b, #ffd23f, #4fd65a, #3fe0e0, #3f7bff, #b06bff, #ff4b4b);
+  box-shadow: 0 3px 0 var(--ink); display: grid; place-items: center; overflow: hidden;
+}
+.wr-pick.on { border-style: solid; background: var(--c); outline: 3px solid var(--gold); outline-offset: 1px; }
+.wr-pick span { font: 400 22px 'Lilita One'; color: #fff; -webkit-text-stroke: 4px var(--ink); paint-order: stroke fill; pointer-events: none; line-height: 1; }
+.wr-pick input { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; height: 100%; border: 0; padding: 0; }
+.wr-bottom { margin-top: 8px; }
+.wr-bottom .btn { font-size: 17px; padding: 8px 14px; }

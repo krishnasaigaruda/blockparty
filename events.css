@@ -1,0 +1,119 @@
+/* Seasonal events (src/events.js, src/hub/eventui.js): the EVENTS menu
+   button, the currency pill, the big event title over the island and the
+   Events panel. Each event sets --ev (main), --ev2 (accent), --evd (dark). */
+.ev-ico { width: 100%; height: 100%; display: block; }
+
+/* Keep the menu buttons full size (the daily button gives way on short screens). */
+.hub-left > .custom-btn, .hub-left > .events-btn, .hub-left > .nav { flex-shrink: 0; }
+.hub-left > .daily-btn { min-height: 0; flex-shrink: 1; overflow: hidden; }
+
+/* Main menu button: same chunky style as CUSTOM GAMES, in the event colour. */
+.btn-event { --ev: #ff7a3a; background: linear-gradient(color-mix(in srgb, var(--ev) 55%, #fff), var(--ev)); }
+.events-btn { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 12px; align-items: center; text-align: left;
+  font-size: 21px; padding: 9px 14px; position: relative; overflow: visible; animation: navIn .45s cubic-bezier(.2,1.2,.4,1) both; animation-delay: .36s; }
+.events-btn .nav-ico { grid-row: span 2; width: 32px; height: 32px; display: grid; place-items: center; color: var(--ink); }
+.events-btn .nav-ico svg { width: 100%; height: 100%; filter: drop-shadow(0 2px 0 rgba(0,0,0,.35)); }
+.events-btn small { font: 700 12px Rubik; -webkit-text-stroke: 0; color: rgba(255,255,255,.95); text-shadow: 0 1px 0 rgba(0,0,0,.45); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.events-btn:not(.live) { background: linear-gradient(#9aa4c8, #6a7498); }
+.events-btn.active { outline: 3px solid var(--neon, #3ff0ff); }
+.ev-dot { position: absolute; right: -6px; top: -6px; width: 18px; height: 18px; border-radius: 50%; background: #ff3a4a; border: 3px solid var(--ink); animation: evpulse 1.4s ease-in-out infinite; }
+@keyframes evpulse { 50% { transform: scale(1.25); } }
+
+/* The big event title over the island (home screen only). */
+.ev-banner { position: absolute; left: 336px; right: 22px; top: 48px; z-index: 1; pointer-events: none; background: none; border: 0; padding: 0; cursor: pointer;
+  display: flex; flex-direction: column; align-items: center; gap: 2px; font-family: 'Lilita One', sans-serif; }
+.ev-banner > * { pointer-events: auto; }
+.panel-open .ev-banner { display: none; }
+.evb-title { font-size: clamp(28px, 4vw, 58px); line-height: 1; letter-spacing: 2px; text-align: center; white-space: normal; max-width: 100%; }
+.evb-word { display: inline-block; white-space: nowrap; }
+.evb-title span span { --fill: color-mix(in srgb, var(--ev) 80%, #fff); display: inline-block; color: var(--fill); -webkit-text-stroke: 10px var(--evd); paint-order: stroke fill;
+  text-shadow: 0 6px 0 var(--evd), 0 0 22px color-mix(in srgb, var(--ev) 60%, transparent);
+  animation: evbob 2.8s ease-in-out infinite; animation-delay: calc(var(--i) * .1s); }
+.evb-word span:nth-child(even) { --fill: var(--ev2); }
+@keyframes evbob { 50% { transform: translateY(-5px) rotate(-1.5deg); } }
+.evb-days { display: inline-flex; align-items: center; gap: 6px; font-size: clamp(14px, 1.4vw, 19px); color: #fff; -webkit-text-stroke: 4px var(--ink); paint-order: stroke fill;
+  background: color-mix(in srgb, var(--ev) 55%, rgba(14,10,50,.7)); border: 3px solid var(--ink); border-radius: 16px; padding: 3px 14px; box-shadow: 0 4px 0 var(--ink); margin-top: 4px; }
+.evb-ico { width: 22px; height: 22px; display: inline-block; }
+.ev-banner:hover .evb-days { filter: brightness(1.12); }
+.ev-banner.next .evb-days { font-size: 15px; opacity: .92; }
+.ev-banner.next b { -webkit-text-stroke: 4px var(--ink); paint-order: stroke fill; color: color-mix(in srgb, var(--ev) 50%, #fff); }
+
+/* The Events panel. */
+.ev-scroll { overflow-y: auto; flex: 1; min-height: 0; padding: 2px 4px 8px; }
+.ev-hero { display: grid; grid-template-columns: 64px 1fr auto; gap: 12px; align-items: center; border: 3px solid var(--ink); border-radius: 18px; padding: 10px 14px;
+  background: linear-gradient(135deg, var(--ev), color-mix(in srgb, var(--ev) 50%, var(--evd))); box-shadow: inset 0 3px 0 rgba(255,255,255,.35), 0 5px 0 var(--ink); }
+.ev-hero-ico { width: 60px; height: 60px; filter: drop-shadow(0 3px 0 rgba(0,0,0,.4)); animation: evbob 2.6s ease-in-out infinite; }
+.ev-hero-name { font: 400 28px 'Lilita One'; color: #fff; -webkit-text-stroke: 6px var(--ink); paint-order: stroke fill; line-height: 1.05; }
+.ev-hero-sub { font: 600 13px Rubik; color: #fff; text-shadow: 0 1px 0 rgba(0,0,0,.5); margin-top: 2px; }
+.ev-hero-dates { font: 700 12px Rubik; color: #fff; text-shadow: 0 1px 0 rgba(0,0,0,.7), 0 0 4px rgba(0,0,0,.5); margin-top: 4px; }
+.ev-bal, .ev-count { display: flex; flex-direction: column; align-items: center; background: rgba(14,10,50,.45); border: 3px solid var(--ink); border-radius: 14px; padding: 6px 12px; min-width: 84px; }
+.ev-bal svg { width: 34px; height: 34px; }
+.ev-bal b, .ev-count b { font: 400 30px 'Lilita One'; color: #fff; -webkit-text-stroke: 5px var(--ink); paint-order: stroke fill; line-height: 1; }
+.ev-bal small, .ev-count small { font: 700 11px Rubik; color: #fff; }
+.ev-row { display: grid; grid-template-columns: 1fr 1.3fr; gap: 10px; margin-top: 10px; }
+.ev-gift, .ev-earn { background: rgba(14,10,50,.4); border: 3px solid #0c0826; border-radius: 16px; padding: 10px 12px; display: flex; flex-direction: column; gap: 8px; }
+.ev-gift.ready { box-shadow: 0 0 18px rgba(255,210,63,.45); }
+.ev-gift small { font: 600 11px Rubik; opacity: .85; }
+.ev-card-title { display: flex; align-items: center; gap: 6px; font: 400 17px 'Lilita One'; color: #fff; -webkit-text-stroke: 4px var(--ink); paint-order: stroke fill; }
+.ev-card-title svg { width: 20px; height: 20px; }
+.ev-claim { white-space: nowrap; font-size: 18px; display: flex; align-items: center; justify-content: center; gap: 4px; animation: wiggle 2.5s infinite; }
+.ev-claim svg, .ev-item .item-price svg, .shop-sel .btn svg { width: 20px; height: 20px; vertical-align: -4px; }
+.ev-claim .cur { width: 20px; height: 14px; }
+.ev-claimed { font: 700 13px Rubik; color: #c8ffb0; display: flex; align-items: center; gap: 6px; }
+.ev-claimed svg { width: 18px; height: 18px; }
+.ev-earn ul { margin: 0; padding-left: 18px; font: 500 12.5px/1.45 Rubik; color: #e8e4ff; }
+.ev-earn b { color: #ffe27a; }
+.ev-sec-title { font: 400 20px 'Lilita One'; color: #fff; -webkit-text-stroke: 4px var(--ink); paint-order: stroke fill; margin: 12px 2px 6px; }
+.ev-grid { overflow: visible; flex: none; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
+.ev-item .item-price { display: inline-flex; align-items: center; gap: 2px; justify-content: center; }
+.btn.poor { filter: grayscale(.5) brightness(.85); }
+.ev-cal { display: flex; flex-direction: column; gap: 6px; }
+.ev-cal-row { display: grid; grid-template-columns: 34px 1fr auto; gap: 10px; align-items: center; padding: 6px 10px; border-radius: 12px; border: 2px solid #0c0826;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--ev) 35%, rgba(14,10,50,.6)), rgba(14,10,50,.35)); }
+.ev-cal-row.live { border-color: #fff; box-shadow: 0 0 14px color-mix(in srgb, var(--ev) 70%, transparent); }
+.ev-cal-ico { width: 30px; height: 30px; }
+.ev-cal-name { font: 400 17px 'Lilita One'; color: #fff; -webkit-text-stroke: 3px var(--ink); paint-order: stroke fill; display: flex; flex-direction: column; }
+.ev-cal-name small { font: 600 11px Rubik; -webkit-text-stroke: 0; opacity: .85; }
+.ev-cal-when { font: 400 14px 'Lilita One'; color: #fff; -webkit-text-stroke: 3px var(--ink); paint-order: stroke fill; white-space: nowrap; }
+.ev-cal-row.live .ev-cal-when { color: #ffe27a; }
+
+/* Today's event Party Bucks. */
+.ev-today { display: flex; align-items: center; gap: 8px; font: 700 12.5px Rubik; color: #e8e4ff; }
+.ev-today > span:first-child { flex: 1; }
+.ev-today small { font: 600 11px Rubik; opacity: .8; }
+.ev-today .cur { width: 16px; height: 12px; border-width: 2px; vertical-align: -2px; }
+.ev-earn > small { font: 500 11.5px/1.4 Rubik; color: #d8d4ff; }
+.ev-meter { display: inline-flex; gap: 3px; }
+.ev-meter i { width: 16px; height: 12px; border-radius: 4px; border: 2px solid var(--ink); background: rgba(255,255,255,.15); }
+.ev-meter i.on { background: linear-gradient(135deg, #b8ff8a, #4fd65a 50%, #2a9a3a); }
+.ev-bal .cur { width: 34px; height: 24px; margin: 0 0 2px; }
+.ev-claim .cur.coin { width: 18px; height: 18px; }
+
+/* Results screen. */
+.ev-rw svg { width: 26px; height: 26px; vertical-align: -6px; margin-right: 4px; }
+.ev-rw small { font: 600 11px Rubik; margin-left: 4px; }
+
+@media (max-width: 1100px) { .ev-banner { left: 330px; } }
+@media (max-width: 900px) {
+  .ev-banner { left: 240px; right: 12px; }
+  .events-btn { font-size: 16px; }
+  .ev-row { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .ev-banner { left: 12px; right: 12px; top: 0; }
+  .evb-title { font-size: 28px; }
+  .events-btn { flex: 1 1 40%; font-size: 16px; padding: 8px 10px; }
+  .events-btn small { display: none; }
+  .ev-hero { grid-template-columns: 44px 1fr; }
+  .ev-hero-ico { width: 42px; height: 42px; }
+  .ev-bal, .ev-count { grid-column: span 2; flex-direction: row; gap: 8px; justify-content: center; }
+}
+@media (max-height: 780px) and (min-width: 601px) { .events-btn { padding: 6px 12px; font-size: 18px; } }
+
+/* Event shop cart (shared with the main shop's try-on cart). */
+.ev-cart { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 8px; }
+.ev-cart-list { display: flex; flex-wrap: wrap; gap: 6px; flex: 1 1 260px; }
+.ev-chip { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,.08); border: 2px solid #0c0826; border-radius: 10px; padding: 3px 4px 3px 9px; font: 700 13px Rubik; color: #fff; }
+.ev-chip b { font-weight: 800; color: #ffd23f; }
+.ev-x { width: 22px; height: 22px; border-radius: 7px; border: 2px solid #0c0826; background: #ff5a6a; color: #fff; font: 900 12px Rubik; cursor: pointer; line-height: 1; }
+img.ev-pic { object-fit: contain; filter: drop-shadow(0 2px 0 rgba(0,0,0,.35)); transform: scale(1.18); pointer-events: none; }

@@ -1,0 +1,439 @@
+# Blocks and items (the rest are built by blocks.gen.mjs)
+Air || Aire || Air || Ar || Luft || हवा
+Moss Turf || Césped || Gazon || Grama || Rasen || घास
+Loam || Tierra || Terre || Terra || Erde || मिट्टी
+Slate || Pizarra || Ardoise || Ardósia || Schiefer || स्लेट
+Cobble || Adoquín || Pavé || Pedregulho || Bruchstein || कंकड़ पत्थर
+Slate Bricks || Ladrillos de pizarra || Briques d'ardoise || Tijolos de ardósia || Schieferziegel || स्लेट ईंटें
+Cracked Slate Bricks || Ladrillos de pizarra agrietados || Briques d'ardoise fissurées || Tijolos de ardósia rachados || Rissige Schieferziegel || टूटी स्लेट ईंटें
+Birch Log || Tronco de abedul || Bûche de bouleau || Tronco de bétula || Birkenstamm || भोजपत्र लट्ठा
+Leaves || Hojas || Feuilles || Folhas || Laub || पत्तियाँ
+Sand || Arena || Sable || Areia || Sand || रेत
+Red Sand || Arena roja || Sable rouge || Areia vermelha || Roter Sand || लाल रेत
+Ashen Sand || Arena cenicienta || Sable cendré || Areia cinzenta || Aschesand || राख रेत
+Timber || Madera || Bois || Madeira || Bauholz || लकड़ी
+Moonstone || Piedra lunar || Pierre de lune || Pedra da lua || Mondstein || चंद्र पत्थर
+Voidstone || Piedra del vacío || Pierre du vide || Pedra do vazio || Leerenstein || शून्य पत्थर
+Prism Glass || Vidrio prisma || Verre prisme || Vidro prisma || Prismaglas || प्रिज़्म काँच
+Lobby Glass || Vidrio del lobby || Verre du lobby || Vidro do lobby || Lobbyglas || लॉबी काँच
+Forge || Forja || Forge || Forja || Schmiede || भट्ठी
+Gold Generator || Generador de oro || Générateur d'or || Gerador de ouro || Goldgenerator || सोना जनरेटर
+Diamond Generator || Generador de diamantes || Générateur de diamants || Gerador de diamantes || Diamantgenerator || हीरा जनरेटर
+Bed || Cama || Lit || Cama || Bett || बेड
+Rope Ladder || Escalera de cuerda || Échelle de corde || Escada de corda || Strickleiter || रस्सी की सीढ़ी
+Flowing Lava || Lava fluyendo || Lave qui coule || Lava corrente || Fließende Lava || बहता लावा
+Flowing Water || Agua fluyendo || Eau qui coule || Água corrente || Fließendes Wasser || बहता पानी
+Roof Tiles || Tejas || Tuiles || Telhas || Dachziegel || छत की टाइलें
+Lantern Block || Bloque farol || Bloc lanterne || Bloco lanterna || Laternenblock || लालटेन ब्लॉक
+Crate || Caja || Caisse || Caixote || Kiste || पेटी
+Small Crate || Caja pequeña || Petite caisse || Caixote pequeno || Kleine Kiste || छोटी पेटी
+Polished Stone || Piedra pulida || Pierre polie || Pedra polida || Polierter Stein || पॉलिश पत्थर
+Gold Block || Bloque de oro || Bloc d'or || Bloco de ouro || Goldblock || सोने का ब्लॉक
+Diamond Block || Bloque de diamante || Bloc de diamant || Bloco de diamante || Diamantblock || हीरे का ब्लॉक
+Mossy Bricks || Ladrillos musgosos || Briques moussues || Tijolos musgosos || Bemooste Ziegel || काई वाली ईंटें
+Snowy Turf || Césped nevado || Gazon enneigé || Grama nevada || Verschneiter Rasen || बर्फ़ीली घास
+Ice || Hielo || Glace || Gelo || Eis || बर्फ़
+Packed Ice || Hielo compacto || Glace compacte || Gelo compacto || Packeis || ठोस बर्फ़
+Sandstone || Arenisca || Grès || Arenito || Sandstein || बलुआ पत्थर
+Smooth Sandstone || Arenisca lisa || Grès lisse || Arenito liso || Glatter Sandstein || चिकना बलुआ पत्थर
+Sandstone Pillar || Pilar de arenisca || Pilier de grès || Pilar de arenito || Sandsteinsäule || बलुआ पत्थर स्तंभ
+Autumn Leaves || Hojas de otoño || Feuilles d'automne || Folhas de outono || Herbstlaub || पतझड़ की पत्तियाँ
+Team Chest || Cofre del equipo || Coffre d'équipe || Baú do time || Teamtruhe || टीम संदूक
+Chest || Cofre || Coffre || Baú || Truhe || संदूक
+Gold Chest || Cofre de oro || Coffre en or || Baú de ouro || Goldtruhe || सोने का संदूक
+Diamond Chest || Cofre de diamante || Coffre en diamant || Baú de diamante || Diamanttruhe || हीरे का संदूक
+Ender Chest || Cofre de Ender || Coffre de l'Ender || Baú do Ender || Endertruhe || एंडर संदूक
+TNT || TNT || TNT || TNT || TNT || TNT
+Stone || Piedra || Pierre || Pedra || Stein || पत्थर
+Smooth Stone || Piedra lisa || Pierre lisse || Pedra lisa || Glatter Stein || चिकना पत्थर
+Chiseled Stone || Piedra cincelada || Pierre sculptée || Pedra cinzelada || Gemeißelter Stein || नक्काशीदार पत्थर
+Overgrown Stone || Piedra cubierta de musgo || Pierre envahie || Pedra coberta de musgo || Bewachsener Stein || घास से ढका पत्थर
+Mossy Cobble || Adoquín musgoso || Pavé moussu || Pedregulho musgoso || Bemooster Bruchstein || काई वाला कंकड़ पत्थर
+Dark Stone || Piedra oscura || Pierre sombre || Pedra escura || Dunkelstein || गहरा पत्थर
+Polished Dark Stone || Piedra oscura pulida || Pierre sombre polie || Pedra escura polida || Polierter Dunkelstein || पॉलिश गहरा पत्थर
+Stone Tiles || Baldosas de piedra || Carreaux de pierre || Ladrilhos de pedra || Steinfliesen || पत्थर टाइलें
+Bedrock || Lecho de roca || Bedrock || Rocha-mãe || Grundgestein || आधार चट्टान
+Gravel || Grava || Gravier || Cascalho || Kies || बजरी
+Coal Ore || Mena de carbón || Minerai de charbon || Minério de carvão || Kohleerz || कोयला अयस्क
+Iron Ore || Mena de hierro || Minerai de fer || Minério de ferro || Eisenerz || लोहा अयस्क
+Gold Ore || Mena de oro || Minerai d'or || Minério de ouro || Golderz || सोना अयस्क
+Diamond Ore || Mena de diamante || Minerai de diamant || Minério de diamante || Diamanterz || हीरा अयस्क
+Emerald Ore || Mena de esmeralda || Minerai d'émeraude || Minério de esmeralda || Smaragderz || पन्ना अयस्क
+Copper Ore || Mena de cobre || Minerai de cuivre || Minério de cobre || Kupfererz || ताँबा अयस्क
+Ruby Ore || Mena de rubí || Minerai de rubis || Minério de rubi || Rubinerz || माणिक अयस्क
+Sapphire Ore || Mena de zafiro || Minerai de saphir || Minério de safira || Saphirerz || नीलम अयस्क
+Quartz Ore || Mena de cuarzo || Minerai de quartz || Minério de quartzo || Quarzerz || क्वार्ट्ज़ अयस्क
+Cinder Quartz Ore || Mena de cuarzo de ceniza || Minerai de quartz cendré || Minério de quartzo de cinzas || Ascherquarzerz || राख क्वार्ट्ज़ अयस्क
+Amethyst Cluster || Racimo de amatista || Amas d'améthyste || Aglomerado de ametista || Amethysthaufen || नीलम गुच्छा
+Water || Agua || Eau || Água || Wasser || पानी
+Lava || Lava || Lave || Lava || Lava || लावा
+Obsidian || Obsidiana || Obsidienne || Obsidiana || Obsidian || ओब्सीडियन
+Glass || Vidrio || Verre || Vidro || Glas || काँच
+Glass Pane || Panel de vidrio || Vitre || Painel de vidro || Glasscheibe || काँच पैनल
+Jungle Log || Tronco de jungla || Bûche de jungle || Tronco da selva || Dschungelstamm || जंगल लट्ठा
+Jungle Leaves || Hojas de jungla || Feuilles de jungle || Folhas da selva || Dschungellaub || जंगल पत्तियाँ
+Cactus || Cactus || Cactus || Cacto || Kaktus || कैक्टस
+Pumpkin || Calabaza || Citrouille || Abóbora || Kürbis || कद्दू
+Melon || Sandía || Pastèque || Melancia || Melone || तरबूज़
+Hay Bale || Fardo de heno || Botte de foin || Fardo de feno || Heuballen || भूसे का गट्ठर
+Bookshelf || Estantería || Bibliothèque || Estante || Bücherregal || किताबों की अलमारी
+Mud || Barro || Boue || Lama || Schlamm || कीचड़
+Mud Bricks || Ladrillos de barro || Briques de boue || Tijolos de barro || Lehmziegel || मिट्टी की ईंटें
+Dark Bricks || Ladrillos oscuros || Briques sombres || Tijolos escuros || Dunkle Ziegel || गहरी ईंटें
+Moss Block || Bloque de musgo || Bloc de mousse || Bloco de musgo || Moosblock || काई ब्लॉक
+Crafting Table || Mesa de trabajo || Établi || Bancada || Werkbank || क्राफ़्टिंग टेबल
+Furnace || Horno || Fourneau || Fornalha || Ofen || भट्ठी
+One Block || Un Bloque || Un Bloc || Um Bloco || Ein Block || वन ब्लॉक
+Checkpoint || Punto de control || Point de contrôle || Checkpoint || Kontrollpunkt || चेकपॉइंट
+Finish || Meta || Arrivée || Chegada || Ziel || फ़िनिश
+Start || Salida || Départ || Largada || Start || स्टार्ट
+Jump Pad || Plataforma de salto || Tremplin || Plataforma de pulo || Sprungfeld || जंप पैड
+Cobble Generator || Generador de adoquín || Générateur de pavé || Gerador de pedregulho || Bruchsteingenerator || पत्थर जनरेटर
+Quartz || Cuarzo || Quartz || Quartzo || Quarz || क्वार्ट्ज़
+Lamp || Lámpara || Lampe || Lâmpada || Lampe || लैंप
+Amber Lamp || Lámpara ámbar || Lampe ambre || Lâmpada âmbar || Bernsteinlampe || अंबर लैंप
+Sea Lamp || Lámpara marina || Lampe marine || Lâmpada marinha || Meereslampe || समुद्री लैंप
+Barrier || Barrera || Barrière || Barreira || Barriere || बैरियर
+Terracotta || Terracota || Terre cuite || Terracota || Terrakotta || टेराकोटा
+Terracotta Bricks || Ladrillos de terracota || Briques de terre cuite || Tijolos de terracota || Terrakottaziegel || टेराकोटा ईंटें
+Dirt Path || Camino de tierra || Chemin de terre || Caminho de terra || Erdpfad || मिट्टी का रास्ता
+Needle Turf || Césped de agujas || Gazon d'aiguilles || Grama de agulhas || Nadelrasen || सुई घास
+Tall Grass || Hierba alta || Hautes herbes || Grama alta || Hohes Gras || लंबी घास
+Fern || Helecho || Fougère || Samambaia || Farn || फ़र्न
+Sapling || Brote || Pousse || Muda || Setzling || पौधा
+Mushroom || Champiñón || Champignon || Cogumelo || Pilz || मशरूम
+Mushroom Stem || Tallo de champiñón || Pied de champignon || Caule de cogumelo || Pilzstiel || मशरूम तना
+Dead Bush || Arbusto seco || Buisson mort || Arbusto seco || Toter Busch || सूखी झाड़ी
+Iron Bars || Barrotes de hierro || Barreaux de fer || Barras de ferro || Eisengitter || लोहे की सलाखें
+Fence || Valla || Clôture || Cerca || Zaun || बाड़
+Railing || Barandilla || Rambarde || Corrimão || Geländer || रेलिंग
+Cobweb || Telaraña || Toile d'araignée || Teia de aranha || Spinnennetz || मकड़ी का जाला
+Chair || Silla || Chaise || Cadeira || Stuhl || कुर्सी
+Table || Mesa || Table || Mesa || Tisch || मेज़
+Shelf || Estante || Étagère || Prateleira || Regal || शेल्फ़
+Hanging Lantern || Farol colgante || Lanterne suspendue || Lanterna pendurada || Hängelaterne || लटकती लालटेन
+Lavender Bricks || Ladrillos lavanda || Briques lavande || Tijolos lavanda || Lavendelziegel || लैवेंडर ईंटें
+Pillar || Pilar || Pilier || Pilar || Säule || स्तंभ
+Dark Pillar || Pilar oscuro || Pilier sombre || Pilar escuro || Dunkle Säule || गहरा स्तंभ
+Yellow Trim || Moldura amarilla || Bordure jaune || Moldura amarela || Gelbe Zierleiste || पीली किनारी
+Hedge || Seto || Haie || Sebe || Hecke || झाड़ी की बाड़
+Green Planks || Tablones verdes || Planches vertes || Tábuas verdes || Grüne Bretter || हरे तख़्ते
+Window || Ventana || Fenêtre || Janela || Fenster || खिड़की
+Barrel || Barril || Tonneau || Barril || Fass || पीपा
+Rope Coil || Rollo de cuerda || Rouleau de corde || Rolo de corda || Seilrolle || रस्सी का गोला
+Carpet || Alfombra || Tapis || Tapete || Teppich || कालीन
+Command Block || Bloque de comandos || Bloc de commande || Bloco de comando || Befehlsblock || कमांड ब्लॉक
+Bamboo Block || Bloque de bambú || Bloc de bambou || Bloco de bambu || Bambusblock || बाँस ब्लॉक
+Bamboo || Bambú || Bambou || Bambu || Bambus || बाँस
+Amber Clay || Arcilla ámbar || Argile ambre || Argila âmbar || Bernsteinton || अंबर मिट्टी
+Cream Clay || Arcilla crema || Argile crème || Argila creme || Cremeton || क्रीम मिट्टी
+Umber Clay || Arcilla sombra || Argile terre d'ombre || Argila sombra || Umbraton || भूरी मिट्टी
+Hanging Vines || Enredaderas || Lianes || Cipós || Hängende Ranken || लटकती बेलें
+Lily Pad || Nenúfar || Nénuphar || Vitória-régia || Seerosenblatt || कमल पत्ता
+Mycelium || Micelio || Mycélium || Micélio || Myzel || कवकजाल
+Glazed Blue Tiles || Azulejos azules || Carreaux bleus émaillés || Azulejos azuis || Blaue Kacheln || नीली चमकदार टाइलें
+Amber Stained Glass || Vidrio tintado ámbar || Verre teinté ambre || Vidro tingido âmbar || Bernstein-Buntglas || अंबर रंगीन काँच
+Sky Stained Glass || Vidrio tintado celeste || Verre teinté ciel || Vidro tingido celeste || Himmelblaues Buntglas || आसमानी रंगीन काँच
+Violet Stained Glass || Vidrio tintado violeta || Verre teinté violet || Vidro tingido violeta || Violettes Buntglas || बैंगनी रंगीन काँच
+Smoke Stained Glass || Vidrio tintado ahumado || Verre teinté fumé || Vidro tingido fumê || Rauchglas || धुएँ जैसा काँच
+Cracked Red Bricks || Ladrillos rojos agrietados || Briques rouges fissurées || Tijolos vermelhos rachados || Rissige rote Ziegel || टूटी लाल ईंटें
+Parquet Floor || Parqué || Parquet || Parquê || Parkett || लकड़ी का फ़र्श
+Weathered Planks || Tablones desgastados || Planches usées || Tábuas desgastadas || Verwitterte Bretter || पुराने तख़्ते
+Painted White Planks || Tablones pintados de blanco || Planches peintes en blanc || Tábuas pintadas de branco || Weiß gestrichene Bretter || सफ़ेद रंगे तख़्ते
+Log Cabin Wall || Pared de cabaña || Mur de chalet || Parede de cabana || Blockhauswand || लकड़ी की दीवार
+Trash Can || Papelera || Poubelle || Lixeira || Mülleimer || कूड़ेदान
+Green Bin || Contenedor verde || Bac vert || Lixeira verde || Grüne Tonne || हरा डिब्बा
+Recycling Bin || Contenedor de reciclaje || Bac de recyclage || Lixeira de reciclagem || Recyclingtonne || रीसाइक्लिंग डिब्बा
+Wicker Basket || Cesta de mimbre || Panier en osier || Cesta de vime || Weidenkorb || टोकरी
+Steel Crate || Caja de acero || Caisse en acier || Caixote de aço || Stahlkiste || स्टील पेटी
+Supply Crate || Caja de suministros || Caisse de ravitaillement || Caixa de suprimentos || Versorgungskiste || सप्लाई पेटी
+Fruit Crate || Caja de fruta || Cagette de fruits || Caixote de frutas || Obstkiste || फलों की पेटी
+Red Cargo Crate || Contenedor rojo || Conteneur rouge || Contêiner vermelho || Roter Container || लाल कार्गो पेटी
+Ribbed Steel Crate || Caja de acero estriado || Caisse en acier strié || Caixote de aço canelado || Gerippte Stahlkiste || धारीदार स्टील पेटी
+Wall Shelf || Estante de pared || Étagère murale || Prateleira de parede || Wandregal || दीवार शेल्फ़
+Pantry Shelf || Estante de despensa || Étagère de cellier || Prateleira de despensa || Vorratsregal || भंडार शेल्फ़
+Tool Rack || Estante de herramientas || Râtelier à outils || Suporte de ferramentas || Werkzeugständer || औज़ार स्टैंड
+Potted Red Flower || Flor roja en maceta || Fleur rouge en pot || Flor vermelha no vaso || Rote Topfblume || गमले में लाल फूल
+Potted Yellow Flower || Flor amarilla en maceta || Fleur jaune en pot || Flor amarela no vaso || Gelbe Topfblume || गमले में पीला फूल
+Potted Fern || Helecho en maceta || Fougère en pot || Samambaia no vaso || Topffarn || गमले में फ़र्न
+Potted Cactus || Cactus en maceta || Cactus en pot || Cacto no vaso || Topfkaktus || गमले में कैक्टस
+Potted Shrub || Arbusto en maceta || Arbuste en pot || Arbusto no vaso || Topfstrauch || गमले में झाड़ी
+Potted Pink Tulip || Tulipán rosa en maceta || Tulipe rose en pot || Tulipa rosa no vaso || Rosa Topftulpe || गमले में गुलाबी ट्यूलिप
+Table Lamp || Lámpara de mesa || Lampe de table || Abajur || Tischlampe || टेबल लैंप
+Floor Lamp || Lámpara de pie || Lampadaire || Luminária de chão || Stehlampe || फ़्लोर लैंप
+Street Lamp || Farola || Réverbère || Poste de luz || Straßenlaterne || स्ट्रीट लैंप
+Wall Lantern || Farol de pared || Lanterne murale || Lanterna de parede || Wandlaterne || दीवार लालटेन
+Ceiling Light Panel || Panel de luz de techo || Plafonnier || Painel de luz de teto || Deckenleuchte || छत लाइट पैनल
+Light Panel Block || Bloque de panel de luz || Bloc panneau lumineux || Bloco de painel de luz || Leuchtpanel-Block || लाइट पैनल ब्लॉक
+Glow Strip Block || Bloque de tira luminosa || Bloc bande lumineuse || Bloco de faixa luminosa || Leuchtstreifen-Block || चमकती पट्टी ब्लॉक
+Brass Plaque || Placa de latón || Plaque en laiton || Placa de latão || Messingschild || पीतल की तख़्ती
+Wooden Sign Board || Letrero de madera || Panneau en bois || Placa de madeira || Holzschild || लकड़ी का बोर्ड
+Stone Tablet || Tablilla de piedra || Tablette de pierre || Tábua de pedra || Steintafel || पत्थर की पटिया
+Notice Board || Tablón de anuncios || Panneau d'affichage || Quadro de avisos || Anschlagtafel || नोटिस बोर्ड
+Wall Clock || Reloj de pared || Horloge murale || Relógio de parede || Wanduhr || दीवार घड़ी
+Wall Vent || Rejilla de ventilación || Grille d'aération || Ventilação de parede || Lüftungsgitter || दीवार वेंट
+Steel Grate || Rejilla de acero || Grille en acier || Grade de aço || Stahlrost || स्टील जाली
+Steel Pipe || Tubería de acero || Tuyau en acier || Cano de aço || Stahlrohr || स्टील पाइप
+Steel Pipe (Side) || Tubería de acero (lateral) || Tuyau en acier (côté) || Cano de aço (lateral) || Stahlrohr (seitlich) || स्टील पाइप (बगल)
+Copper Pipe || Tubería de cobre || Tuyau en cuivre || Cano de cobre || Kupferrohr || ताँबे का पाइप
+Copper Pipe (Side) || Tubería de cobre (lateral) || Tuyau en cuivre (côté) || Cano de cobre (lateral) || Kupferrohr (seitlich) || ताँबे का पाइप (बगल)
+Pipe Valve || Válvula || Vanne || Válvula || Rohrventil || पाइप वाल्व
+Kitchen Counter || Encimera || Plan de travail || Bancada de cozinha || Küchentheke || रसोई काउंटर
+Sink Counter || Fregadero || Évier || Pia || Spüle || सिंक काउंटर
+Kitchen Oven || Horno de cocina || Four de cuisine || Forno de cozinha || Backofen || रसोई ओवन
+Cold Cabinet || Nevera || Frigo || Geladeira || Kühlschrank || फ़्रिज
+Steel Cold Cabinet || Nevera de acero || Frigo en acier || Geladeira de aço || Stahlkühlschrank || स्टील फ़्रिज
+Countertop Oven || Horno de sobremesa || Mini-four || Forno de bancada || Tischofen || छोटा ओवन
+Flat Screen || Pantalla plana || Écran plat || Tela plana || Flachbildschirm || फ़्लैट स्क्रीन
+Box Screen || Televisor antiguo || Télé cathodique || TV de tubo || Röhrenfernseher || पुराना टीवी
+Desk Computer || Ordenador || Ordinateur || Computador || Computer || कंप्यूटर
+Laptop || Portátil || Ordinateur portable || Notebook || Laptop || लैपटॉप
+Server Rack || Rack de servidores || Baie de serveurs || Rack de servidores || Serverschrank || सर्वर रैक
+Game Cabinet || Máquina recreativa || Borne d'arcade || Fliperama || Spielautomat || गेम मशीन
+Bollard || Bolardo || Borne || Balizador || Poller || बोलार्ड
+Traffic Cone || Cono de tráfico || Cône de signalisation || Cone de trânsito || Leitkegel || ट्रैफ़िक कोन
+Hydrant || Boca de incendios || Bouche d'incendie || Hidrante || Hydrant || फ़ायर हाइड्रेंट
+Park Bench || Banco del parque || Banc public || Banco de praça || Parkbank || पार्क बेंच
+Sign Post || Poste indicador || Poteau indicateur || Placa indicativa || Wegweiser || साइन पोस्ट
+Street Planter || Jardinera || Jardinière || Floreira || Pflanzkübel || गमला
+Wrought Iron Fence || Valla de hierro forjado || Grille en fer forgé || Cerca de ferro forjado || Schmiedeeiserner Zaun || लोहे की बाड़
+Glass Railing || Barandilla de vidrio || Rambarde en verre || Corrimão de vidro || Glasgeländer || काँच की रेलिंग
+Picket Fence || Valla de estacas || Palissade || Cerca de estacas || Lattenzaun || लकड़ी की बाड़
+Chain Link Fence || Valla metálica || Grillage || Alambrado || Maschendrahtzaun || जाली बाड़
+Wood Frame Window || Ventana con marco de madera || Fenêtre à cadre bois || Janela de madeira || Holzrahmenfenster || लकड़ी की खिड़की
+Arched Window || Ventana arqueada || Fenêtre cintrée || Janela em arco || Bogenfenster || मेहराबदार खिड़की
+Leaded Window || Vidriera || Vitrail || Vitral || Bleiglasfenster || रंगीन खिड़की
+Modern Window || Ventana moderna || Fenêtre moderne || Janela moderna || Modernes Fenster || आधुनिक खिड़की
+Shutter || Contraventana || Volet || Persiana || Fensterladen || शटर
+Iron Door Panel || Puerta de hierro || Porte en fer || Porta de ferro || Eisentür || लोहे का दरवाज़ा
+Glass Door Panel || Puerta de vidrio || Porte vitrée || Porta de vidro || Glastür || काँच का दरवाज़ा
+Thatch || Paja || Chaume || Palha || Stroh || फूस
+Woven Bamboo || Bambú tejido || Bambou tressé || Bambu trançado || Bambusgeflecht || बुना बाँस
+Woven Reed || Junco tejido || Roseau tressé || Junco trançado || Schilfgeflecht || बुना सरकंडा
+Sandbags || Sacos de arena || Sacs de sable || Sacos de areia || Sandsäcke || रेत की बोरियाँ
+Smithing Block || Bloque de herrería || Bloc de forgeron || Bloco de ferraria || Schmiedeblock || लोहार ब्लॉक
+Water Bucket Stand || Soporte de cubo de agua || Support à seau d'eau || Suporte de balde || Wassereimer-Ständer || पानी बाल्टी स्टैंड
+Rubble || Escombros || Gravats || Entulho || Schutt || मलबा
+Broken Pillar || Pilar roto || Pilier brisé || Pilar quebrado || Zerbrochene Säule || टूटा स्तंभ
+Fallen Column || Columna caída || Colonne tombée || Coluna caída || Umgestürzte Säule || गिरा स्तंभ
+Hazard Stripes || Franjas de peligro || Bandes de danger || Faixas de perigo || Warnstreifen || ख़तरे की धारियाँ
+Corrugated Steel || Acero corrugado || Tôle ondulée || Aço corrugado || Wellblech || नालीदार स्टील
+Steel Plate || Placa de acero || Plaque d'acier || Placa de aço || Stahlplatte || स्टील प्लेट
+Rusty Plate || Placa oxidada || Plaque rouillée || Placa enferrujada || Rostige Platte || जंग लगी प्लेट
+Tread Plate || Chapa estriada || Tôle larmée || Chapa xadrez || Riffelblech || धारीदार प्लेट
+Hull Plate || Placa de casco || Plaque de coque || Placa de casco || Rumpfplatte || पतवार प्लेट
+Tech Panel || Panel tecnológico || Panneau techno || Painel tecnológico || Technikpanel || टेक पैनल
+Circuit Block || Bloque de circuitos || Bloc de circuits || Bloco de circuitos || Schaltkreisblock || सर्किट ब्लॉक
+Energy Core || Núcleo de energía || Noyau d'énergie || Núcleo de energia || Energiekern || ऊर्जा कोर
+Cinder Blocks || Bloques de hormigón || Parpaings || Blocos de concreto || Hohlblocksteine || सीमेंट ब्लॉक
+Asphalt || Asfalto || Asphalte || Asfalto || Asphalt || डामर
+Road Line || Línea de carretera || Marquage routier || Faixa de estrada || Straßenmarkierung || सड़क की लाइन
+Pavement Slabs || Losas de acera || Dalles de trottoir || Lajes de calçada || Gehwegplatten || फुटपाथ स्लैब
+Cinderrock || Roca de ceniza || Roche cendrée || Rocha de cinzas || Ascherfels || राख चट्टान
+Emberglow Lantern Rock || Roca brasa luminosa || Roche braise lumineuse || Rocha brasa brilhante || Glutleuchtfels || चमकती अंगार चट्टान
+Cinder Bricks || Ladrillos de ceniza || Briques cendrées || Tijolos de cinzas || Ascherziegel || राख ईंटें
+Rift Portal || Portal de grieta || Portail de faille || Portal da fenda || Riss-Portal || दरार पोर्टल
+Pale Farstone || Piedra lejana pálida || Pierre lointaine pâle || Pedra distante pálida || Blasser Fernstein || पीला दूर पत्थर
+Farstone Bricks || Ladrillos de piedra lejana || Briques de pierre lointaine || Tijolos de pedra distante || Fernsteinziegel || दूर पत्थर ईंटें
+Violet Tiles || Baldosas violetas || Carreaux violets || Ladrilhos violeta || Violette Fliesen || बैंगनी टाइलें
+Violet Pillar || Pilar violeta || Pilier violet || Pilar violeta || Violette Säule || बैंगनी स्तंभ
+Seeker Frame || Marco buscador || Cadre chercheur || Moldura buscadora || Sucherrahmen || खोजी फ़्रेम
+Seeker Frame (filled) || Marco buscador (lleno) || Cadre chercheur (rempli) || Moldura buscadora (cheia) || Sucherrahmen (gefüllt) || खोजी फ़्रेम (भरा)
+Far Gate || Puerta Lejana || Portail Lointain || Portão Distante || Ferntor || दूर द्वार
+Wyrm Egg || Huevo de Wyrm || Œuf de Wyrm || Ovo de Wyrm || Wyrm-Ei || वर्म अंडा
+Pale Lantern Rod || Vara de farol pálida || Bâton lanterne pâle || Vara de lanterna pálida || Blasser Laternenstab || पीली लालटेन छड़
+Farmland || Tierra de cultivo || Terre labourée || Terra arada || Ackerland || खेत
+Wheat || Trigo || Blé || Trigo || Weizen || गेहूँ
+Carrots || Zanahorias || Carottes || Cenouras || Karotten || गाजर
+Potatoes || Patatas || Pommes de terre || Batatas || Kartoffeln || आलू
+Beetroots || Remolachas || Betteraves || Beterrabas || Rote Bete || चुकंदर
+Missing Mod Block || Bloque de mod perdido || Bloc de mod manquant || Bloco de mod ausente || Fehlender Mod-Block || गायब मॉड ब्लॉक
+Wooden Sword || Espada de madera || Épée en bois || Espada de madeira || Holzschwert || लकड़ी की तलवार
+Stone Sword || Espada de piedra || Épée en pierre || Espada de pedra || Steinschwert || पत्थर की तलवार
+Iron Sword || Espada de hierro || Épée en fer || Espada de ferro || Eisenschwert || लोहे की तलवार
+Diamond Sword || Espada de diamante || Épée en diamant || Espada de diamante || Diamantschwert || हीरे की तलवार
+Copper Sword || Espada de cobre || Épée en cuivre || Espada de cobre || Kupferschwert || ताँबे की तलवार
+Ruby Sword || Espada de rubí || Épée en rubis || Espada de rubi || Rubinschwert || माणिक तलवार
+Sapphire Sword || Espada de zafiro || Épée en saphir || Espada de safira || Saphirschwert || नीलम तलवार
+Wooden Pickaxe || Pico de madera || Pioche en bois || Picareta de madeira || Holzspitzhacke || लकड़ी की कुदाल
+Stone Pickaxe || Pico de piedra || Pioche en pierre || Picareta de pedra || Steinspitzhacke || पत्थर की कुदाल
+Iron Pickaxe || Pico de hierro || Pioche en fer || Picareta de ferro || Eisenspitzhacke || लोहे की कुदाल
+Golden Pickaxe || Pico de oro || Pioche en or || Picareta de ouro || Goldspitzhacke || सोने की कुदाल
+Diamond Pickaxe || Pico de diamante || Pioche en diamant || Picareta de diamante || Diamantspitzhacke || हीरे की कुदाल
+Copper Pickaxe || Pico de cobre || Pioche en cuivre || Picareta de cobre || Kupferspitzhacke || ताँबे की कुदाल
+Amethyst Pickaxe || Pico de amatista || Pioche en améthyste || Picareta de ametista || Amethystspitzhacke || नीलम कुदाल
+Wooden Shovel || Pala de madera || Pelle en bois || Pá de madeira || Holzschaufel || लकड़ी का फावड़ा
+Stone Shovel || Pala de piedra || Pelle en pierre || Pá de pedra || Steinschaufel || पत्थर का फावड़ा
+Iron Shovel || Pala de hierro || Pelle en fer || Pá de ferro || Eisenschaufel || लोहे का फावड़ा
+Diamond Shovel || Pala de diamante || Pelle en diamant || Pá de diamante || Diamantschaufel || हीरे का फावड़ा
+Copper Shovel || Pala de cobre || Pelle en cuivre || Pá de cobre || Kupferschaufel || ताँबे का फावड़ा
+Wooden Axe || Hacha de madera || Hache en bois || Machado de madeira || Holzaxt || लकड़ी की कुल्हाड़ी
+Stone Axe || Hacha de piedra || Hache en pierre || Machado de pedra || Steinaxt || पत्थर की कुल्हाड़ी
+Iron Axe || Hacha de hierro || Hache en fer || Machado de ferro || Eisenaxt || लोहे की कुल्हाड़ी
+Diamond Axe || Hacha de diamante || Hache en diamant || Machado de diamante || Diamantaxt || हीरे की कुल्हाड़ी
+Copper Axe || Hacha de cobre || Hache en cuivre || Machado de cobre || Kupferaxt || ताँबे की कुल्हाड़ी
+Wooden Hoe || Azada de madera || Houe en bois || Enxada de madeira || Holzhacke || लकड़ी की खुरपी
+Stone Hoe || Azada de piedra || Houe en pierre || Enxada de pedra || Steinhacke || पत्थर की खुरपी
+Iron Hoe || Azada de hierro || Houe en fer || Enxada de ferro || Eisenhacke || लोहे की खुरपी
+Golden Hoe || Azada de oro || Houe en or || Enxada de ouro || Goldhacke || सोने की खुरपी
+Diamond Hoe || Azada de diamante || Houe en diamant || Enxada de diamante || Diamanthacke || हीरे की खुरपी
+Raw Copper || Cobre en bruto || Cuivre brut || Cobre bruto || Rohkupfer || कच्चा ताँबा
+Copper Ingot || Lingote de cobre || Lingot de cuivre || Barra de cobre || Kupferbarren || ताँबे की सिल्ली
+Iron Ingot || Lingote de hierro || Lingot de fer || Barra de ferro || Eisenbarren || लोहे की सिल्ली
+Gold Ingot || Lingote de oro || Lingot d'or || Barra de ouro || Goldbarren || सोने की सिल्ली
+Ruby || Rubí || Rubis || Rubi || Rubin || माणिक
+Sapphire || Zafiro || Saphir || Safira || Saphir || नीलम
+Amethyst Shard || Fragmento de amatista || Éclat d'améthyste || Fragmento de ametista || Amethystsplitter || नीलम टुकड़ा
+Quartz Crystal || Cristal de cuarzo || Cristal de quartz || Cristal de quartzo || Quarzkristall || क्वार्ट्ज़ क्रिस्टल
+Goo Blaster || Lanzababas || Blaster à gelée || Lança-gosma || Glibberblaster || गू ब्लास्टर
+Block Rifle || Rifle de bloques || Fusil à blocs || Rifle de blocos || Blockgewehr || ब्लॉक राइफ़ल
+Boom Shotgun || Escopeta Bum || Fusil à pompe Boum || Espingarda Bum || Bumm-Schrotflinte || बूम शॉटगन
+Laser Sniper || Francotirador láser || Sniper laser || Sniper laser || Laser-Scharfschützengewehr || लेज़र स्नाइपर
+Heavy Blaster || Blaster pesado || Blaster lourd || Blaster pesado || Schwerer Blaster || भारी ब्लास्टर
+LAST STAND MINIGUN || MINIGUN DE ÚLTIMA RESISTENCIA || MINIGUN DU DERNIER SURVIVANT || MINIGUN DA ÚLTIMA RESISTÊNCIA || LETZTES-GEFECHT-MINIGUN || आख़िरी मोर्चा मिनीगन
+Berry Blaster || Lanzabayas || Blaster à baies || Lança-frutinhas || Beerenblaster || बेरी ब्लास्टर
+Infected Claws || Garras infectadas || Griffes infectées || Garras infectadas || Infizierte Klauen || संक्रमित पंजे
+Seeker Sword || Espada del buscador || Épée du chercheur || Espada do caçador || Sucherschwert || खोजी तलवार
+Bone Club || Garrote de hueso || Massue en os || Clava de osso || Knochenkeule || हड्डी का डंडा
+Stick || Palo || Bâton || Graveto || Stock || डंडी
+Coal || Carbón || Charbon || Carvão || Kohle || कोयला
+Emerald || Esmeralda || Émeraude || Esmeralda || Smaragd || पन्ना
+Bone || Hueso || Os || Osso || Knochen || हड्डी
+Bread || Pan || Pain || Pão || Brot || ब्रेड
+Melon Slice || Rodaja de sandía || Tranche de pastèque || Fatia de melancia || Melonenscheibe || तरबूज़ का टुकड़ा
+Raw Meat || Carne cruda || Viande crue || Carne crua || Rohes Fleisch || कच्चा मांस
+Dino Steak || Filete de dino || Steak de dino || Bife de dino || Dino-Steak || डायनो स्टेक
+Shears || Tijeras || Cisailles || Tesoura || Schere || कैंची
+Knockback Stick || Palo de empuje || Bâton de recul || Graveto de repulsão || Rückstoßstock || धक्का डंडी
+Bow || Arco || Arc || Arco || Bogen || धनुष
+Bow (Power I) || Arco (Poder I) || Arc (Puissance I) || Arco (Força I) || Bogen (Stärke I) || धनुष (पावर I)
+Bow (Power I, Punch I) || Arco (Poder I, Empuje I) || Arc (Puissance I, Frappe I) || Arco (Força I, Impacto I) || Bogen (Stärke I, Schlag I) || धनुष (पावर I, पंच I)
+Arrow || Flecha || Flèche || Flecha || Pfeil || तीर
+Fireball || Bola de fuego || Boule de feu || Bola de fogo || Feuerball || आग का गोला
+Blink Orb || Orbe de teletransporte || Orbe de téléportation || Orbe de teleporte || Teleport-Kugel || ब्लिंक ऑर्ब
+Instant Bridge || Puente instantáneo || Pont instantané || Ponte instantânea || Sofortbrücke || झटपट पुल
+Pop-up Tower || Torre instantánea || Tour instantanée || Torre instantânea || Sofortturm || झटपट टावर
+Speed II Potion (45s) || Poción de velocidad II (45 s) || Potion de vitesse II (45 s) || Poção de velocidade II (45 s) || Tempotrank II (45 s) || गति II दवा (45 से.)
+Jump V Potion (45s) || Poción de salto V (45 s) || Potion de saut V (45 s) || Poção de salto V (45 s) || Sprungtrank V (45 s) || छलांग V दवा (45 से.)
+Invisibility Potion (30s) || Poción de invisibilidad (30 s) || Potion d'invisibilité (30 s) || Poção de invisibilidade (30 s) || Unsichtbarkeitstrank (30 s) || अदृश्यता दवा (30 से.)
+Glass Bottle || Botella de vidrio || Fiole || Garrafa de vidro || Glasflasche || काँच की बोतल
+Water Bottle || Botella de agua || Fiole d'eau || Garrafa de água || Wasserflasche || पानी की बोतल
+Potion of Healing || Poción de curación || Potion de soin || Poção de cura || Heiltrank || उपचार दवा
+Potion of Regeneration (45s) || Poción de regeneración (45 s) || Potion de régénération (45 s) || Poção de regeneração (45 s) || Regenerationstrank (45 s) || पुनर्जीवन दवा (45 से.)
+Potion of Strength (90s) || Poción de fuerza (90 s) || Potion de force (90 s) || Poção de força (90 s) || Stärketrank (90 s) || ताक़त दवा (90 से.)
+Potion of Fire Resistance (2m) || Poción de resistencia al fuego (2 min) || Potion de résistance au feu (2 min) || Poção de resistência ao fogo (2 min) || Feuerschutztrank (2 Min.) || आग प्रतिरोध दवा (2 मि.)
+Potion of Night Vision (2m) || Poción de visión nocturna (2 min) || Potion de vision nocturne (2 min) || Poção de visão noturna (2 min) || Nachtsichttrank (2 Min.) || रात्रि दृष्टि दवा (2 मि.)
+Totem of Second Wind || Tótem de segunda vida || Totem du second souffle || Totem do segundo fôlego || Totem der zweiten Chance || दूसरी साँस का टोटेम
+Keep it in your hotbar: the next time you would die, it saves you once || Llévalo en tu barra: la próxima vez que fueras a morir, te salva una vez || Garde-le dans ta barre : la prochaine fois que tu devrais mourir, il te sauve une fois || Deixe na sua barra: na próxima vez que você morreria, ele te salva uma vez || Behalte es in der Schnellleiste: Wenn du das nächste Mal sterben würdest, rettet es dich einmal || हॉटबार में रखें: अगली बार मरने वाले होंगे तो यह एक बार बचा लेगा
+Magic Milk || Leche mágica || Lait magique || Leite mágico || Zaubermilch || जादुई दूध
+Silver || Plata || Argent || Prata || Silber || चाँदी
+Coins || Monedas || Pièces || Moedas || Münzen || सिक्के
+Gold || Oro || Or || Ouro || Gold || सोना
+Diamond || Diamante || Diamant || Diamante || Diamant || हीरा
+Carrot || Zanahoria || Carotte || Cenoura || Karotte || गाजर
+Eat it or plant it on farmland || Cómela o plántala en tierra de cultivo || Mange-la ou plante-la dans un champ || Coma ou plante na terra arada || Iss sie oder pflanze sie auf Ackerland || खाएँ या खेत में बोएँ
+Baked Potato || Patata asada || Pomme de terre cuite || Batata assada || Ofenkartoffel || भुना आलू
+Sweet Berries || Bayas dulces || Baies sucrées || Frutinhas doces || Süßbeeren || मीठे बेर
+Cookie || Galleta || Cookie || Biscoito || Keks || कुकी
+Pumpkin Pie || Tarta de calabaza || Tarte à la citrouille || Torta de abóbora || Kürbiskuchen || कद्दू पाई
+Cake Slice || Trozo de tarta || Part de gâteau || Fatia de bolo || Kuchenstück || केक का टुकड़ा
+Cheese Wedge || Cuña de queso || Part de fromage || Fatia de queijo || Käsestück || पनीर का टुकड़ा
+Raw Fish || Pescado crudo || Poisson cru || Peixe cru || Roher Fisch || कच्ची मछली
+Cooked Fish || Pescado cocinado || Poisson cuit || Peixe cozido || Gebratener Fisch || पकी मछली
+Sushi Roll || Rollo de sushi || Rouleau de sushi || Sushi || Sushi-Rolle || सुशी रोल
+Honey Bottle || Botella de miel || Fiole de miel || Garrafa de mel || Honigflasche || शहद की बोतल
+Candy Drop || Caramelo || Bonbon || Bala || Bonbon || टॉफ़ी
+Pizza Slice || Porción de pizza || Part de pizza || Fatia de pizza || Pizzastück || पिज़्ज़ा स्लाइस
+Donut || Dónut || Donut || Rosquinha || Donut || डोनट
+Burger || Hamburguesa || Burger || Hambúrguer || Burger || बर्गर
+Chocolate Bar || Tableta de chocolate || Tablette de chocolat || Barra de chocolate || Schokoriegel || चॉकलेट बार
+Right-click grass or dirt to till it into farmland, then plant seeds on it || Clic derecho en hierba o tierra para ararla y luego planta semillas || Clic droit sur l'herbe ou la terre pour la labourer, puis plante des graines || Clique direito na grama ou terra para arar e depois plante sementes || Rechtsklick auf Gras oder Erde, um sie umzugraben, dann Samen pflanzen || घास या मिट्टी पर राइट-क्लिक कर खेत बनाएँ, फिर बीज बोएँ
+Wheat Seeds || Semillas de trigo || Graines de blé || Sementes de trigo || Weizensamen || गेहूँ के बीज
+Right-click farmland to plant. Found in tall grass || Clic derecho en tierra de cultivo para plantar. Se encuentran en la hierba alta || Clic droit sur un champ pour planter. On en trouve dans les hautes herbes || Clique direito na terra arada para plantar. Encontradas na grama alta || Rechtsklick auf Ackerland zum Pflanzen. Gibt es im hohen Gras || बोने के लिए खेत पर राइट-क्लिक करें। लंबी घास में मिलते हैं
+Beetroot Seeds || Semillas de remolacha || Graines de betterave || Sementes de beterraba || Rote-Bete-Samen || चुकंदर के बीज
+Right-click farmland to plant || Clic derecho en tierra de cultivo para plantar || Clic droit sur un champ pour planter || Clique direito na terra arada para plantar || Rechtsklick auf Ackerland zum Pflanzen || बोने के लिए खेत पर राइट-क्लिक करें
+Craft {n} into Bread || Fabrica {n} para hacer pan || Fabrique-en {n} pour du pain || Junte {n} para fazer pão || {n} ergeben ein Brot || {n} से ब्रेड बनाएँ
+Potato || Patata || Pomme de terre || Batata || Kartoffel || आलू
+Eat it raw, bake it in a furnace, or plant it on farmland || Cómela cruda, ásala en un horno o plántala en tierra de cultivo || Mange-la crue, cuis-la au fourneau ou plante-la dans un champ || Coma crua, asse na fornalha ou plante na terra arada || Iss sie roh, back sie im Ofen oder pflanze sie auf Ackerland || कच्चा खाएँ, भट्ठी में भूनें या खेत में बोएँ
+Beetroot || Remolacha || Betterave || Beterraba || Rote Bete || चुकंदर
+Eat it, or make Beetroot Soup || Cómela o haz sopa de remolacha || Mange-la ou fais une soupe de betterave || Coma ou faça sopa de beterraba || Iss sie oder koch Rote-Bete-Suppe || खाएँ या चुकंदर का सूप बनाएँ
+Beetroot Soup || Sopa de remolacha || Soupe de betterave || Sopa de beterraba || Rote-Bete-Suppe || चुकंदर का सूप
+Veggie Stew || Guiso de verduras || Ragoût de légumes || Ensopado de legumes || Gemüseeintopf || सब्ज़ी स्टू
+Bone Meal || Harina de hueso || Poudre d'os || Farinha de osso || Knochenmehl || हड्डी का चूरा
+Right-click a crop to make it grow || Clic derecho en un cultivo para que crezca || Clic droit sur une culture pour la faire pousser || Clique direito numa plantação para ela crescer || Rechtsklick auf eine Pflanze, damit sie wächst || फ़सल बढ़ाने के लिए उस पर राइट-क्लिक करें
+Apple || Manzana || Pomme || Maçã || Apfel || सेब
+Steak || Filete || Steak || Bife || Steak || स्टेक
+Golden Apple || Manzana dorada || Pomme dorée || Maçã dourada || Goldener Apfel || सुनहरा सेब
+Leather Helmet || Casco de cuero || Casque en cuir || Capacete de couro || Lederhelm || चमड़े का हेलमेट
+Leather Chestplate || Peto de cuero || Plastron en cuir || Peitoral de couro || Lederbrustplatte || चमड़े का कवच
+Leather Leggings || Pantalones de cuero || Jambières en cuir || Calças de couro || Lederhose || चमड़े की टाँगरक्षा
+Leather Boots || Botas de cuero || Bottes en cuir || Botas de couro || Lederstiefel || चमड़े के जूते
+Chain Helmet || Casco de malla || Casque en mailles || Capacete de malha || Kettenhelm || ज़ंजीर हेलमेट
+Chain Chestplate || Peto de malla || Cotte de mailles || Peitoral de malha || Kettenhemd || ज़ंजीर कवच
+Chain Leggings || Pantalones de malla || Jambières en mailles || Calças de malha || Kettenhose || ज़ंजीर टाँगरक्षा
+Chain Boots || Botas de malla || Bottes en mailles || Botas de malha || Kettenstiefel || ज़ंजीर जूते
+Iron Helmet || Casco de hierro || Casque en fer || Capacete de ferro || Eisenhelm || लोहे का हेलमेट
+Iron Chestplate || Peto de hierro || Plastron en fer || Peitoral de ferro || Eisenbrustplatte || लोहे का कवच
+Iron Leggings || Pantalones de hierro || Jambières en fer || Calças de ferro || Eisenhose || लोहे की टाँगरक्षा
+Iron Boots || Botas de hierro || Bottes en fer || Botas de ferro || Eisenstiefel || लोहे के जूते
+Diamond Helmet || Casco de diamante || Casque en diamant || Capacete de diamante || Diamanthelm || हीरे का हेलमेट
+Diamond Chestplate || Peto de diamante || Plastron en diamant || Peitoral de diamante || Diamantbrustplatte || हीरे का कवच
+Diamond Leggings || Pantalones de diamante || Jambières en diamant || Calças de diamante || Diamanthose || हीरे की टाँगरक्षा
+Diamond Boots || Botas de diamante || Bottes en diamant || Botas de diamante || Diamantstiefel || हीरे के जूते
+Small, snappy and always reliable. || Pequeña, ágil y siempre fiable. || Petit, vif et toujours fiable. || Pequena, ágil e sempre confiável. || Klein, flink und immer zuverlässig. || छोटी, तेज़ और हमेशा भरोसेमंद।
+Full-auto sidearm that stings fast. || Pistola automática que pica rápido. || Arme de poing automatique qui pique vite. || Pistola automática que pica rápido. || Vollautomatische Pistole, die schnell sticht. || तेज़ डंक मारने वाली ऑटो पिस्तौल।
+Six heavy rounds. Make every one count. || Seis balas pesadas. Que cada una cuente. || Six balles lourdes. Fais-les toutes compter. || Seis balas pesadas. Faça cada uma valer. || Sechs schwere Schuss. Jeder muss sitzen. || छह भारी गोलियाँ। हर एक का सही इस्तेमाल करें।
+Golden hand cannon with a blazing muzzle. || Cañón de mano dorado con boca ardiente. || Canon de poing doré à la bouche flamboyante. || Canhão de mão dourado com cano flamejante. || Goldene Handkanone mit glühender Mündung. || दहकती नली वाली सुनहरी हैंड कैनन।
+Sprays a storm of lead up close. || Lanza una tormenta de balas de cerca. || Crache une tempête de plomb de près. || Solta uma chuva de balas de perto. || Verschießt aus der Nähe einen Bleisturm. || पास से गोलियों की बौछार।
+Suppressed and quick on the draw. || Silenciada y rápida al desenfundar. || Silencieux et rapide à dégainer. || Silenciada e rápida no saque. || Schallgedämpft und schnell gezogen. || साइलेंसर वाली और तुरंत तैयार।
+Drum-fed SMG that just keeps going. || Subfusil de tambor que no para. || SMG à tambour qui ne s'arrête jamais. || Submetralhadora de tambor que não para. || MP mit Trommelmagazin, die nie aufhört. || ड्रम वाली SMG जो रुकती नहीं।
+Twenty rounds a second from a glowing core. || Veinte balas por segundo desde un núcleo brillante. || Vingt balles par seconde depuis un noyau lumineux. || Vinte balas por segundo de um núcleo brilhante. || Zwanzig Schuss pro Sekunde aus einem leuchtenden Kern. || चमकते कोर से हर सेकंड बीस गोलियाँ।
+A tough all-rounder in woodland camo. || Un todoterreno resistente con camuflaje de bosque. || Un polyvalent robuste en camouflage forêt. || Uma arma versátil e resistente com camuflagem de floresta. || Ein robuster Allrounder in Waldtarnung. || जंगल छलावरण में मज़बूत ऑल-राउंडर।
+Compact bullpup that hits hard. || Bullpup compacto que pega fuerte. || Bullpup compact qui frappe fort. || Bullpup compacto que bate forte. || Kompakter Bullpup, der hart trifft. || ज़ोरदार वार करने वाली छोटी बुलपप।
+Steady, accurate and charged with style. || Estable, precisa y con mucho estilo. || Stable, précis et plein de style. || Estável, precisa e cheia de estilo. || Ruhig, präzise und voller Stil. || स्थिर, सटीक और स्टाइलिश।
+Gold-plated rifle with a pin-point dot. || Rifle bañado en oro con mira de punto. || Fusil plaqué or avec viseur point. || Rifle banhado a ouro com mira de ponto. || Vergoldetes Gewehr mit Punktvisier. || डॉट निशाने वाली सोने की राइफ़ल।
+Crystal-powered rainbow rifle. || Rifle arcoíris de cristal. || Fusil arc-en-ciel à cristal. || Rifle arco-íris movido a cristal. || Regenbogengewehr mit Kristallantrieb. || क्रिस्टल से चलने वाली इंद्रधनुषी राइफ़ल।
+Classic walnut marksman rifle. || Rifle de tirador clásico de nogal. || Fusil de précision classique en noyer. || Rifle de atirador clássico de nogueira. || Klassisches Präzisionsgewehr aus Walnuss. || क्लासिक अखरोट की निशानेबाज़ राइफ़ल।
+Fast follow-up shots at long range. || Disparos rápidos seguidos a larga distancia. || Tirs rapides et enchaînés à longue portée. || Tiros rápidos em sequência a longa distância. || Schnelle Folgeschüsse auf große Distanz. || दूर तक तेज़ लगातार गोलियाँ।
+Bolt-action hunter of the night. || Cazadora nocturna de cerrojo. || Chasseur de nuit à verrou. || Caçadora noturna de ferrolho. || Repetierjäger der Nacht. || रात का बोल्ट-एक्शन शिकारी।
+A rail rifle that fires starlight. || Un rifle de riel que dispara luz de estrellas. || Un fusil à rail qui tire de la lumière d'étoile. || Um rifle de trilho que dispara luz estelar. || Ein Railgewehr, das Sternenlicht feuert. || तारों की रोशनी दागने वाली रेल राइफ़ल।
+Pump-action farmhouse favourite. || La favorita de la granja, de corredera. || La pompe préférée de la ferme. || A favorita da fazenda, de bombeamento. || Der Pump-Liebling vom Bauernhof. || फ़ार्महाउस की पसंदीदा पंप शॉटगन।
+Two barrels, two big bites. || Dos cañones, dos grandes mordiscos. || Deux canons, deux grosses morsures. || Dois canos, duas grandes mordidas. || Zwei Läufe, zwei große Bisse. || दो नलियाँ, दो बड़े वार।
+Full-auto shotgun with a drum of thunder. || Escopeta automática con un tambor de trueno. || Fusil à pompe automatique avec un tambour de tonnerre. || Espingarda automática com um tambor de trovão. || Vollautomatische Schrotflinte mit Donnertrommel. || गरजते ड्रम वाली ऑटो शॉटगन।
+Lays down a wall of bullets. || Levanta un muro de balas. || Dresse un mur de balles. || Ergue uma parede de balas. || Errichtet eine Wand aus Kugeln. || गोलियों की दीवार खड़ी करती है।
+An unstoppable flurry from a frozen drum. || Una ráfaga imparable desde un tambor helado. || Une rafale inarrêtable depuis un tambour gelé. || Uma rajada imparável de um tambor congelado. || Ein unaufhaltsamer Hagel aus einer gefrorenen Trommel. || जमे ड्रम से न रुकने वाली बौछार।
+Squirts sticky goo bolts. || Lanza chorros de baba pegajosa. || Projette des jets de gelée collante. || Esguicha jatos de gosma grudenta. || Spritzt klebrige Glibbergeschosse. || चिपचिपे गू के गोले छोड़ती है।
+The trusty starter rifle. || El fiel rifle inicial. || Le fidèle fusil de départ. || O fiel rifle inicial. || Das treue Startgewehr. || भरोसेमंद शुरुआती राइफ़ल।
+Big boom, short range. || Gran explosión, corto alcance. || Gros boum, courte portée. || Grande estrondo, curto alcance. || Großer Knall, kurze Reichweite. || बड़ा धमाका, कम दूरी।
+Green-chassis bolt rifle with a laser scope. || Rifle de cerrojo verde con mira láser. || Fusil à verrou vert avec lunette laser. || Rifle de ferrolho verde com mira laser. || Grünes Repetiergewehr mit Laserzielfernrohr. || लेज़र स्कोप वाली हरी बोल्ट राइफ़ल।
+Lobs fat globs of goo that shove targets back. || Lanza bolas de baba que empujan a los objetivos. || Lance de grosses boules de gelée qui repoussent les cibles. || Lança bolas de gosma que empurram os alvos. || Schleudert dicke Glibberklumpen, die Ziele zurückstoßen. || गू के मोटे गोले फेंकती है जो निशाने को पीछे धकेलते हैं।
+Only for the last survivor standing. || Solo para el último superviviente. || Seulement pour le dernier survivant. || Só para o último sobrevivente. || Nur für den letzten Überlebenden. || सिर्फ़ आख़िरी बचे सर्वाइवर के लिए।
+Ice-blue sidearm with a crisp, accurate shot. || Pistola azul hielo con disparo nítido y preciso. || Arme de poing bleu glacier, tir net et précis. || Pistola azul-gelo com tiro limpo e preciso. || Eisblaue Pistole mit klarem, präzisem Schuss. || साफ़ और सटीक निशाने वाली बर्फ़-नीली पिस्तौल।
+Venom-green auto pistol. || Pistola automática verde veneno. || Pistolet automatique vert venin. || Pistola automática verde-veneno. || Giftgrüne Automatikpistole. || ज़हरीली हरी ऑटो पिस्तौल।
+Royal purple hand cannon. || Cañón de mano morado real. || Canon de poing violet royal. || Canhão de mão roxo real. || Königsviolette Handkanone. || शाही बैंगनी हैंड कैनन।
+Hot-orange bullet hose. || Manguera de balas naranja ardiente. || Arroseur de balles orange vif. || Mangueira de balas laranja-quente. || Knallorange Kugelspritze. || तेज़ नारंगी गोली बौछार।
+Steady, cold and accurate for an SMG. || Estable, fría y precisa para ser un subfusil. || Stable, froid et précis pour un SMG. || Estável, fria e precisa para uma submetralhadora. || Ruhig, kühl und präzise für eine MP. || SMG के हिसाब से स्थिर, ठंडी और सटीक।
+Ghostly violet, nearly silent. || Violeta fantasmal, casi silenciosa. || Violet fantôme, presque silencieux. || Violeta fantasmagórica, quase silenciosa. || Geisterhaft violett, fast lautlos. || भूतिया बैंगनी, लगभग बेआवाज़।
+Camo-green all-rounder. || Todoterreno verde camuflaje. || Polyvalent vert camouflage. || Versátil verde-camuflagem. || Tarngrüner Allrounder. || हरा छलावरण ऑल-राउंडर।
+Deep red rifle that hits a bit harder. || Rifle rojo intenso que pega un poco más fuerte. || Fusil rouge profond qui frappe un peu plus fort. || Rifle vermelho-escuro que bate um pouco mais forte. || Tiefrotes Gewehr, das etwas härter trifft. || गहरी लाल राइफ़ल जो थोड़ा ज़्यादा ज़ोर से लगती है।
+Golden rifle with a blazing tracer. || Rifle dorado con trazadora ardiente. || Fusil doré à traçante flamboyante. || Rifle dourado com traçante flamejante. || Goldenes Gewehr mit glühender Leuchtspur. || दहकते ट्रेसर वाली सुनहरी राइफ़ल।
+Midnight-blue precision rifle. || Rifle de precisión azul medianoche. || Fusil de précision bleu nuit. || Rifle de precisão azul-meia-noite. || Mitternachtsblaues Präzisionsgewehr. || आधी रात जैसी नीली सटीक राइफ़ल।
+Radioactive green bullpup. || Bullpup verde radiactivo. || Bullpup vert radioactif. || Bullpup verde radioativo. || Radioaktiv grüner Bullpup. || रेडियोधर्मी हरी बुलपप।
+Desert marksman rifle. || Rifle de tirador del desierto. || Fusil de précision du désert. || Rifle de atirador do deserto. || Wüsten-Präzisionsgewehr. || रेगिस्तानी निशानेबाज़ राइफ़ल।
+Polished cyan marksman rifle. || Rifle de tirador cian pulido. || Fusil de précision cyan poli. || Rifle de atirador ciano polido. || Poliertes türkises Präzisionsgewehr. || चमकदार फ़िरोज़ी निशानेबाज़ राइफ़ल।
+Red-hot bolt-action sniper. || Francotirador de cerrojo al rojo vivo. || Sniper à verrou chauffé au rouge. || Sniper de ferrolho em brasa. || Glühend heißes Repetier-Scharfschützengewehr. || दहकती लाल बोल्ट-एक्शन स्नाइपर।
+One shot, one very purple message. || Un disparo, un mensaje muy morado. || Un tir, un message très violet. || Um tiro, uma mensagem bem roxa. || Ein Schuss, eine sehr lila Botschaft. || एक गोली, एक बहुत बैंगनी संदेश।
+Leafy green pump shotgun. || Escopeta de corredera verde hoja. || Fusil à pompe vert feuille. || Espingarda de bombeamento verde-folha. || Blattgrüne Pump-Schrotflinte. || पत्तों जैसी हरी पंप शॉटगन।
+Flame-orange double barrel. || Doble cañón naranja llama. || Double canon orange flamme. || Cano duplo laranja-chama. || Flammenorange Doppelflinte. || लपट-नारंगी डबल बैरल।
+Snow-white belt-fed machine gun. || Ametralladora de cinta blanca como la nieve. || Mitrailleuse à bande blanc neige. || Metralhadora de fita branca como a neve. || Schneeweißes gurtgespeistes MG. || बर्फ़-सफ़ेद बेल्ट वाली मशीन गन।
+Glowing lava-red LMG. || Ametralladora ligera rojo lava brillante. || Mitrailleuse légère rouge lave brillante. || Metralhadora leve vermelho-lava brilhante. || Glühend lavarotes LMG. || चमकती लावा-लाल LMG।
+Pink goo splatter gun. || Pistola salpicadora de baba rosa. || Pistolet à éclaboussures de gelée rose. || Arma de respingo de gosma rosa. || Pinke Glibberspritze. || गुलाबी गू छिड़कने वाली गन।
+Pistol || Pistola || Pistolet || Pistola || Pistole || पिस्तौल
+SMG || Subfusil || SMG || Submetralhadora || MP || SMG
+Assault Rifle || Rifle de asalto || Fusil d'assaut || Fuzil de assalto || Sturmgewehr || असॉल्ट राइफ़ल
+Marksman Rifle || Rifle de tirador || Fusil de précision || Rifle de atirador || Präzisionsgewehr || निशानेबाज़ राइफ़ल
+Sniper || Francotirador || Sniper || Sniper || Scharfschütze || स्नाइपर
+Shotgun || Escopeta || Fusil à pompe || Espingarda || Schrotflinte || शॉटगन
+Machine Gun || Ametralladora || Mitrailleuse || Metralhadora || Maschinengewehr || मशीन गन
+Blaster || Blaster || Blaster || Blaster || Blaster || ब्लास्टर
+Heavy || Pesada || Lourde || Pesada || Schwer || भारी

@@ -1,0 +1,213 @@
+# Mode names and blurbs (catalog), custom games, mods window, friends
+Sky Wars || Guerra en el Cielo || Guerre du Ciel || Guerra nos Céus || Himmelskrieg || स्काई वॉर्स
+War || Guerra || Guerre || Guerra || Krieg || युद्ध
+The Hunger Games || Los Juegos del Hambre || Hunger Games || Jogos Vorazes || Hunger Games || हंगर गेम्स
+Raid || Asalto || Raid || Invasão || Raid || रेड
+Parkour || Parkour || Parkour || Parkour || Parkour || पार्कौर
+Dino Survival || Supervivencia Dino || Survie Dino || Sobrevivência Dino || Dino-Überleben || डायनो सर्वाइवल
+One Block || Un Bloque || Un Bloc || Um Bloco || Ein Block || वन ब्लॉक
+Sky Block || Bloque Celeste || Bloc Céleste || Bloco Celeste || Himmelsblock || स्काई ब्लॉक
+One player starts infected. Survivors blast goo and hold out; every tag turns a survivor. Last one standing wins. || Un jugador empieza infectado. Los supervivientes disparan baba y resisten; cada toque convierte a un superviviente. Gana el último en pie. || Un joueur commence infecté. Les survivants tirent de la gelée et tiennent bon ; chaque touche transforme un survivant. Le dernier debout gagne. || Um jogador começa infectado. Sobreviventes atiram gosma e resistem; cada toque transforma um sobrevivente. O último de pé vence. || Ein Spieler startet infiziert. Überlebende verschießen Glibber und halten durch; jede Berührung verwandelt einen Überlebenden. Wer zuletzt steht, gewinnt. || एक खिलाड़ी संक्रमित शुरू करता है। सर्वाइवर गू दागकर टिके रहते हैं; हर छुअन एक सर्वाइवर को बदल देती है। आख़िर तक बचा जीतता है।
+Protect your bed, break theirs. Spend the Silver and Gold your forge makes at your traders, then bridge out and raid. || Protege tu cama y rompe la suya. Gasta la plata y el oro de tu forja con tus comerciantes, luego tiende puentes y ataca. || Protège ton lit, casse le leur. Dépense l'argent et l'or de ta forge chez tes marchands, puis construis des ponts et attaque. || Proteja sua cama, quebre a deles. Gaste a prata e o ouro da sua forja com seus mercadores, depois faça pontes e ataque. || Schütze dein Bett, zerstöre ihres. Gib Silber und Gold aus deiner Schmiede bei deinen Händlern aus, dann bau Brücken und greif an. || अपना बेड बचाओ, उनका तोड़ो। अपनी भट्ठी की चाँदी और सोना व्यापारियों पर ख़र्च करो, फिर पुल बनाकर हमला करो।
+Start on your own sky island, loot chests, bridge out and knock everyone into the void. || Empieza en tu propia isla del cielo, saquea cofres, tiende puentes y tira a todos al vacío. || Commence sur ta propre île céleste, pille les coffres, construis des ponts et pousse tout le monde dans le vide. || Comece na sua própria ilha no céu, saqueie baús, faça pontes e derrube todos no vazio. || Starte auf deiner eigenen Himmelsinsel, plündere Truhen, bau Brücken und stoß alle in die Leere. || अपने आसमानी द्वीप से शुरू करो, संदूक लूटो, पुल बनाओ और सबको शून्य में गिराओ।
+Gunfights on 5 battle maps. Solo is everyone for themselves (first to 15), or play in teams. Pick a kit and fight. || Tiroteos en 5 mapas de batalla. En solo es cada uno por su cuenta (gana el primero a 15), o juega en equipos. Elige un kit y lucha. || Fusillades sur 5 cartes de combat. En solo, chacun pour soi (premier à 15), ou joue en équipes. Choisis un kit et bats-toi. || Tiroteios em 5 mapas de batalha. No solo é cada um por si (primeiro a 15), ou jogue em times. Escolha um kit e lute. || Schießereien auf 5 Kampfkarten. Solo kämpft jeder für sich (wer zuerst 15 hat), oder spielt in Teams. Wähl ein Kit und kämpf. || 5 युद्ध नक्शों पर गोलीबारी। सोलो में हर कोई अपने लिए (पहले 15 तक), या टीमों में खेलें। किट चुनें और लड़ें।
+Red vs Blue, up to 8v8. Sneak into their fort, grab their flag and run it home while yours is safe. First to 3 captures wins. || Rojo contra Azul, hasta 8 contra 8. Cuélate en su fuerte, coge su bandera y llévala a casa mientras la tuya está a salvo. Gana el primero en capturar 3. || Rouge contre Bleu, jusqu'à 8 contre 8. Infiltre leur fort, prends leur drapeau et ramène-le chez toi pendant que le tien est en sécurité. Le premier à 3 captures gagne. || Vermelho contra Azul, até 8 contra 8. Entre no forte deles, pegue a bandeira e leve para casa enquanto a sua está segura. Vence quem capturar 3 primeiro. || Rot gegen Blau, bis zu 8 gegen 8. Schleich dich in ihre Festung, schnapp ihre Flagge und bring sie heim, solange deine sicher ist. Wer zuerst 3 erobert, gewinnt. || लाल बनाम नीला, 8 बनाम 8 तक। उनके क़िले में घुसो, उनका झंडा उठाओ और घर ले आओ जब तक तुम्हारा सुरक्षित है। पहले 3 बार पकड़ने वाला जीतता है।
+Hiders turn into a block and blend in. Seekers have 4 minutes to find every fake block. || Los escondidos se convierten en un bloque y se camuflan. Los buscadores tienen 4 minutos para encontrar todos los bloques falsos. || Les cacheurs se transforment en bloc et se fondent dans le décor. Les chercheurs ont 4 minutes pour trouver tous les faux blocs. || Quem se esconde vira um bloco e se camufla. Os caçadores têm 4 minutos para achar todos os blocos falsos. || Verstecker werden zu einem Block und tarnen sich. Sucher haben 4 Minuten, um jeden falschen Block zu finden. || छिपने वाले ब्लॉक बनकर घुल-मिल जाते हैं। ढूँढने वालों के पास हर नकली ब्लॉक ढूँढने के लिए 4 मिनट हैं।
+Sixteen drop in, loot the map, and the storm wall closes in. Be the last one standing. || Dieciséis caen, saquean el mapa y el muro de tormenta se cierra. Sé el último en pie. || Seize joueurs atterrissent, pillent la carte, et le mur de tempête se resserre. Sois le dernier debout. || Dezesseis caem, saqueiam o mapa e a parede da tempestade se fecha. Seja o último de pé. || Sechzehn springen ab, plündern die Karte, und die Sturmwand rückt näher. Sei der Letzte, der steht. || सोलह उतरते हैं, नक्शा लूटते हैं, और तूफ़ान की दीवार सिकुड़ती है। आख़िर तक बचे रहो।
+A huge open world. Drop in any time, scavenge loot drops and guns, survive. || Un enorme mundo abierto. Entra cuando quieras, busca botín y armas, sobrevive. || Un immense monde ouvert. Arrive quand tu veux, récupère butin et armes, survis. || Um enorme mundo aberto. Entre quando quiser, procure saques e armas, sobreviva. || Eine riesige offene Welt. Steig jederzeit ein, sammle Beute und Waffen, überlebe. || एक विशाल खुली दुनिया। कभी भी आओ, लूट और बंदूकें खोजो, बचे रहो।
+Six themed jump courses with checkpoints and coins. Race the bots or chase your own best time on every course. || Seis recorridos de saltos temáticos con puntos de control y monedas. Compite con los bots o persigue tu mejor tiempo en cada uno. || Six parcours de sauts à thème avec points de contrôle et pièces. Affronte les bots ou bats ton meilleur temps sur chaque parcours. || Seis percursos de pulo temáticos com checkpoints e moedas. Corra contra bots ou busque seu melhor tempo em cada percurso. || Sechs Sprungkurse mit Themen, Kontrollpunkten und Münzen. Tritt gegen Bots an oder jag deine Bestzeit auf jedem Kurs. || चेकपॉइंट और सिक्कों वाले छह थीम जंप कोर्स। बॉट्स से रेस करो या हर कोर्स पर अपना बेस्ट टाइम तोड़ो।
+A jungle full of dinosaurs. Gather, build a base, hunt raptors and survive the big rex waves. || Una jungla llena de dinosaurios. Recolecta, construye una base, caza raptores y sobrevive a las oleadas de rex. || Une jungle pleine de dinosaures. Récolte, construis une base, chasse les raptors et survis aux vagues de rex. || Uma selva cheia de dinossauros. Colete, construa uma base, cace raptores e sobreviva às ondas de rex. || Ein Dschungel voller Dinosaurier. Sammle, bau eine Basis, jag Raptoren und überlebe die großen Rex-Wellen. || डायनासोर से भरा जंगल। इकट्ठा करो, बेस बनाओ, रैप्टर का शिकार करो और रेक्स की लहरों से बचो।
+An open world: chop, mine, craft and build. Monsters come out at night. || Un mundo abierto: tala, mina, fabrica y construye. Los monstruos salen de noche. || Un monde ouvert : coupe, mine, fabrique et construis. Les monstres sortent la nuit. || Um mundo aberto: corte, minere, crie e construa. Monstros saem à noite. || Eine offene Welt: fällen, abbauen, craften und bauen. Nachts kommen Monster. || खुली दुनिया: काटो, खोदो, बनाओ और निर्माण करो। रात में राक्षस निकलते हैं।
+You stand on a single magic block. Mine it and it comes back as something new. Grow an island. || Estás sobre un único bloque mágico. Mínalo y vuelve como algo nuevo. Haz crecer una isla. || Tu es sur un seul bloc magique. Mine-le et il revient sous une nouvelle forme. Agrandis ton île. || Você está num único bloco mágico. Minere e ele volta como algo novo. Faça uma ilha crescer. || Du stehst auf einem einzigen Zauberblock. Bau ihn ab, und er kommt als etwas Neues zurück. Lass eine Insel wachsen. || आप एक जादुई ब्लॉक पर खड़े हैं। उसे खोदो और वह कुछ नया बनकर लौटता है। एक द्वीप बढ़ाओ।
+A tiny island, a tree and a cobble generator. Expand, farm, sell and build the best sky base. || Una islita, un árbol y un generador de adoquín. Expándete, cultiva, vende y construye la mejor base celeste. || Une petite île, un arbre et un générateur de pavé. Agrandis, cultive, vends et construis la meilleure base céleste. || Uma ilhota, uma árvore e um gerador de pedregulho. Expanda, cultive, venda e construa a melhor base no céu. || Eine winzige Insel, ein Baum und ein Bruchsteingenerator. Erweitere, baue an, verkaufe und bau die beste Himmelsbasis. || छोटा द्वीप, एक पेड़ और पत्थर जनरेटर। फैलाओ, खेती करो, बेचो और सबसे अच्छा आसमानी बेस बनाओ।
+Fly, infinite blocks of every kind, instant breaking. Build anything; your world is saved. || Vuela, bloques infinitos de todo tipo, rompe al instante. Construye lo que quieras; tu mundo se guarda. || Vole, blocs infinis de tous types, casse instantanée. Construis tout ce que tu veux ; ton monde est sauvegardé. || Voe, blocos infinitos de todo tipo, quebra instantânea. Construa qualquer coisa; seu mundo fica salvo. || Fliegen, unendlich Blöcke jeder Art, sofortiges Abbauen. Bau, was du willst; deine Welt wird gespeichert. || उड़ो, हर तरह के अनगिनत ब्लॉक, तुरंत तोड़ो। कुछ भी बनाओ; आपकी दुनिया सेव रहती है।
+Play games other players made, or build your own with command blocks and share it. || Juega a juegos creados por otros jugadores o crea el tuyo con bloques de comandos y compártelo. || Joue aux jeux créés par d'autres joueurs, ou crée le tien avec des blocs de commande et partage-le. || Jogue jogos feitos por outros jogadores, ou crie o seu com blocos de comando e compartilhe. || Spiele Spiele anderer Spieler oder bau dein eigenes mit Befehlsblöcken und teile es. || दूसरे खिलाड़ियों के बनाए गेम खेलो, या कमांड ब्लॉक से अपना बनाकर शेयर करो।
+Play games built with command blocks, or make your own || Juega a juegos hechos con bloques de comandos o crea el tuyo || Joue à des jeux faits avec des blocs de commande, ou crée le tien || Jogue jogos feitos com blocos de comando, ou crie o seu || Spiele Spiele aus Befehlsblöcken oder mach dein eigenes || कमांड ब्लॉक से बने गेम खेलें या अपना बनाएँ
+up to {n} · || hasta {n} · || jusqu'à {n} · || até {n} · || bis zu {n} · || {n} तक ·
+up to {n} || hasta {n} || jusqu'à {n} || até {n} || bis zu {n} || {n} तक
+world saves || el mundo se guarda || monde sauvegardé || mundo salvo || Welt wird gespeichert || दुनिया सेव होती है
+# Custom games
+CREATE NEW || CREAR NUEVO || CRÉER || CRIAR NOVO || NEU ERSTELLEN || नया बनाएँ
+IMPORT || IMPORTAR || IMPORTER || IMPORTAR || IMPORTIEREN || इंपोर्ट
+Friend's room || Sala de un amigo || Salon d'un ami || Sala de um amigo || Raum eines Freundes || दोस्त का रूम
+Examples || Ejemplos || Exemples || Exemplos || Beispiele || उदाहरण
+ready to play, or copy one to change it || listos para jugar, o copia uno para cambiarlo || prêts à jouer, ou copie-en un pour le modifier || prontos para jogar, ou copie um para mudar || spielbereit, oder kopiere eins zum Ändern || खेलने को तैयार, या बदलने के लिए कॉपी करें
+Example game || Juego de ejemplo || Jeu d'exemple || Jogo de exemplo || Beispielspiel || उदाहरण गेम
+EXAMPLE || EJEMPLO || EXEMPLE || EXEMPLO || BEISPIEL || उदाहरण
+My games || Mis juegos || Mes jeux || Meus jogos || Meine Spiele || मेरे गेम
+saved in this browser || guardados en este navegador || sauvegardés dans ce navigateur || salvos neste navegador || in diesem Browser gespeichert || इस ब्राउज़र में सेव
+{n} saved in this browser || {n} guardados en este navegador || {n} sauvegardés dans ce navigateur || {n} salvos neste navegador || {n} in diesem Browser gespeichert || {n} इस ब्राउज़र में सेव
+No games yet. Press || Aún no hay juegos. Pulsa || Pas encore de jeu. Appuie sur || Nenhum jogo ainda. Aperte || Noch keine Spiele. Drücke || अभी कोई गेम नहीं। दबाएँ
+to build one, or || para crear uno, o || pour en créer un, ou || para criar um, ou || , um eins zu bauen, oder || एक बनाने के लिए, या
+a .json game file a friend sent you. || un archivo .json que te haya enviado un amigo. || un fichier de jeu .json envoyé par un ami. || um arquivo de jogo .json que um amigo enviou. || eine .json-Spieldatei, die dir ein Freund geschickt hat. || दोस्त की भेजी .json गेम फ़ाइल।
+Make it. Play it. Share it. || Créalo. Juégalo. Compártelo. || Crée-le. Joue-le. Partage-le. || Crie. Jogue. Compartilhe. || Bau es. Spiel es. Teile es. || बनाओ। खेलो। शेयर करो।
+A custom game is a world plus || Un juego personalizado es un mundo más || Un jeu perso, c'est un monde plus des || Um jogo personalizado é um mundo mais || Ein eigenes Spiel ist eine Welt plus || कस्टम गेम एक दुनिया और
+command blocks || bloques de comandos || blocs de commande || blocos de comando || Befehlsblöcke || कमांड ब्लॉक
+: little programs you write that run the game. Show titles, give items, open doors, keep score, pick a winner. || : pequeños programas que escribes y que dirigen el juego. Muestra títulos, da objetos, abre puertas, lleva la puntuación, elige un ganador. || : de petits programmes que tu écris pour faire tourner le jeu. Affiche des titres, donne des objets, ouvre des portes, compte les points, désigne un gagnant. || : pequenos programas que você escreve e que rodam o jogo. Mostre títulos, dê itens, abra portas, conte pontos, escolha um vencedor. || : kleine Programme, die du schreibst und die das Spiel steuern. Titel zeigen, Items geben, Türen öffnen, Punkte zählen, einen Sieger küren. || : छोटे प्रोग्राम जो आप लिखते हैं और जो गेम चलाते हैं। टाइटल दिखाएँ, आइटम दें, दरवाज़े खोलें, स्कोर रखें, विजेता चुनें।
+Create || Crea || Crée || Crie || Erstelle || बनाएँ
+a game and build its world with every block. || un juego y construye su mundo con todos los bloques. || un jeu et construis son monde avec tous les blocs. || um jogo e construa o mundo com todos os blocos. || ein Spiel und bau seine Welt mit allen Blöcken. || एक गेम और हर ब्लॉक से उसकी दुनिया बनाएँ।
+Place a || Coloca un || Pose un || Coloque um || Setze einen || रखें एक
+and right-click it to write its code. || y haz clic derecho para escribir su código. || et fais clic droit pour écrire son code. || e clique com o botão direito para escrever o código. || und rechtsklicke ihn, um seinen Code zu schreiben. || और कोड लिखने के लिए उस पर राइट-क्लिक करें।
+TEST || PROBAR || TESTER || TESTAR || TESTEN || टेस्ट
+it, then || y luego || puis || e depois || und dann || करें, फिर
+host it online || publícalo en línea || héberge-le en ligne || hospede online || hoste es online || ऑनलाइन होस्ट करें
+export || exporta || exporte || exporte || exportiere || एक्सपोर्ट करें
+the file. || el archivo. || le fichier. || o arquivo. || die Datei. || फ़ाइल।
+Pick a game on the left to see more. || Elige un juego a la izquierda para ver más. || Choisis un jeu à gauche pour en voir plus. || Escolha um jogo à esquerda para ver mais. || Wähle links ein Spiel für mehr Infos. || ज़्यादा देखने के लिए बाईं ओर गेम चुनें।
+by || por || par || por || von || द्वारा
+by you || por ti || par toi || por você || von dir || आपके द्वारा
+{n} command blocks || {n} bloques de comandos || {n} blocs de commande || {n} blocos de comando || {n} Befehlsblöcke || {n} कमांड ब्लॉक
+1 command block || 1 bloque de comandos || 1 bloc de commande || 1 bloco de comando || 1 Befehlsblock || 1 कमांड ब्लॉक
+PvP || JcJ || JcJ || PvP || PvP || PvP
+Building || Construcción || Construction || Construção || Bauen || निर्माण
+One life || Una vida || Une vie || Uma vida || Ein Leben || एक जान
+Edited {t} || Editado {t} || Modifié {t} || Editado {t} || Bearbeitet {t} || संपादित {t}
+· edited {t} || · editado {t} || · modifié {t} || · editado {t} || · bearbeitet {t} || · संपादित {t}
+today || hoy || aujourd'hui || hoje || heute || आज
+today {p} || hoy {p} || aujourd'hui {p} || hoje {p} || heute {p} || आज {p}
+MY GAME || MI JUEGO || MON JEU || MEU JOGO || MEIN SPIEL || मेरा गेम
+My Game || Mi juego || Mon jeu || Meu jogo || Mein Spiel || मेरा गेम
+No description yet. Add one in the game menu (G) while editing. || Aún no hay descripción. Añade una en el menú del juego (G) mientras editas. || Pas encore de description. Ajoute-en une dans le menu du jeu (G) en modifiant. || Ainda sem descrição. Adicione uma no menu do jogo (G) enquanto edita. || Noch keine Beschreibung. Füge beim Bearbeiten im Spielmenü (G) eine hinzu. || अभी कोई विवरण नहीं। एडिट करते समय गेम मेनू (G) में जोड़ें।
++{n} more || +{n} más || +{n} autres || +{n} mais || +{n} weitere || +{n} और
+EDIT || EDITAR || MODIFIER || EDITAR || BEARBEITEN || एडिट
+EDIT TOGETHER || EDITAR JUNTOS || MODIFIER ENSEMBLE || EDITAR JUNTOS || GEMEINSAM BEARBEITEN || साथ में एडिट
+EDIT A COPY || EDITAR UNA COPIA || MODIFIER UNE COPIE || EDITAR UMA CÓPIA || KOPIE BEARBEITEN || कॉपी एडिट करें
+Delete || Borrar || Supprimer || Apagar || Löschen || हटाएँ
+Duplicate || Duplicar || Dupliquer || Duplicar || Duplizieren || डुप्लिकेट
+PLAY SOLO || JUGAR SOLO || JOUER SEUL || JOGAR SOZINHO || SOLO SPIELEN || अकेले खेलें
+HOST ONLINE || ALOJAR EN LÍNEA || HÉBERGER EN LIGNE || HOSPEDAR ONLINE || ONLINE HOSTEN || ऑनलाइन होस्ट
+PLAY ONLINE || JUGAR EN LÍNEA || JOUER EN LIGNE || JOGAR ONLINE || ONLINE SPIELEN || ऑनलाइन खेलें
+Export file || Exportar archivo || Exporter le fichier || Exportar arquivo || Datei exportieren || फ़ाइल एक्सपोर्ट
+Opens a private room: friends join with its code || Abre una sala privada: tus amigos entran con su código || Ouvre un salon privé : tes amis rejoignent avec son code || Abre uma sala privada: amigos entram com o código || Öffnet einen privaten Raum: Freunde treten mit dem Code bei || प्राइवेट रूम खोलता है: दोस्त कोड से जुड़ते हैं
+Opens a public room anyone in Custom Games can join || Abre una sala pública a la que cualquiera en Juegos personalizados puede unirse || Ouvre un salon public que tout le monde dans Jeux perso peut rejoindre || Abre uma sala pública que qualquer um em Jogos personalizados pode entrar || Öffnet einen öffentlichen Raum, dem jeder in Eigene Spiele beitreten kann || पब्लिक रूम खोलता है जिसमें कस्टम गेम्स का कोई भी जुड़ सकता है
+Saves a copy in My Games and opens it for editing || Guarda una copia en Mis juegos y la abre para editar || Enregistre une copie dans Mes jeux et l'ouvre pour la modifier || Salva uma cópia em Meus jogos e abre para editar || Speichert eine Kopie unter Meine Spiele und öffnet sie zum Bearbeiten || मेरे गेम में कॉपी सेव करके एडिट के लिए खोलता है
+Start from this example || Empieza desde este ejemplo || Partir de cet exemple || Começar deste exemplo || Mit diesem Beispiel starten || इस उदाहरण से शुरू करें
+Create a new game || Crea un juego nuevo || Crée un nouveau jeu || Crie um novo jogo || Neues Spiel erstellen || नया गेम बनाएँ
+Name || Nombre || Nom || Nome || Name || नाम
+CREATE & BUILD || CREAR Y CONSTRUIR || CRÉER ET CONSTRUIRE || CRIAR E CONSTRUIR || ERSTELLEN & BAUEN || बनाएँ और निर्माण करें
+Start with || Empieza con || Commencer avec || Começar com || Starte mit || इससे शुरू करें
+you can change everything later; it saves itself while you build || puedes cambiarlo todo luego; se guarda solo mientras construyes || tu pourras tout changer ; ça se sauvegarde pendant que tu construis || dá para mudar tudo depois; salva sozinho enquanto você constrói || du kannst später alles ändern; es speichert sich beim Bauen || बाद में सब बदल सकते हैं; बनाते समय अपने आप सेव होता है
+Or copy an example || O copia un ejemplo || Ou copie un exemple || Ou copie um exemplo || Oder kopiere ein Beispiel || या उदाहरण कॉपी करें
+its world and its command blocks, ready to change || su mundo y sus bloques de comandos, listos para cambiar || son monde et ses blocs de commande, prêts à modifier || o mundo e os blocos de comando, prontos para mudar || seine Welt und Befehlsblöcke, bereit zum Ändern || उसकी दुनिया और कमांड ब्लॉक, बदलने को तैयार
+That file is too big to be a game || Ese archivo es demasiado grande para ser un juego || Ce fichier est trop gros pour être un jeu || Esse arquivo é grande demais para ser um jogo || Die Datei ist zu groß für ein Spiel || यह फ़ाइल गेम होने के लिए बहुत बड़ी है
+Imported || Importado || Importé || Importado || Importiert || इंपोर्ट हुआ
+into My Games || en Mis juegos || dans Mes jeux || em Meus jogos || in Meine Spiele || मेरे गेम में
+That file could not be read || No se pudo leer ese archivo || Impossible de lire ce fichier || Não foi possível ler esse arquivo || Die Datei konnte nicht gelesen werden || वह फ़ाइल पढ़ी नहीं जा सकी
+That file could not be read. || No se pudo leer ese archivo. || Impossible de lire ce fichier. || Não foi possível ler esse arquivo. || Die Datei konnte nicht gelesen werden. || वह फ़ाइल पढ़ी नहीं जा सकी।
+Could not save here (storage is blocked). Your game still opens. || No se pudo guardar aquí (el almacenamiento está bloqueado). Tu juego se abre igualmente. || Sauvegarde impossible ici (stockage bloqué). Ton jeu s'ouvre quand même. || Não deu para salvar aqui (armazenamento bloqueado). Seu jogo abre mesmo assim. || Speichern nicht möglich (Speicher blockiert). Dein Spiel öffnet trotzdem. || यहाँ सेव नहीं हुआ (स्टोरेज बंद है)। गेम फिर भी खुलेगा।
+Saved || Guardado || Enregistré || Salvo || Gespeichert || सेव हुआ
+Duplicated || Duplicado || Dupliqué || Duplicado || Dupliziert || डुप्लिकेट हुआ
+Deleted || Borrado || Supprimé || Apagado || Gelöscht || हटाया गया
+Obstacle Dash || Carrera de obstáculos || Course d'obstacles || Corrida de obstáculos || Hindernislauf || बाधा दौड़
+Hilltop King || Rey de la colina || Roi de la colline || Rei da colina || König des Hügels || पहाड़ी का राजा
+A sky race: stepping pads, a jump pad, a blinking glass bridge and a ladder tower. First to the gold finish pad wins. || Una carrera en el cielo: plataformas, un trampolín, un puente de vidrio intermitente y una torre de escaleras. Gana el primero en llegar a la meta dorada. || Une course dans le ciel : plateformes, tremplin, pont de verre clignotant et tour d'échelles. Le premier sur l'arrivée dorée gagne. || Uma corrida no céu: plataformas, uma plataforma de pulo, uma ponte de vidro que pisca e uma torre de escadas. Vence quem chegar primeiro à chegada dourada. || Ein Himmelsrennen: Trittplatten, ein Sprungfeld, eine blinkende Glasbrücke und ein Leiterturm. Wer zuerst das goldene Ziel erreicht, gewinnt. || आसमानी रेस: पैड, जंप पैड, टिमटिमाता काँच का पुल और सीढ़ी टावर। सुनहरे फ़िनिश पैड पर पहले पहुँचने वाला जीतता है।
+Race Rules || Reglas de la carrera || Règles de la course || Regras da corrida || Rennregeln || रेस के नियम
+Blinking Bridge || Puente intermitente || Pont clignotant || Ponte que pisca || Blinkende Brücke || टिमटिमाता पुल
+Race Clock || Reloj de carrera || Chrono de course || Relógio da corrida || Rennuhr || रेस घड़ी
+# Mods window
+Drop a mod file here || Suelta aquí un archivo de mod || Dépose un fichier de mod ici || Solte um arquivo de mod aqui || Mod-Datei hier ablegen || मॉड फ़ाइल यहाँ छोड़ें
+.bpmod or .json || .bpmod o .json || .bpmod ou .json || .bpmod ou .json || .bpmod oder .json || .bpmod या .json
+IMPORT FILE || IMPORTAR ARCHIVO || IMPORTER UN FICHIER || IMPORTAR ARQUIVO || DATEI IMPORTIEREN || फ़ाइल इंपोर्ट
+PASTE JSON || PEGAR JSON || COLLER DU JSON || COLAR JSON || JSON EINFÜGEN || JSON पेस्ट करें
+Example mods || Mods de ejemplo || Mods d'exemple || Mods de exemplo || Beispiel-Mods || उदाहरण मॉड
+Glowing Caves || Cuevas brillantes || Grottes lumineuses || Cavernas brilhantes || Leuchtende Höhlen || चमकती गुफाएँ
+Glowing crystal blocks, lamps and Glowgoo, a slow, safe, glowing liquid. || Bloques de cristal brillante, lámparas y Glowgoo, un líquido lento, seguro y brillante. || Blocs de cristal lumineux, lampes et Glowgoo, un liquide lent, sûr et lumineux. || Blocos de cristal brilhante, lâmpadas e Glowgoo, um líquido lento, seguro e brilhante. || Leuchtende Kristallblöcke, Lampen und Glowgoo, eine langsame, sichere, leuchtende Flüssigkeit. || चमकते क्रिस्टल ब्लॉक, लैंप और ग्लोगू, एक धीमा, सुरक्षित, चमकता तरल।
+INSTALL || INSTALAR || INSTALLER || INSTALAR || INSTALLIEREN || इंस्टॉल
+REINSTALL || REINSTALAR || RÉINSTALLER || REINSTALAR || NEU INSTALLIEREN || फिर इंस्टॉल
+Fire Lizards || Lagartos de fuego || Lézards de feu || Lagartos de fogo || Feuerechsen || आग की छिपकलियाँ
+Lizards that live in lava, cannot burn, and drop Ember Scales. || Lagartos que viven en la lava, no se queman y sueltan escamas de brasa. || Des lézards qui vivent dans la lave, ne brûlent pas et lâchent des écailles de braise. || Lagartos que vivem na lava, não queimam e soltam escamas de brasa. || Echsen, die in Lava leben, nicht brennen und Glutschuppen fallen lassen. || लावा में रहने वाली छिपकलियाँ जो जलती नहीं और अंगार शल्क गिराती हैं।
+Trail Kit || Kit de senderismo || Kit de randonnée || Kit de trilha || Wanderset || ट्रेल किट
+Flint tools, a hunting knife, trail food and recipes for all of it. || Herramientas de pedernal, un cuchillo de caza, comida de camino y recetas para todo. || Outils en silex, un couteau de chasse, de la nourriture de randonnée et les recettes de tout ça. || Ferramentas de sílex, uma faca de caça, comida de trilha e receitas para tudo. || Feuersteinwerkzeuge, ein Jagdmesser, Wanderproviant und Rezepte für alles. || चकमक औज़ार, शिकारी चाकू, सफ़र का खाना और सबकी रेसिपी।
+How to make a mod || Cómo hacer un mod || Comment créer un mod || Como fazer um mod || So baust du einen Mod || मॉड कैसे बनाएँ
+Installed mods || Mods instalados || Mods installés || Mods instalados || Installierte Mods || इंस्टॉल किए मॉड
+Mods add blocks, liquids, items, recipes and creatures. Switched-on mods load in || Los mods añaden bloques, líquidos, objetos, recetas y criaturas. Los mods activados se cargan en || Les mods ajoutent des blocs, liquides, objets, recettes et créatures. Les mods activés se chargent dans || Mods adicionam blocos, líquidos, itens, receitas e criaturas. Mods ativados carregam em || Mods fügen Blöcke, Flüssigkeiten, Items, Rezepte und Kreaturen hinzu. Eingeschaltete Mods laden in || मॉड ब्लॉक, तरल, आइटम, रेसिपी और जीव जोड़ते हैं। चालू मॉड इनमें लोड होते हैं:
+. They change only your own games: when you host, players who join get your mods' blocks and items too (mod scripts only ever run on the host). || . Solo cambian tus propias partidas: cuando eres anfitrión, los jugadores que entran también reciben los bloques y objetos de tus mods (los scripts de los mods solo se ejecutan en el anfitrión). || . Ils ne changent que tes propres parties : quand tu héberges, les joueurs qui rejoignent reçoivent aussi les blocs et objets de tes mods (les scripts des mods ne tournent que chez l'hôte). || . Eles só mudam seus próprios jogos: quando você hospeda, quem entra também recebe os blocos e itens dos seus mods (scripts de mods só rodam no anfitrião). || . Sie ändern nur deine eigenen Spiele: Wenn du hostest, bekommen Beitretende auch die Blöcke und Items deiner Mods (Mod-Skripte laufen nur beim Host). || । ये सिर्फ़ आपके अपने गेम बदलते हैं: होस्ट करने पर जुड़ने वाले खिलाड़ियों को भी आपके मॉड के ब्लॉक और आइटम मिलते हैं (मॉड स्क्रिप्ट सिर्फ़ होस्ट पर चलती हैं)।
+Survival World, One Block, Sky Block, Creative, Custom Games || Mundo de Supervivencia, Un Bloque, Bloque Celeste, Creativo, Juegos personalizados || Monde Survie, Un Bloc, Bloc Céleste, Créatif, Jeux perso || Mundo Sobrevivência, Um Bloco, Bloco Celeste, Criativo, Jogos personalizados || Überlebenswelt, Ein Block, Himmelsblock, Kreativ, Eigene Spiele || सर्वाइवल दुनिया, वन ब्लॉक, स्काई ब्लॉक, क्रिएटिव, कस्टम गेम्स
+Cancel || Cancelar || Annuler || Cancelar || Abbrechen || रद्द करें
+No mods yet. Install an example on the left, or import a mod file. || Aún no hay mods. Instala un ejemplo a la izquierda o importa un archivo de mod. || Pas encore de mods. Installe un exemple à gauche ou importe un fichier de mod. || Ainda sem mods. Instale um exemplo à esquerda ou importe um arquivo de mod. || Noch keine Mods. Installiere links ein Beispiel oder importiere eine Mod-Datei. || अभी कोई मॉड नहीं। बाईं ओर उदाहरण इंस्टॉल करें या मॉड फ़ाइल इंपोर्ट करें।
+The pasted mod could not be installed: || No se pudo instalar el mod pegado: || Le mod collé n'a pas pu être installé : || O mod colado não pôde ser instalado: || Der eingefügte Mod konnte nicht installiert werden: || पेस्ट किया मॉड इंस्टॉल नहीं हो सका:
+could not be installed: || no se pudo instalar: || n'a pas pu être installé : || não pôde ser instalado: || konnte nicht installiert werden: || इंस्टॉल नहीं हो सका:
+The pasted mod || El mod pegado || Le mod collé || O mod colado || Der eingefügte Mod || पेस्ट किया मॉड
+Export || Exportar || Exporter || Exportar || Exportieren || एक्सपोर्ट
+Remove || Quitar || Retirer || Remover || Entfernen || हटाएँ
+was updated || se actualizó || a été mis à jour || foi atualizado || wurde aktualisiert || अपडेट हुआ
+is installed and switched on || está instalado y activado || est installé et activé || está instalado e ativado || ist installiert und eingeschaltet || इंस्टॉल और चालू है
+is too big for a mod (at most 600 KB). || es demasiado grande para un mod (600 KB como máximo). || est trop gros pour un mod (600 Ko max). || é grande demais para um mod (no máximo 600 KB). || ist zu groß für einen Mod (höchstens 600 KB). || मॉड के लिए बहुत बड़ा है (अधिकतम 600 KB)।
+Sure? || ¿Seguro? || Sûr ? || Certeza? || Sicher? || पक्का?
+Mod removed. Worlds that used its blocks show "Missing Mod Block" until you install it again. || Mod quitado. Los mundos que usaban sus bloques mostrarán "Bloque de mod perdido" hasta que lo vuelvas a instalar. || Mod retiré. Les mondes qui utilisaient ses blocs affichent « Bloc de mod manquant » jusqu'à ce que tu le réinstalles. || Mod removido. Mundos que usavam seus blocos mostram "Bloco de mod ausente" até você instalar de novo. || Mod entfernt. Welten mit seinen Blöcken zeigen „Fehlender Mod-Block“, bis du ihn wieder installierst. || मॉड हटाया गया। जिन दुनिया में इसके ब्लॉक थे वहाँ "गायब मॉड ब्लॉक" दिखेगा जब तक आप फिर इंस्टॉल न करें।
+This is not valid JSON: {p} || Esto no es JSON válido: {p} || Ce n'est pas du JSON valide : {p} || Isto não é JSON válido: {p} || Das ist kein gültiges JSON: {p} || यह सही JSON नहीं है: {p}
+{n} blocks || {n} bloques || {n} blocs || {n} blocos || {n} Blöcke || {n} ब्लॉक
+1 block || 1 bloque || 1 bloc || 1 bloco || 1 Block || 1 ब्लॉक
+{n} liquid || {n} líquido || {n} liquide || {n} líquido || {n} Flüssigkeit || {n} तरल
+{n} items || {n} objetos || {n} objets || {n} itens || {n} Items || {n} आइटम
+1 item || 1 objeto || 1 objet || 1 item || 1 Item || 1 आइटम
+{n} creatures || {n} criaturas || {n} créatures || {n} criaturas || {n} Kreaturen || {n} जीव
+1 creature || 1 criatura || 1 créature || 1 criatura || 1 Kreatur || 1 जीव
+{n} recipes || {n} recetas || {n} recettes || {n} receitas || {n} Rezepte || {n} रेसिपी
+1 recipe || 1 receta || 1 recette || 1 receita || 1 Rezept || 1 रेसिपी
+· by {p} || · por {p} || · par {p} || · por {p} || · von {p} || · {p} द्वारा
+# Friends drawer
+a game || una partida || une partie || um jogo || ein Spiel || एक गेम
+Offline || Desconectado || Hors ligne || Offline || Offline || ऑफ़लाइन
+· Room {p} || · Sala {p} || · Salon {p} || · Sala {p} || · Raum {p} || · रूम {p}
+Playing {t} || Jugando a {t} || Joue à {t} || Jogando {t} || Spielt {t} || {t} खेल रहे
+In the hub || En el inicio || Dans le hub || No hub || Im Hub || हब में
+added you as a friend || te ha añadido como amigo || t'a ajouté en ami || te adicionou como amigo || hat dich als Freund hinzugefügt || ने आपको दोस्त बनाया
+wants to be friends || quiere ser tu amigo || veut être ton ami || quer ser seu amigo || möchte befreundet sein || दोस्त बनना चाहता है
+{p} wants to be friends || {p} quiere ser tu amigo || {p} veut être ton ami || {p} quer ser seu amigo || {p} möchte befreundet sein || {p} दोस्त बनना चाहता है
+ACCEPT || ACEPTAR || ACCEPTER || ACEITAR || ANNEHMEN || स्वीकार
+Decline || Rechazar || Refuser || Recusar || Ablehnen || मना करें
+accepted your friend request || aceptó tu solicitud de amistad || a accepté ta demande d'ami || aceitou seu pedido de amizade || hat deine Freundschaftsanfrage angenommen || ने आपकी दोस्ती की रिक्वेस्ट मानी
+Connecting… || Conectando… || Connexion… || Conectando… || Verbinde… || जुड़ रहे हैं…
+Offline · can't reach the friend server || Desconectado · no se puede conectar al servidor de amigos || Hors ligne · serveur d'amis injoignable || Offline · servidor de amigos inacessível || Offline · Freundeserver nicht erreichbar || ऑफ़लाइन · दोस्त सर्वर से नहीं जुड़ पाए
+INVITE || INVITAR || INVITER || CONVIDAR || EINLADEN || बुलाएँ
+Remove? || ¿Quitar? || Retirer ? || Remover? || Entfernen? || हटाएँ?
+Wants to be friends || Quiere ser tu amigo || Veut être ton ami || Quer ser seu amigo || Möchte befreundet sein || दोस्त बनना चाहता है
+Request sent · waiting || Solicitud enviada · esperando || Demande envoyée · en attente || Pedido enviado · aguardando || Anfrage gesendet · warte || रिक्वेस्ट भेजी · इंतज़ार
+FRIEND REQUESTS || SOLICITUDES DE AMISTAD || DEMANDES D'AMI || PEDIDOS DE AMIZADE || FREUNDSCHAFTSANFRAGEN || दोस्ती की रिक्वेस्ट
+{n} of {n2} online || {n} de {n2} en línea || {n} sur {n2} en ligne || {n} de {n2} online || {n} von {n2} online || {n2} में से {n} ऑनलाइन
+PENDING || PENDIENTES || EN ATTENTE || PENDENTES || AUSSTEHEND || बाकी
+PLAYED WITH RECENTLY || JUGASTE HACE POCO CON || JOUÉ RÉCEMMENT AVEC || JOGOU RECENTEMENTE COM || KÜRZLICH ZUSAMMEN GESPIELT || हाल में साथ खेले
+Friend || Amigo || Ami || Amigo || Freund || दोस्त
+COPIED || COPIADO || COPIÉ || COPIADO || KOPIERT || कॉपी हुआ
+You're already friends with || Ya eres amigo de || Tu es déjà ami avec || Você já é amigo de || Du bist schon befreundet mit || आप पहले से दोस्त हैं
+Friend request sent to || Solicitud de amistad enviada a || Demande d'ami envoyée à || Pedido de amizade enviado para || Freundschaftsanfrage gesendet an || दोस्ती की रिक्वेस्ट भेजी
+You and || Tú y || Toi et || Você e || Du und || आप और
+are now friends! || ¡ahora sois amigos! || êtes maintenant amis ! || agora são amigos! || seid jetzt Freunde! || अब दोस्त हैं!
+They are not in a room you can join right now || No está en una sala a la que puedas unirte ahora || Il n'est pas dans un salon que tu peux rejoindre || Não está numa sala em que você possa entrar agora || Gerade in keinem Raum, dem du beitreten kannst || अभी ऐसे रूम में नहीं जिसमें आप जुड़ सकें
+Invite {p} || Invitar a {p} || Inviter {p} || Convidar {p} || {p} einladen || {p} को बुलाएँ
+Fill empty spots with bots || Rellenar huecos con bots || Remplir les places vides avec des bots || Preencher vagas com bots || Freie Plätze mit Bots füllen || ख़ाली जगह बॉट्स से भरें
+Invite sent! || ¡Invitación enviada! || Invitation envoyée ! || Convite enviado! || Einladung gesendet! || न्योता भेजा!
+Couldn't reach them. They may have just gone offline. || No se pudo contactar. Puede que se haya desconectado. || Impossible de le joindre. Il vient peut-être de se déconnecter. || Não deu para alcançar. Talvez tenha acabado de sair. || Nicht erreichbar. Vielleicht gerade offline gegangen. || संपर्क नहीं हुआ। शायद अभी ऑफ़लाइन हुए हैं।
+Press Esc to use the mouse || Pulsa Esc para usar el ratón || Appuie sur Échap pour utiliser la souris || Aperte Esc para usar o mouse || Drück Esc, um die Maus zu benutzen || माउस चलाने के लिए Esc दबाएँ
+invited you to || te invitó a || t'a invité à || te convidou para || hat dich eingeladen zu || ने आपको बुलाया
+Later || Luego || Plus tard || Depois || Später || बाद में
+No friends online right now. Your room code is || No hay amigos en línea ahora. El código de tu sala es || Aucun ami en ligne. Le code de ton salon est || Nenhum amigo online agora. O código da sua sala é || Gerade keine Freunde online. Dein Raumcode ist || अभी कोई दोस्त ऑनलाइन नहीं। आपका रूम कोड है
+INVITE FRIENDS · ROOM {p} || INVITAR AMIGOS · SALA {p} || INVITER DES AMIS · SALON {p} || CONVIDAR AMIGOS · SALA {p} || FREUNDE EINLADEN · RAUM {p} || दोस्तों को बुलाएँ · रूम {p}
+Create the room in Bed Wars, then share the code with your friend || Crea la sala en Guerra de Camas y comparte el código con tu amigo || Crée le salon dans Guerre des Lits, puis partage le code avec ton ami || Crie a sala em Guerra de Camas e compartilhe o código com seu amigo || Erstelle den Raum in Bettkrieg und teile den Code mit deinem Freund || बेड वॉर्स में रूम बनाएँ, फिर दोस्त से कोड शेयर करें
+BOT || BOT || BOT || BOT || BOT || बॉट
+A computer player. Bots fill empty places in a room. || Un jugador controlado por el ordenador. Los bots ocupan huecos en una sala. || Un joueur contrôlé par l'ordinateur. Les bots remplissent les places vides. || Um jogador controlado pelo computador. Bots preenchem vagas na sala. || Ein Computerspieler. Bots füllen freie Plätze in einem Raum. || कंप्यूटर खिलाड़ी। बॉट रूम की ख़ाली जगह भरते हैं।
+Player || Jugador || Joueur || Jogador || Spieler || खिलाड़ी
+Loading profile… || Cargando perfil… || Chargement du profil… || Carregando perfil… || Profil lädt… || प्रोफ़ाइल लोड हो रही है…
+No bio yet. || Aún no hay bio. || Pas encore de bio. || Ainda sem bio. || Noch keine Bio. || अभी कोई परिचय नहीं।
+BADGES || INSIGNIAS || BADGES || EMBLEMAS || ABZEICHEN || बैज
+WEARING || LLEVA PUESTO || PORTE || USANDO || TRÄGT || पहना है
+Profile saved || Perfil guardado || Profil enregistré || Perfil salvo || Profil gespeichert || प्रोफ़ाइल सेव हुई
+Last day! || ¡Último día! || Dernier jour ! || Último dia! || Letzter Tag! || आख़िरी दिन!
+Coming soon || Próximamente || Bientôt || Em breve || Demnächst || जल्द आ रहा है
+· preview || · vista previa || · aperçu || · prévia || · Vorschau || · झलक
+Next: || Próximo: || Prochain : || Próximo: || Nächstes: || अगला:
+Next: {t} || Próximo: {t} || Prochain : {t} || Próximo: {t} || Nächstes: {t} || अगला: {t}
+Starts {p} || Empieza {p} || Commence {p} || Começa {p} || Beginnt {p} || शुरू होगा {p}
+Tomorrow || Mañana || Demain || Amanhã || Morgen || कल
+Claimed today. Come back tomorrow! || Recogido hoy. ¡Vuelve mañana! || Récupéré aujourd'hui. Reviens demain ! || Resgatado hoje. Volte amanhã! || Heute abgeholt. Komm morgen wieder! || आज ले लिया। कल फिर आएँ!
+max today || máx. hoy || max aujourd'hui || máx. hoje || max. heute || आज की सीमा
+Shoulder buddy || Amigo de hombro || Copain d'épaule || Amigo de ombro || Schulterfreund || कंधे का दोस्त
+Trail || Estela || Traînée || Rastro || Spur || ट्रेल
++{n} Party Buck and +{n2} coins! || ¡+{n} Party Buck y +{n2} monedas! || +{n} Party Buck et +{n2} pièces ! || +{n} Party Buck e +{n2} moedas! || +{n} Party Buck und +{n2} Münzen! || +{n} पार्टी बक और +{n2} सिक्के!
+Not enough Party Bucks! Find {t} on the maps and claim the daily gift. || ¡No tienes suficientes Party Bucks! Busca {t} en los mapas y recoge el regalo diario. || Pas assez de Party Bucks ! Trouve des {t} sur les cartes et récupère le cadeau du jour. || Party Bucks insuficientes! Encontre {t} nos mapas e resgate o presente diário. || Nicht genug Party Bucks! Finde {t} auf den Karten und hol dir das Tagesgeschenk. || पार्टी बक्स कम हैं! नक्शों पर {t} खोजें और रोज़ का तोहफ़ा लें।
+Not enough coins! Play games to earn more. || ¡No tienes suficientes monedas! Juega para ganar más. || Pas assez de pièces ! Joue pour en gagner plus. || Moedas insuficientes! Jogue para ganhar mais. || Nicht genug Münzen! Spiel, um mehr zu verdienen. || सिक्के कम हैं! और कमाने के लिए खेलें।
+Event bonus: +1 Party Buck || Bonus del evento: +1 Party Buck || Bonus d'événement : +1 Party Buck || Bônus do evento: +1 Party Buck || Event-Bonus: +1 Party Buck || इवेंट बोनस: +1 पार्टी बक
+Your shop outfit is drawn on top of some of these. Equip || Tu atuendo de la tienda se dibuja encima de algunos. Equipa || Ta tenue de la boutique s'affiche par-dessus certains. Équipe || Sua roupa da loja aparece por cima de alguns. Equipe || Dein Shop-Outfit liegt über manchen davon. Rüste || आपकी दुकान की पोशाक इनमें से कुछ के ऊपर दिखती है। पहनें
+in the Shop to see everything. || en la tienda para verlo todo. || dans la boutique pour tout voir. || na loja para ver tudo. || im Shop aus, um alles zu sehen. || दुकान में ताकि सब दिखे।
+Shuffle {t} || Mezclar {t} || Mélanger {t} || Misturar {t} || {t} mischen || {t} बदलें

@@ -1,0 +1,641 @@
+# Hub: top bar, spotlight, play list, shop, wardrobe, pets, daily, exchange, settings
+Level || Nivel || Niveau || Nível || Level || लेवल
+{n} / {n2} XP || {n} / {n2} XP || {n} / {n2} XP || {n} / {n2} XP || {n} / {n2} XP || {n} / {n2} XP
+Friends || Amigos || Amis || Amigos || Freunde || दोस्त
+Party Bucks || Party Bucks || Party Bucks || Party Bucks || Party Bucks || पार्टी बक्स
+Full screen || Pantalla completa || Plein écran || Tela cheia || Vollbild || फुल स्क्रीन
+{t} · {n} days left || {t} · quedan {n} días || {t} · plus que {n} jours || {t} · faltam {n} dias || {t} · noch {n} Tage || {t} · {n} दिन बाकी
+{t} · 1 day left || {t} · queda 1 día || {t} · plus que 1 jour || {t} · falta 1 dia || {t} · noch 1 Tag || {t} · 1 दिन बाकी
+Daily gift ready || Regalo diario listo || Cadeau du jour prêt || Presente diário pronto || Tagesgeschenk bereit || रोज़ का तोहफ़ा तैयार
+Guides for every game, block and item || Guías de cada juego, bloque y objeto || Guides pour chaque jeu, bloc et objet || Guias de cada jogo, bloco e item || Anleitungen für jedes Spiel, jeden Block und jedes Item || हर गेम, ब्लॉक और आइटम की गाइड
+Add blocks, items and creatures made by players || Añade bloques, objetos y criaturas hechos por jugadores || Ajoute des blocs, objets et créatures créés par les joueurs || Adicione blocos, itens e criaturas feitos por jogadores || Füge Blöcke, Items und Kreaturen von Spielern hinzu || खिलाड़ियों के बनाए ब्लॉक, आइटम और जीव जोड़ें
+What's new in Update {n} || Novedades de la Actualización {n} || Nouveautés de la mise à jour {n} || Novidades da Atualização {n} || Neu in Update {n} || अपडेट {n} में नया क्या है
+Game rules || Reglas del juego || Règles du jeu || Regras do jogo || Spielregeln || खेल के नियम
+Edit your public profile || Edita tu perfil público || Modifie ton profil public || Edite seu perfil público || Bearbeite dein öffentliches Profil || अपनी सार्वजनिक प्रोफ़ाइल बदलें
+Random name || Nombre aleatorio || Nom aléatoire || Nome aleatório || Zufallsname || रैंडम नाम
+· +{n}% coins || · +{n}% monedas || · +{n}% de pièces || · +{n}% moedas || · +{n}% Münzen || · +{n}% सिक्के
++{n}% coins || +{n}% monedas || +{n}% de pièces || +{n}% moedas || +{n}% Münzen || +{n}% सिक्के
+Loading… || Cargando… || Chargement… || Carregando… || Lädt… || लोड हो रहा है…
+Loading... || Cargando... || Chargement... || Carregando... || Lädt... || लोड हो रहा है...
+HOT || POPULAR || TENDANCE || EM ALTA || BELIEBT || हिट
+CLASSIC || CLÁSICO || CLASSIQUE || CLÁSSICO || KLASSIKER || क्लासिक
+NEW || NUEVO || NOUVEAU || NOVO || NEU || नया
+FUN || DIVERTIDO || FUN || DIVERTIDO || SPASS || मज़ेदार
+BATTLE || BATALLA || BATAILLE || BATALHA || KAMPF || लड़ाई
+BUILD || CONSTRUIR || CONSTRUIRE || CONSTRUIR || BAUEN || बनाओ
+MAKE || CREAR || CRÉER || CRIAR || ERSTELLEN || बनाएँ
+Featured game || Juego destacado || Jeu à la une || Jogo em destaque || Empfohlenes Spiel || ख़ास गेम
+Golden || Dorado || Doré || Dourado || Golden || सुनहरा
+Golden {t} || {t} dorado || {t} doré || {t} dourado || Goldener {t} || सुनहरा {t}
+No pet yet. Hatch one in Pets! || Aún no tienes mascota. ¡Saca una en Mascotas! || Pas encore d'animal. Fais-en éclore un dans Animaux ! || Ainda sem pet. Choque um em Pets! || Noch kein Haustier. Brüte eins unter Haustiere aus! || अभी कोई पालतू नहीं। पालतू में एक निकालें!
+Daily claimed || Premio diario recogido || Récompense récupérée || Prêmio diário coletado || Tagesbelohnung abgeholt || आज का इनाम ले लिया
+{n} day streak || Racha de {n} días || Série de {n} jours || Sequência de {n} dias || {n} Tage in Folge || {n} दिन की लय
+1 day streak || Racha de 1 día || Série de 1 jour || Sequência de 1 dia || 1 Tag in Folge || 1 दिन की लय
+Played || Jugado || Joué || Jogado || Gespielt || खेला
+Played {n} || Jugado {n} || Joué {n} || Jogado {n} || {n}× gespielt || {n} बार खेला
+New to you || Nuevo para ti || Nouveau pour toi || Novo para você || Neu für dich || आपके लिए नया
+Wins || Victorias || Victoires || Vitórias || Siege || जीत
+Wins {n} || Victorias {n} || Victoires {n} || Vitórias {n} || Siege {n} || जीत {n}
+Loading your worlds… || Cargando tus mundos… || Chargement de tes mondes… || Carregando seus mundos… || Deine Welten laden… || आपकी दुनिया लोड हो रही है…
+CREATE NEW WORLD || CREAR MUNDO NUEVO || CRÉER UN MONDE || CRIAR NOVO MUNDO || NEUE WELT ERSTELLEN || नई दुनिया बनाएँ
+START SOLO || EMPEZAR SOLO || JOUER SEUL || JOGAR SOZINHO || SOLO STARTEN || अकेले शुरू करें
+Just you. No internet needed. || Solo tú. Sin internet. || Rien que toi. Pas besoin d'internet. || Só você. Sem internet. || Nur du. Kein Internet nötig. || सिर्फ़ आप। इंटरनेट की ज़रूरत नहीं।
+Just you, in your own saved world. No internet needed. || Solo tú, en tu propio mundo guardado. Sin internet. || Rien que toi, dans ton monde sauvegardé. Pas besoin d'internet. || Só você, no seu mundo salvo. Sem internet. || Nur du, in deiner eigenen gespeicherten Welt. Kein Internet nötig. || सिर्फ़ आप, अपनी सेव दुनिया में। इंटरनेट की ज़रूरत नहीं।
+Any course || Cualquier recorrido || N'importe quel parcours || Qualquer percurso || Beliebiger Kurs || कोई भी कोर्स
+COURSE || RECORRIDO || PARCOURS || PERCURSO || KURS || कोर्स
+BOT SKILL || NIVEL DE BOTS || NIVEAU DES BOTS || NÍVEL DOS BOTS || BOT-STÄRKE || बॉट का स्तर
+RACE BOTS || CARRERA CON BOTS || COURSE CONTRE BOTS || CORRIDA COM BOTS || GEGEN BOTS || बॉट्स से रेस
+SOLO TIME TRIAL || CONTRARRELOJ SOLO || CONTRE-LA-MONTRE || CONTRA O RELÓGIO || ZEITFAHREN SOLO || अकेले टाइम ट्रायल
+Race up to five bots, or run alone against your best time and ghost. || Compite contra hasta cinco bots o corre solo contra tu mejor tiempo y tu fantasma. || Affronte jusqu'à cinq bots, ou cours seul contre ton meilleur temps et ton fantôme. || Corra contra até cinco bots, ou sozinho contra seu melhor tempo e seu fantasma. || Tritt gegen bis zu fünf Bots an oder lauf allein gegen deine Bestzeit und deinen Geist. || पाँच बॉट्स तक से रेस करें, या अकेले अपने बेस्ट टाइम और भूत से।
+START WITH BOTS || EMPEZAR CON BOTS || JOUER AVEC DES BOTS || JOGAR COM BOTS || MIT BOTS STARTEN || बॉट्स के साथ शुरू करें
+Just you and bots, no internet needed. || Solo tú y los bots, sin internet. || Toi et des bots, pas besoin d'internet. || Só você e bots, sem internet. || Nur du und Bots, kein Internet nötig. || सिर्फ़ आप और बॉट्स, इंटरनेट नहीं चाहिए।
+Easy || Fácil || Facile || Fácil || Leicht || आसान
+Normal || Normal || Normal || Normal || Normal || सामान्य
+Hard || Difícil || Difficile || Difícil || Schwer || कठिन
+Insane || Extremo || Extrême || Insano || Wahnsinn || बहुत कठिन
+Solo || Solo || Solo || Solo || Solo || सोलो
+Duos || Dúos || Duos || Duplas || Duos || जोड़ी
+Doubles || Dobles || Duos || Duplas || Doppel || जोड़ी
+Trios || Tríos || Trios || Trios || Trios || तिकड़ी
+Squads || Escuadras || Escouades || Esquadrões || Squads || स्क्वॉड
+Teams of {n} || Equipos de {n} || Équipes de {n} || Times de {n} || Teams aus {n} || {n} की टीमें
+TEAM SIZE || TAMAÑO DEL EQUIPO || TAILLE D'ÉQUIPE || TAMANHO DO TIME || TEAMGRÖSSE || टीम का आकार
+SOLO || SOLO || SOLO || SOLO || SOLO || सोलो
+WITH BOTS || CON BOTS || AVEC BOTS || COM BOTS || MIT BOTS || बॉट्स के साथ
+Add bots || Añadir bots || Ajouter des bots || Adicionar bots || Bots hinzufügen || बॉट जोड़ें
+Online · real players only || En línea · solo jugadores reales || En ligne · vrais joueurs seulement || Online · só jogadores reais || Online · nur echte Spieler || ऑनलाइन · सिर्फ़ असली खिलाड़ी
+Online · real players || En línea · jugadores reales || En ligne · vrais joueurs || Online · jogadores reais || Online · echte Spieler || ऑनलाइन · असली खिलाड़ी
+PRIVATE ROOM || SALA PRIVADA || SALON PRIVÉ || SALA PRIVADA || PRIVATER RAUM || प्राइवेट रूम
+BROWSE ROOMS || VER SALAS || PARCOURIR LES SALONS || VER SALAS || RÄUME DURCHSUCHEN || रूम देखें
+Create a room || Crea una sala || Crée un salon || Crie uma sala || Erstelle einen Raum || रूम बनाएँ
+CREATE ROOM || CREAR SALA || CRÉER UN SALON || CRIAR SALA || RAUM ERSTELLEN || रूम बनाएँ
+You get a 5-letter code for friends || Recibes un código de 5 letras para tus amigos || Tu reçois un code de 5 lettres pour tes amis || Você recebe um código de 5 letras para os amigos || Du bekommst einen 5-Buchstaben-Code für Freunde || दोस्तों के लिए 5 अक्षर का कोड मिलेगा
+You get a {n}-letter code for friends || Recibes un código de {n} letras para tus amigos || Tu reçois un code de {n} lettres pour tes amis || Você recebe um código de {n} letras para os amigos || Du bekommst einen {n}-Buchstaben-Code für Freunde || दोस्तों के लिए {n} अक्षर का कोड मिलेगा
+Join with a code || Únete con un código || Rejoins avec un code || Entre com um código || Mit Code beitreten || कोड से जुड़ें
+JOIN || UNIRSE || REJOINDRE || ENTRAR || BEITRETEN || जुड़ें
+Ask the host for their code || Pide el código al anfitrión || Demande le code à l'hôte || Peça o código ao anfitrião || Frag den Host nach dem Code || होस्ट से कोड माँगें
+Public rooms || Salas públicas || Salons publics || Salas públicas || Öffentliche Räume || पब्लिक रूम
+Refresh || Actualizar || Actualiser || Atualizar || Aktualisieren || रिफ़्रेश
+Last played {t} || Jugado por última vez {t} || Dernière partie {t} || Jogado pela última vez {t} || Zuletzt gespielt {t} || आख़िरी बार खेला {t}
+New || Nuevo || Nouveau || Novo || Neu || नया
+No worlds yet. Make your first one below. || Aún no hay mundos. Crea el primero abajo. || Pas encore de monde. Crée le premier ci-dessous. || Nenhum mundo ainda. Crie o primeiro abaixo. || Noch keine Welten. Erstelle unten deine erste. || अभी कोई दुनिया नहीं। नीचे पहली बनाएँ।
+My World || Mi mundo || Mon monde || Meu mundo || Meine Welt || मेरी दुनिया
+Click again to delete || Haz clic otra vez para borrar || Clique encore pour supprimer || Clique de novo para apagar || Nochmal klicken zum Löschen || हटाने के लिए फिर क्लिक करें
+World {n} || Mundo {n} || Monde {n} || Mundo {n} || Welt {n} || दुनिया {n}
+Room codes are 5 letters || Los códigos de sala tienen 5 letras || Les codes de salon font 5 lettres || Códigos de sala têm 5 letras || Raumcodes haben 5 Buchstaben || रूम कोड 5 अक्षर का होता है
+Room codes are {n} letters || Los códigos de sala tienen {n} letras || Les codes de salon font {n} lettres || Códigos de sala têm {n} letras || Raumcodes haben {n} Buchstaben || रूम कोड {n} अक्षर का होता है
+Looking for rooms… || Buscando salas… || Recherche de salons… || Procurando salas… || Suche Räume… || रूम ढूँढ रहे हैं…
+Couldn't reach the room server. Check your internet and try again. || No se pudo conectar al servidor de salas. Revisa tu internet e inténtalo otra vez. || Impossible de joindre le serveur de salons. Vérifie ta connexion et réessaie. || Não foi possível acessar o servidor de salas. Verifique sua internet e tente de novo. || Raumserver nicht erreichbar. Prüfe dein Internet und versuch es nochmal. || रूम सर्वर से नहीं जुड़ पाए। इंटरनेट जाँचें और फिर कोशिश करें।
+No public rooms right now. Press || No hay salas públicas ahora. Pulsa || Aucun salon public pour l'instant. Appuie sur || Nenhuma sala pública agora. Aperte || Gerade keine öffentlichen Räume. Drücke || अभी कोई पब्लिक रूम नहीं। दबाएँ
+to open one and others can join you. || para abrir una y que otros se unan. || pour en ouvrir un et d'autres te rejoindront. || para abrir uma e outros poderem entrar. || , um einen zu öffnen, dann können andere beitreten. || ताकि नया रूम खुले और दूसरे जुड़ सकें।
+In lobby || En el lobby || Dans le lobby || No lobby || In der Lobby || लॉबी में
+Starting || Empezando || Démarrage || Começando || Startet || शुरू हो रहा है
+In game || En partida || En jeu || Em jogo || Im Spiel || गेम में
+Can't connect || No se puede conectar || Connexion impossible || Não conecta || Keine Verbindung || जुड़ नहीं सकते
+FULL || LLENA || PLEIN || CHEIA || VOLL || भरा
+BUSY || OCUPADA || OCCUPÉ || OCUPADA || BESETZT || व्यस्त
+Room {p} || Sala {p} || Salon {p} || Sala {p} || Raum {p} || रूम {p}
+Opens in a new tab || Se abre en una pestaña nueva || S'ouvre dans un nouvel onglet || Abre em uma nova aba || Öffnet in neuem Tab || नए टैब में खुलेगा
+Your name and look come along || Tu nombre y aspecto vienen contigo || Ton nom et ton look te suivent || Seu nome e visual vão junto || Dein Name und Look kommen mit || आपका नाम और लुक साथ आएँगे
+Practice against bots, no internet needed. || Practica contra bots, sin internet. || Entraîne-toi contre des bots, pas besoin d'internet. || Treine contra bots, sem internet. || Übe gegen Bots, kein Internet nötig. || बॉट्स के ख़िलाफ़ अभ्यास करें, इंटरनेट नहीं चाहिए।
+Share the code it gives you || Comparte el código que te da || Partage le code obtenu || Compartilhe o código que aparecer || Teile den Code, den du bekommst || मिला हुआ कोड शेयर करें
+Bed Wars opened in a new tab || Guerra de Camas se abrió en una pestaña nueva || Guerre des Lits s'est ouvert dans un nouvel onglet || Guerra de Camas abriu em uma nova aba || Bettkrieg wurde in neuem Tab geöffnet || बेड वॉर्स नए टैब में खुला
+Custom Games is still being built. Check back soon! || Los juegos personalizados aún se están creando. ¡Vuelve pronto! || Les jeux perso sont encore en construction. Reviens bientôt ! || Os jogos personalizados ainda estão sendo feitos. Volte em breve! || Eigene Spiele sind noch im Bau. Schau bald wieder vorbei! || कस्टम गेम्स अभी बन रहे हैं। जल्दी वापस आएँ!
+Custom Games hit a snag. Try again! || Los juegos personalizados tuvieron un problema. ¡Inténtalo otra vez! || Les jeux perso ont eu un souci. Réessaie ! || Os jogos personalizados tiveram um problema. Tente de novo! || Bei Eigene Spiele hakt es. Versuch es nochmal! || कस्टम गेम्स में दिक्कत आई। फिर कोशिश करें!
+FREE || GRATIS || GRATUIT || GRÁTIS || GRATIS || मुफ़्त
+ON WHEEL || EN LA RUEDA || SUR LA ROUE || NA RODA || IM RAD || व्हील पर
+OWNED || TUYO || ACQUIS || SEU || GEHÖRT DIR || आपका
+Tap an emote to see it. Put up to 8 on your wheel (Q in game). || Toca un gesto para verlo. Pon hasta 8 en tu rueda (Q en el juego). || Touche un emote pour le voir. Mets-en jusqu'à 8 sur ta roue (Q en jeu). || Toque num emote para ver. Coloque até 8 na sua roda (Q no jogo). || Tippe ein Emote an, um es zu sehen. Bis zu 8 kommen in dein Rad (Q im Spiel). || इमोट देखने के लिए टैप करें। व्हील पर 8 तक रखें (गेम में Q)।
+TAKE OFF WHEEL || QUITAR DE LA RUEDA || RETIRER DE LA ROUE || TIRAR DA RODA || AUS DEM RAD || व्हील से हटाएँ
+ADD TO WHEEL || AÑADIR A LA RUEDA || AJOUTER À LA ROUE || COLOCAR NA RODA || INS RAD || व्हील पर लगाएँ
+BUY || COMPRAR || ACHETER || COMPRAR || KAUFEN || ख़रीदें
+Equipped || Equipado || Équipé || Equipado || Ausgerüstet || पहना हुआ
+EQUIP || EQUIPAR || ÉQUIPER || EQUIPAR || AUSRÜSTEN || पहनें
+Trying on || Probando || Essayage || Provando || Anprobe || पहनकर देख रहे
+CLEAR || LIMPIAR || VIDER || LIMPAR || LEEREN || हटाएँ
+BUY ALL || COMPRAR TODO || TOUT ACHETER || COMPRAR TUDO || ALLES KAUFEN || सब ख़रीदें
+Nothing here yet. Check back soon! || Aún no hay nada. ¡Vuelve pronto! || Rien ici pour l'instant. Reviens bientôt ! || Nada aqui ainda. Volte em breve! || Hier ist noch nichts. Schau bald wieder vorbei! || अभी यहाँ कुछ नहीं। जल्दी वापस आएँ!
+Not enough {t} for all of them. Remove some or play games to earn more. || No tienes suficientes {t} para todo. Quita algo o juega para ganar más. || Pas assez de {t} pour tout. Retires-en ou joue pour en gagner plus. || {t} insuficientes para tudo. Tire alguns ou jogue para ganhar mais. || Nicht genug {t} für alles. Entferne etwas oder spiel, um mehr zu verdienen. || सबके लिए {t} काफ़ी नहीं। कुछ हटाएँ या गेम खेलकर कमाएँ।
+Unlocked || Desbloqueado || Débloqué || Desbloqueado || Freigeschaltet || अनलॉक
+Not enough {t}! Play games to earn more. || ¡No tienes suficientes {t}! Juega para ganar más. || Pas assez de {t} ! Joue pour en gagner plus. || {t} insuficientes! Jogue para ganhar mais. || Nicht genug {t}! Spiel, um mehr zu verdienen. || {t} काफ़ी नहीं! गेम खेलकर और कमाएँ।
+Not enough {t}! || ¡No tienes suficientes {t}! || Pas assez de {t} ! || {t} insuficientes! || Nicht genug {t}! || {t} काफ़ी नहीं!
+Added to your emote wheel || Añadido a tu rueda de gestos || Ajouté à ta roue d'emotes || Adicionado à sua roda de emotes || Zu deinem Emote-Rad hinzugefügt || आपके इमोट व्हील में जोड़ा गया
+Taken off your emote wheel || Quitado de tu rueda de gestos || Retiré de ta roue d'emotes || Removido da sua roda de emotes || Aus deinem Emote-Rad entfernt || इमोट व्हील से हटाया गया
+What's inside || Qué contiene || Contenu || O que tem dentro || Inhalt || अंदर क्या है
+Unequip || Quitar || Retirer || Desequipar || Ablegen || उतारें
+Equip || Equipar || Équiper || Equipar || Ausrüsten || पहनें
+Fuse {n} || Fusionar {n} || Fusionner {n} || Fundir {n} || {n} fusionieren || {n} मिलाएँ
+Sell || Vender || Vendre || Vender || Verkaufen || बेचें
+No pets yet. Hatch an egg above! || Aún no hay mascotas. ¡Abre un huevo arriba! || Pas encore d'animaux. Fais éclore un œuf ci-dessus ! || Ainda sem pets. Choque um ovo acima! || Noch keine Haustiere. Brüte oben ein Ei aus! || अभी कोई पालतू नहीं। ऊपर अंडा फोड़ें!
+Pets || Mascotas || Animaux || Pets || Haustiere || पालतू
+Hatch an egg || Abre un huevo || Fais éclore un œuf || Choque um ovo || Brüte ein Ei aus || अंडा फोड़ें
+Your pets || Tus mascotas || Tes animaux || Seus pets || Deine Haustiere || आपके पालतू
+{n} · pets boost the coins you earn · fuse 3 of the same into a Golden pet (double boost) || {n} · las mascotas aumentan las monedas que ganas · fusiona 3 iguales en una mascota dorada (doble bonus) || {n} · les animaux augmentent tes gains de pièces · fusionne 3 identiques en un animal doré (bonus double) || {n} · pets aumentam as moedas que você ganha · funda 3 iguais num pet dourado (bônus em dobro) || {n} · Haustiere erhöhen deine Münzen · fusioniere 3 gleiche zu einem goldenen Haustier (doppelter Bonus) || {n} · पालतू सिक्के बढ़ाते हैं · एक जैसे 3 मिलाकर सुनहरा पालतू बनाएँ (दोगुना बोनस)
+Fused a || Has fusionado un || Fusion réussie : || Você fundiu um || Fusioniert: || फ़्यूज़ किया
+Sold for || Vendido por || Vendu pour || Vendido por || Verkauft für || इतने में बेचा
+{n}% total || {n}% en total || {n} % au total || {n}% no total || {n} % insgesamt || कुल {n}%
+Hatch it to get one of these pets. Rarer pets give a bigger coin boost. || Ábrelo para conseguir una de estas mascotas. Las más raras dan más monedas. || Fais-le éclore pour obtenir un de ces animaux. Les plus rares donnent plus de pièces. || Choque para ganhar um destes pets. Pets mais raros dão mais moedas. || Brüte es aus, um eins dieser Haustiere zu bekommen. Seltenere geben mehr Münzbonus. || इनमें से एक पालतू पाने के लिए फोड़ें। दुर्लभ पालतू ज़्यादा सिक्के दिलाते हैं।
+HATCH || ABRIR || ÉCLORE || CHOCAR || AUSBRÜTEN || फोड़ें
+TAP THE EGG! || ¡TOCA EL HUEVO! || TOUCHE L'ŒUF ! || TOQUE NO OVO! || TIPP DAS EI AN! || अंडे पर टैप करें!
++{n}% coins from every game || +{n}% monedas en cada partida || +{n} % de pièces à chaque partie || +{n}% moedas em cada jogo || +{n} % Münzen aus jedem Spiel || हर गेम से +{n}% सिक्के
+Nice! || ¡Genial! || Génial ! || Legal! || Super! || बढ़िया!
+Get || Recibe || Obtiens || Receba || Erhalte || पाएँ
+pay || paga || paie || pague || zahle || चुकाएँ
+Exchange || Cambio || Échange || Troca || Tausch || एक्सचेंज
+Party Bucks buy the rarest skins, wings and eggs. Earn one by winning a game, or by playing 10+ minutes of a long game. Day 7 of your daily streak gives 2. Or swap coins here. || Los Party Bucks compran los aspectos, alas y huevos más raros. Gana uno al ganar una partida o jugando más de 10 minutos de una partida larga. El día 7 de tu racha diaria da 2. O cambia monedas aquí. || Les Party Bucks achètent les skins, ailes et œufs les plus rares. Gagnes-en un en remportant une partie ou en jouant 10+ minutes d'une longue partie. Le jour 7 de ta série en donne 2. Ou échange des pièces ici. || Party Bucks compram as skins, asas e ovos mais raros. Ganhe um vencendo uma partida ou jogando mais de 10 minutos de um jogo longo. O dia 7 da sequência diária dá 2. Ou troque moedas aqui. || Mit Party Bucks kaufst du die seltensten Skins, Flügel und Eier. Du bekommst einen für einen Sieg oder 10+ Minuten in einem langen Spiel. Tag 7 deiner Serie gibt 2. Oder tausche hier Münzen. || पार्टी बक्स से सबसे दुर्लभ स्किन, पंख और अंडे मिलते हैं। गेम जीतकर या लंबे गेम में 10+ मिनट खेलकर एक पाएँ। रोज़ की लय का 7वाँ दिन 2 देता है। या यहाँ सिक्के बदलें।
+BUY Party Bucks with coins || COMPRAR Party Bucks con monedas || ACHETER des Party Bucks avec des pièces || COMPRAR Party Bucks com moedas || Party Bucks mit Münzen KAUFEN || सिक्कों से पार्टी बक्स ख़रीदें
+(max {n} a day · {n2} left today) || (máx. {n} al día · quedan {n2} hoy) || (max {n} par jour · encore {n2} aujourd'hui) || (máx. {n} por dia · restam {n2} hoje) || (max. {n} pro Tag · heute noch {n2}) || (रोज़ अधिकतम {n} · आज {n2} बाकी)
+SELL Party Bucks for coins || VENDER Party Bucks por monedas || VENDRE des Party Bucks contre des pièces || VENDER Party Bucks por moedas || Party Bucks gegen Münzen VERKAUFEN || पार्टी बक्स बेचकर सिक्के लें
+(same price as buying) || (mismo precio que al comprar) || (même prix qu'à l'achat) || (mesmo preço da compra) || (gleicher Preis wie beim Kauf) || (ख़रीदने जितना ही दाम)
+Not enough coins: {n} needed || No tienes suficientes monedas: necesitas {n} || Pas assez de pièces : il en faut {n} || Moedas insuficientes: precisa de {n} || Nicht genug Münzen: {n} nötig || सिक्के कम हैं: {n} चाहिए
+Only {n} Party Bucks a day from coins. Daily rewards give more. || Solo {n} Party Bucks al día con monedas. Los premios diarios dan más. || Seulement {n} Party Bucks par jour avec des pièces. Les récompenses du jour en donnent plus. || Só {n} Party Bucks por dia com moedas. Prêmios diários dão mais. || Nur {n} Party Bucks pro Tag für Münzen. Tagesbelohnungen geben mehr. || सिक्कों से रोज़ सिर्फ़ {n} पार्टी बक्स। रोज़ के इनाम ज़्यादा देते हैं।
+Not enough Party Bucks: {n} needed || No tienes suficientes Party Bucks: necesitas {n} || Pas assez de Party Bucks : il en faut {n} || Party Bucks insuficientes: precisa de {n} || Nicht genug Party Bucks: {n} nötig || पार्टी बक्स कम हैं: {n} चाहिए
+Come back tomorrow for your next reward! || ¡Vuelve mañana para tu próximo premio! || Reviens demain pour ta prochaine récompense ! || Volte amanhã para o próximo prêmio! || Komm morgen für deine nächste Belohnung wieder! || अगले इनाम के लिए कल आएँ!
+Daily Reward || Premio diario || Récompense du jour || Prêmio diário || Tagesbelohnung || रोज़ का इनाम
+Come back every day to keep your streak. Day 7 also gives 2 Party Bucks! || Vuelve cada día para mantener tu racha. ¡El día 7 también da 2 Party Bucks! || Reviens chaque jour pour garder ta série. Le jour 7 donne aussi 2 Party Bucks ! || Volte todo dia para manter sua sequência. O dia 7 também dá 2 Party Bucks! || Komm jeden Tag wieder, um deine Serie zu halten. Tag 7 gibt auch 2 Party Bucks! || अपनी लय बनाए रखने के लिए रोज़ आएँ। 7वाँ दिन 2 पार्टी बक्स भी देता है!
+CLAIM || RECLAMAR || RÉCUPÉRER || RESGATAR || ABHOLEN || लें
+, +{n} Party Bucks || , +{n} Party Bucks || , +{n} Party Bucks || , +{n} Party Bucks || , +{n} Party Bucks || , +{n} पार्टी बक्स
++{n} coins || +{n} monedas || +{n} pièces || +{n} moedas || +{n} Münzen || +{n} सिक्के
++{n} coins! || ¡+{n} monedas! || +{n} pièces ! || +{n} moedas! || +{n} Münzen! || +{n} सिक्के!
+Controls: WASD move · Space jump · Shift sneak · Ctrl/double-tap W sprint · Mouse to look · Left click hit/break · Right click place/use · 1-9 hotbar · E inventory · F5 camera · Esc pause || Controles: WASD mover · Espacio saltar · Shift agacharse · Ctrl/doble toque W correr · Ratón mirar · Clic izq. golpear/romper · Clic der. colocar/usar · 1-9 barra · E inventario · F5 cámara · Esc pausa || Commandes : ZQSD/WASD bouger · Espace sauter · Maj s'accroupir · Ctrl/double W sprinter · Souris regarder · Clic gauche frapper/casser · Clic droit poser/utiliser · 1-9 barre · E inventaire · F5 caméra · Échap pause || Controles: WASD mover · Espaço pular · Shift agachar · Ctrl/toque duplo W correr · Mouse olhar · Clique esq. bater/quebrar · Clique dir. colocar/usar · 1-9 barra · E inventário · F5 câmera · Esc pausa || Steuerung: WASD bewegen · Leertaste springen · Shift schleichen · Strg/doppelt W sprinten · Maus umsehen · Linksklick schlagen/abbauen · Rechtsklick setzen/benutzen · 1-9 Leiste · E Inventar · F5 Kamera · Esc Pause || कंट्रोल: WASD चलें · Space कूदें · Shift झुकें · Ctrl/W दो बार दौड़ें · माउस से देखें · लेफ्ट क्लिक मारें/तोड़ें · राइट क्लिक रखें/इस्तेमाल · 1-9 हॉटबार · E इन्वेंटरी · F5 कैमरा · Esc रोकें
+BlockParty Update {n} · Contact: || BlockParty Actualización {n} · Contacto: || BlockParty Mise à jour {n} · Contact : || BlockParty Atualização {n} · Contato: || BlockParty Update {n} · Kontakt: || BlockParty अपडेट {n} · संपर्क:
+SENT || ENVIADO || ENVOYÉ || ENVIADO || GESENDET || भेजा
+RETRY || REINTENTAR || RÉESSAYER || TENTAR DE NOVO || NOCHMAL || फिर कोशिश
+LEVEL UP! {n} || ¡SUBES DE NIVEL! {n} || NIVEAU SUPÉRIEUR ! {n} || SUBIU DE NÍVEL! {n} || LEVEL UP! {n} || लेवल अप! {n}
+VICTORY! || ¡VICTORIA! || VICTOIRE ! || VITÓRIA! || SIEG! || जीत!
+GAME OVER || FIN DE LA PARTIDA || PARTIE TERMINÉE || FIM DE JOGO || SPIEL VORBEI || गेम ख़त्म
++{n} pet || +{n} mascota || +{n} animal || +{n} pet || +{n} Haustier || +{n} पालतू
+XP || XP || XP || XP || XP || XP
+PLAY AGAIN || JUGAR OTRA VEZ || REJOUER || JOGAR DE NOVO || NOCHMAL SPIELEN || फिर खेलें
+Home || Inicio || Accueil || Início || Start || होम
+Another player is already called || Otro jugador ya se llama || Un autre joueur s'appelle déjà || Outro jogador já se chama || Ein anderer Spieler heißt schon || एक और खिलाड़ी का नाम पहले से है
+. Pick a new name so nobody gets you two mixed up. || . Elige otro nombre para que nadie os confunda. || . Choisis un autre nom pour qu'on ne vous confonde pas. || . Escolha outro nome para ninguém confundir vocês. || . Wähle einen neuen Namen, damit euch keiner verwechselt. || । नया नाम चुनें ताकि कोई आप दोनों को न मिलाए।
+is already taken by another player. Pick a different name. || ya lo usa otro jugador. Elige otro nombre. || est déjà pris par un autre joueur. Choisis un autre nom. || já está sendo usado por outro jogador. Escolha outro nome. || ist schon vergeben. Wähle einen anderen Namen. || पहले से किसी और खिलाड़ी का है। दूसरा नाम चुनें।
+Hides the browser bars so you see more of the game. Press Esc to leave full screen any time. || Oculta las barras del navegador para ver más juego. Pulsa Esc para salir de pantalla completa cuando quieras. || Cache les barres du navigateur pour voir plus du jeu. Appuie sur Échap pour quitter le plein écran. || Esconde as barras do navegador para você ver mais do jogo. Aperte Esc para sair da tela cheia a qualquer hora. || Blendet die Browserleisten aus, damit du mehr vom Spiel siehst. Mit Esc verlässt du das Vollbild jederzeit. || ब्राउज़र की पट्टियाँ छिपाता है ताकि गेम ज़्यादा दिखे। फुल स्क्रीन छोड़ने के लिए कभी भी Esc दबाएँ।
+# Cosmetics
+Classic || Clásico || Classique || Clássico || Klassisch || क्लासिक
+Farmer || Granjero || Fermier || Fazendeiro || Bauer || किसान
+Chef || Chef || Chef || Chef || Koch || शेफ़
+Agent || Agente || Agent || Agente || Agent || एजेंट
+Pirate || Pirata || Pirate || Pirata || Pirat || समुद्री डाकू
+Ninja || Ninja || Ninja || Ninja || Ninja || निंजा
+Dino Suit || Traje de dino || Costume de dino || Fantasia de dino || Dino-Kostüm || डायनो सूट
+Wizard || Mago || Sorcier || Mago || Zauberer || जादूगर
+Bones || Huesos || Squelette || Ossos || Knochen || हड्डियाँ
+Knight || Caballero || Chevalier || Cavaleiro || Ritter || योद्धा
+Astronaut || Astronauta || Astronaute || Astronauta || Astronaut || अंतरिक्ष यात्री
+Robot || Robot || Robot || Robô || Roboter || रोबोट
+Super Hero || Superhéroe || Super-héros || Super-herói || Superheld || सुपरहीरो
+Cyber Punk || Ciberpunk || Cyberpunk || Cyberpunk || Cyberpunk || साइबरपंक
+Royal || Realeza || Royal || Realeza || Königlich || शाही
+Common || Común || Commun || Comum || Gewöhnlich || आम
+Rare || Raro || Rare || Raro || Selten || दुर्लभ
+Epic || Épico || Épique || Épico || Episch || एपिक
+Legendary || Legendario || Légendaire || Lendário || Legendär || लेजेंडरी
+Mythic || Mítico || Mythique || Mítico || Mythisch || मिथिक
+{t} · +{n}% || {t} · +{n}% || {t} · +{n} % || {t} · +{n}% || {t} · +{n} % || {t} · +{n}%
+No Hat || Sin sombrero || Sans chapeau || Sem chapéu || Kein Hut || कोई टोपी नहीं
+Beanie || Gorro || Bonnet || Gorro || Mütze || ऊनी टोपी
+Cat Ears || Orejas de gato || Oreilles de chat || Orelhas de gato || Katzenohren || बिल्ली के कान
+Bunny Ears || Orejas de conejo || Oreilles de lapin || Orelhas de coelho || Hasenohren || खरगोश के कान
+Headband || Cinta || Bandeau || Faixa || Stirnband || हेडबैंड
+Cowboy Hat || Sombrero vaquero || Chapeau de cowboy || Chapéu de caubói || Cowboyhut || काउबॉय टोपी
+Chef Hat || Gorro de chef || Toque de chef || Chapéu de chef || Kochmütze || शेफ़ टोपी
+Party Hat || Gorro de fiesta || Chapeau de fête || Chapéu de festa || Partyhut || पार्टी टोपी
+Headphones || Auriculares || Casque audio || Fones de ouvido || Kopfhörer || हेडफ़ोन
+Flower Crown || Corona de flores || Couronne de fleurs || Coroa de flores || Blumenkranz || फूलों का ताज
+Top Hat || Sombrero de copa || Haut-de-forme || Cartola || Zylinder || ऊँची टोपी
+Viking Helmet || Casco vikingo || Casque viking || Capacete viking || Wikingerhelm || वाइकिंग हेलमेट
+Antlers || Astas || Bois de renne || Chifres de rena || Geweih || बारहसिंगा सींग
+Holiday Hat || Gorro navideño || Bonnet de fête || Gorro natalino || Festtagsmütze || त्योहार टोपी
+Propeller Cap || Gorra con hélice || Casquette à hélice || Boné de hélice || Propellermütze || पंखे वाली टोपी
+Wizard Hat || Sombrero de mago || Chapeau de sorcier || Chapéu de mago || Zauberhut || जादूगर टोपी
+Pumpkin Head || Cabeza de calabaza || Tête de citrouille || Cabeça de abóbora || Kürbiskopf || कद्दू सिर
+Little Horns || Cuernitos || Petites cornes || Chifrinhos || Kleine Hörner || छोटे सींग
+Space Bubble || Burbuja espacial || Bulle spatiale || Bolha espacial || Weltraumblase || स्पेस बबल
+Halo || Aureola || Auréole || Auréola || Heiligenschein || प्रभामंडल
+Crown || Corona || Couronne || Coroa || Krone || ताज
+Little Sprout || Brotecito || Petite pousse || Brotinho || Kleiner Spross || छोटा अंकुर
+Bug Antennae || Antenas de bicho || Antennes d'insecte || Antenas de inseto || Käferfühler || कीड़े के एंटीना
+Mushroom Cap || Sombrero de seta || Chapeau champignon || Chapéu de cogumelo || Pilzhut || मशरूम टोपी
+Gamer Headset || Cascos gamer || Casque gamer || Headset gamer || Gamer-Headset || गेमर हेडसेट
+Frog Buddy || Amigo rana || Copain grenouille || Amigo sapo || Froschkumpel || मेंढक दोस्त
+Captain Tricorn || Tricornio de capitán || Tricorne de capitaine || Tricórnio de capitão || Kapitänsdreispitz || कप्तान टोपी
+Party Cake || Pastel de fiesta || Gâteau de fête || Bolo de festa || Partytorte || पार्टी केक
+Witch Hat || Sombrero de bruja || Chapeau de sorcière || Chapéu de bruxa || Hexenhut || चुड़ैल टोपी
+Creepy Crawler || Bicho espeluznante || Bestiole flippante || Bicho assustador || Krabbelmonster || डरावना कीड़ा
+Knight Helm || Yelmo de caballero || Heaume de chevalier || Elmo de cavaleiro || Ritterhelm || योद्धा हेलमेट
+Zombie Head || Cabeza de zombi || Tête de zombie || Cabeça de zumbi || Zombiekopf || ज़ॉम्बी सिर
+Eyeball Hat || Sombrero de ojo || Chapeau œil || Chapéu de olho || Augapfelhut || आँख वाली टोपी
+Monster Hood || Capucha de monstruo || Capuche de monstre || Capuz de monstro || Monsterkapuze || दानव हुड
+Tiny Saucer || Platillo diminuto || Mini soucoupe || Mini disco voador || Mini-Ufo || छोटी उड़न तश्तरी
+Nothing || Nada || Rien || Nada || Nichts || कुछ नहीं
+Backpack || Mochila || Sac à dos || Mochila || Rucksack || बैकपैक
+Shield || Escudo || Bouclier || Escudo || Schild || ढाल
+Back Sword || Espada a la espalda || Épée dorsale || Espada nas costas || Rückenschwert || पीठ पर तलवार
+Butterfly Wings || Alas de mariposa || Ailes de papillon || Asas de borboleta || Schmetterlingsflügel || तितली के पंख
+Bat Wings || Alas de murciélago || Ailes de chauve-souris || Asas de morcego || Fledermausflügel || चमगादड़ के पंख
+Angel Wings || Alas de ángel || Ailes d'ange || Asas de anjo || Engelsflügel || फ़रिश्ते के पंख
+Jetpack || Mochila propulsora || Jetpack || Jetpack || Jetpack || जेटपैक
+Fairy Wings || Alas de hada || Ailes de fée || Asas de fada || Feenflügel || परी के पंख
+Dragon Wings || Alas de dragón || Ailes de dragon || Asas de dragão || Drachenflügel || ड्रैगन के पंख
+Crystal Wings || Alas de cristal || Ailes de cristal || Asas de cristal || Kristallflügel || क्रिस्टल पंख
+Phoenix Wings || Alas de fénix || Ailes de phénix || Asas de fênix || Phönixflügel || फ़ीनिक्स पंख
+Explorer Pack || Mochila de explorador || Sac d'explorateur || Mochila de explorador || Entdeckerrucksack || खोजी बैग
+Arrow Quiver || Carcaj || Carquois || Aljava || Köcher || तरकश
+Turtle Shell || Caparazón de tortuga || Carapace de tortue || Casco de tartaruga || Schildkrötenpanzer || कछुए का खोल
+Rock Guitar || Guitarra rockera || Guitare rock || Guitarra de rock || Rockgitarre || रॉक गिटार
+Night Katana || Katana nocturna || Katana de nuit || Katana noturna || Nachtkatana || रात की कटाना
+Slime Pack || Mochila de slime || Sac de slime || Mochila de slime || Schleimrucksack || स्लाइम बैग
+Balloon Bunch || Ramo de globos || Grappe de ballons || Cacho de balões || Ballonstrauß || गुब्बारों का गुच्छा
+Jet Wings || Alas a reacción || Ailes à réaction || Asas a jato || Düsenflügel || जेट पंख
+Slime Buddy || Amigo slime || Copain slime || Amigo slime || Schleimkumpel || स्लाइम दोस्त
+Parrot Pal || Loro amigo || Copain perroquet || Papagaio amigo || Papageienfreund || तोता दोस्त
+Night Owl || Búho nocturno || Hibou de nuit || Coruja noturna || Nachteule || रात का उल्लू
+Shoulder Cat || Gato al hombro || Chat d'épaule || Gato no ombro || Schulterkatze || कंधे पर बिल्ली
+Golden Pauldrons || Hombreras doradas || Épaulières dorées || Ombreiras douradas || Goldene Schulterplatten || सुनहरे कंधा कवच
+Tiny Dragon || Dragoncito || Mini dragon || Dragãozinho || Mini-Drache || छोटा ड्रैगन
+Boxing Gloves || Guantes de boxeo || Gants de boxe || Luvas de boxe || Boxhandschuhe || बॉक्सिंग दस्ताने
+Monster Claws || Garras de monstruo || Griffes de monstre || Garras de monstro || Monsterklauen || दानव पंजे
+Slime Hands || Manos de slime || Mains de slime || Mãos de slime || Schleimhände || स्लाइम हाथ
+Frost Hands || Manos de escarcha || Mains de givre || Mãos de gelo || Frosthände || बर्फ़ीले हाथ
+Fire Fists || Puños de fuego || Poings de feu || Punhos de fogo || Feuerfäuste || आग की मुट्ठियाँ
+Frog Flippers || Aletas de rana || Palmes de grenouille || Nadadeiras de sapo || Froschflossen || मेंढक फ़्लिपर
+Roller Skates || Patines || Patins à roulettes || Patins || Rollschuhe || रोलर स्केट्स
+Cloud Steps || Pasos de nube || Pas de nuage || Passos de nuvem || Wolkenschritte || बादल कदम
+Rocket Boots || Botas cohete || Bottes fusée || Botas foguete || Raketenstiefel || रॉकेट जूते
+No Cape || Sin capa || Sans cape || Sem capa || Kein Umhang || कोई केप नहीं
+Red Cape || Capa roja || Cape rouge || Capa vermelha || Roter Umhang || लाल केप
+Striped || A rayas || Rayée || Listrada || Gestreift || धारीदार
+Checkers || Cuadros || Damier || Xadrez || Karos || चेक
+Two Tone || Dos tonos || Bicolore || Duas cores || Zweifarbig || दो रंग
+Star Cape || Capa de estrellas || Cape étoilée || Capa de estrelas || Sternenumhang || तारों वाली केप
+Flame Cape || Capa de llamas || Cape de flammes || Capa de chamas || Flammenumhang || लपटों वाली केप
+Galaxy || Galaxia || Galaxie || Galáxia || Galaxie || आकाशगंगा
+Rainbow || Arcoíris || Arc-en-ciel || Arco-íris || Regenbogen || इंद्रधनुष
+No Trail || Sin estela || Sans traînée || Sem rastro || Keine Spur || कोई ट्रेल नहीं
+Dust Puffs || Nubes de polvo || Nuages de poussière || Nuvens de poeira || Staubwölkchen || धूल के गुबार
+Hearts || Corazones || Cœurs || Corações || Herzen || दिल
+Bubbles || Burbujas || Bulles || Bolhas || Blasen || बुलबुले
+Leaves || Hojas || Feuilles || Folhas || Laub || पत्तियाँ
+Fire || Fuego || Feu || Fogo || Feuer || आग
+Magic Sparks || Chispas mágicas || Étincelles magiques || Faíscas mágicas || Zauberfunken || जादुई चिंगारियाँ
+Mustache || Bigote || Moustache || Bigode || Schnurrbart || मूँछ
+Round Glasses || Gafas redondas || Lunettes rondes || Óculos redondos || Runde Brille || गोल चश्मा
+Cool Shades || Gafas de sol || Lunettes de soleil || Óculos escuros || Coole Sonnenbrille || कूल चश्मा
+Face Mask || Mascarilla || Masque || Máscara || Maske || मास्क
+Heart Glasses || Gafas de corazón || Lunettes cœur || Óculos de coração || Herzbrille || दिल वाला चश्मा
+Monocle || Monóculo || Monocle || Monóculo || Monokel || एक-आँख चश्मा
+Cyber Visor || Visor ciber || Visière cyber || Viseira cyber || Cyber-Visier || साइबर वाइज़र
+Star Eyes || Ojos de estrella || Yeux étoilés || Olhos de estrela || Sternenaugen || तारा आँखें
+Eye Patch || Parche || Cache-œil || Tapa-olho || Augenklappe || आँख की पट्टी
+Bandana || Pañuelo || Bandana || Bandana || Bandana || बंदाना
+Pixel Shades || Gafas pixeladas || Lunettes pixel || Óculos pixelados || Pixelbrille || पिक्सेल चश्मा
+Snow Goggles || Gafas de nieve || Masque de ski || Óculos de neve || Schneebrille || बर्फ़ के चश्मे
+Snorkel Mask || Máscara de buceo || Masque de plongée || Máscara de mergulho || Schnorchelmaske || स्नॉर्कल मास्क
+Classic Zombie || Zombi clásico || Zombie classique || Zumbi clássico || Klassischer Zombie || क्लासिक ज़ॉम्बी
+Ghoul || Necrófago || Goule || Carniçal || Ghul || पिशाच
+Frost Zombie || Zombi de escarcha || Zombie givré || Zumbi de gelo || Frostzombie || बर्फ़ीला ज़ॉम्बी
+Toxic Zombie || Zombi tóxico || Zombie toxique || Zumbi tóxico || Giftzombie || ज़हरीला ज़ॉम्बी
+Lava Zombie || Zombi de lava || Zombie de lave || Zumbi de lava || Lavazombie || लावा ज़ॉम्बी
+Pumpkin Zombie || Zombi calabaza || Zombie citrouille || Zumbi abóbora || Kürbiszombie || कद्दू ज़ॉम्बी
+Shadow Zombie || Zombi sombra || Zombie d'ombre || Zumbi sombrio || Schattenzombie || छाया ज़ॉम्बी
+Zombie King || Rey zombi || Roi zombie || Rei zumbi || Zombiekönig || ज़ॉम्बी राजा
+Grass Egg || Huevo de hierba || Œuf d'herbe || Ovo de grama || Grasei || घास अंडा
+Ocean Egg || Huevo del océano || Œuf de l'océan || Ovo do oceano || Ozeanei || समुद्र अंडा
+Volcano Egg || Huevo volcánico || Œuf volcanique || Ovo vulcânico || Vulkanei || ज्वालामुखी अंडा
+Galaxy Egg || Huevo galáctico || Œuf galactique || Ovo galáctico || Galaxie-Ei || आकाशगंगा अंडा
+Pup || Perrito || Chiot || Cachorrinho || Welpe || पिल्ला
+Kitty || Gatito || Chaton || Gatinho || Kätzchen || बिल्ली का बच्चा
+Chick || Pollito || Poussin || Pintinho || Küken || चूज़ा
+Oinky || Cerdito || Porcelet || Porquinho || Schweinchen || सूअर का बच्चा
+Hopper || Saltarín || Sauteur || Saltitante || Hüpfer || उछलू
+Foxy || Zorrito || Renardeau || Raposinha || Füchschen || लोमड़ी
+Bamboo || Bambú || Bambou || Bambu || Bambus || बाँस
+Waddles || Pingüi || Pingouin || Pinguinho || Watschel || वैडल्स
+Hoot || Búho || Hibou || Coruja || Eule || उल्लू
+Shelly || Tortuguita || Tortue || Tartaruguinha || Schildi || शेली
+Buzz || Abejita || Abeille || Abelhinha || Bienchen || बज़
+Gloop || Gloop || Gloop || Gloop || Gloop || ग्लूप
+Boo || Boo || Boo || Boo || Boo || बू
+Axo || Axo || Axo || Axo || Axo || एक्सो
+Bolt || Rayo || Éclair || Raio || Blitz || बोल्ट
+Ember || Brasa || Braise || Brasa || Glut || अंगारा
+Sparkle || Destello || Étincelle || Brilho || Funkel || चमक
+Blaze || Llama || Flamme || Chama || Lohe || लपट
+Rexy || Rexy || Rexy || Rexy || Rexy || रेक्सी
+Nova || Nova || Nova || Nova || Nova || नोवा
+Pebble || Piedrita || Caillou || Pedrinha || Kiesel || कंकड़
+# Emotes
+Hello There || ¡Hola! || Coucou || Olá! || Hallo! || नमस्ते
+A big friendly wave. || Un gran saludo amistoso. || Un grand salut amical. || Um grande aceno amigável. || Ein großes freundliches Winken. || दोस्ताना हाथ हिलाना।
+Woo-hoo! || ¡Yuju! || Youpi ! || Uhuu! || Juhu! || वाह-वाह!
+Both arms up, little hops. || Brazos arriba y saltitos. || Bras en l'air, petits sauts. || Braços pra cima, pulinhos. || Beide Arme hoch, kleine Hüpfer. || दोनों हाथ ऊपर, छोटी छलांगें।
+Applause || Aplausos || Applaudissements || Aplausos || Applaus || तालियाँ
+Clap for a great play. || Aplaude una gran jugada. || Applaudis une belle action. || Aplauda uma grande jogada. || Klatsch für einen tollen Zug. || शानदार खेल पर ताली।
+Over There! || ¡Por allí! || Par là ! || Ali! || Da drüben! || वहाँ!
+Point the way. || Señala el camino. || Montre le chemin. || Aponte o caminho. || Zeig den Weg. || रास्ता दिखाएँ।
+Yes Captain || Sí, capitán || Oui capitaine || Sim, capitão || Jawohl, Käpt'n || जी कप्तान
+A crisp salute. || Un saludo militar impecable. || Un salut impeccable. || Uma continência caprichada. || Ein zackiger Gruß. || एक शानदार सलामी।
+Take a Bow || Reverencia || Révérence || Reverência || Verbeugung || झुककर सलाम
+Thank you, thank you. || Gracias, gracias. || Merci, merci. || Obrigado, obrigado. || Danke, danke. || धन्यवाद, धन्यवाद।
+Who Knows || Ni idea || Qui sait || Sei lá || Keine Ahnung || कौन जाने
+No idea. None. || Ni idea. Ninguna. || Aucune idée. Vraiment. || Nenhuma ideia. Nada. || Keine Ahnung. Null. || कोई अंदाज़ा नहीं।
+Oh No... || Oh, no... || Oh non... || Ah, não... || Oh nein... || अरे नहीं...
+When a teammate misses. || Cuando un compañero falla. || Quand un coéquipier rate. || Quando um colega erra. || Wenn ein Mitspieler danebenhaut. || जब साथी चूक जाए।
+Giggle Fit || Ataque de risa || Fou rire || Crise de riso || Lachanfall || हँसी का दौरा
+Laugh it up. || Ríete a gusto. || Rigole un bon coup. || Ria à vontade. || Lach dich schlapp. || खुलकर हँसें।
+Hmmm || Mmm || Hmmm || Hmmm || Hmmm || हम्म
+Deep in thought. || Muy pensativo. || Perdu dans ses pensées. || Pensando fundo. || Tief in Gedanken. || गहरी सोच में।
+Block Muscles || Músculos de bloque || Muscles de bloc || Músculos de bloco || Blockmuskeln || ब्लॉक मसल्स
+Show off those pixels. || Presume de esos píxeles. || Montre tes pixels. || Mostre esses pixels. || Zeig deine Pixel. || अपने पिक्सेल दिखाएँ।
+Comfy Seat || Asiento cómodo || Siège confortable || Assento confortável || Gemütlich sitzen || आराम से बैठें
+Sit down for a rest. Move to stand up. || Siéntate a descansar. Muévete para levantarte. || Assieds-toi pour te reposer. Bouge pour te lever. || Sente para descansar. Mexa-se para levantar. || Setz dich zum Ausruhen. Beweg dich, um aufzustehen. || आराम के लिए बैठें। उठने के लिए चलें।
+Star Jumps || Saltos de estrella || Sauts en étoile || Polichinelos || Hampelmänner || स्टार जंप
+Warm up before the round. || Calienta antes de la ronda. || Échauffe-toi avant la manche. || Aqueça antes da rodada. || Wärm dich vor der Runde auf. || राउंड से पहले वॉर्म-अप।
+Twirl || Giro || Pirouette || Giro || Drehung || घुमाव
+A double spin. || Un doble giro. || Une double pirouette. || Um giro duplo. || Eine doppelte Drehung. || दोहरा चक्कर।
+Air Guitar || Guitarra invisible || Air guitar || Guitarra imaginária || Luftgitarre || हवाई गिटार
+Shred an invisible solo. || Toca un solo invisible. || Joue un solo invisible. || Toque um solo invisível. || Spiel ein unsichtbares Solo. || अदृश्य सोलो बजाएँ।
+Block Bop || Baile de bloque || Bop de bloc || Dança de bloco || Block-Bop || ब्लॉक बॉप
+Side to side to the beat. || De lado a lado al ritmo. || De gauche à droite en rythme. || De um lado pro outro no ritmo. || Im Takt hin und her. || ताल पर दाएँ-बाएँ।
+Robo Groove || Baile robot || Danse robot || Dança robô || Roboter-Groove || रोबो ग्रूव
+Beep. Boop. Dance. || Bip. Bup. Baila. || Bip. Boup. Danse. || Bip. Bop. Dança. || Piep. Pup. Tanz. || बीप। बूप। डांस।
+Funky Chicken || Pollo funky || Poulet funky || Galinha funky || Funky Huhn || फ़ंकी मुर्गा
+Flap and peck. || Aletea y picotea. || Bats des ailes et picore. || Bata as asas e bique. || Flattern und picken. || पंख फड़फड़ाएँ और चोंच मारें।
+Push-up Pro || Rey de las flexiones || Pro des pompes || Rei das flexões || Liegestütz-Profi || पुश-अप प्रो
+Ten more. Easy. || Diez más. Fácil. || Encore dix. Facile. || Mais dez. Fácil. || Noch zehn. Easy. || दस और। आसान।
+Noodle Arms || Brazos de fideo || Bras spaghetti || Braços de macarrão || Nudelarme || नूडल बाँहें
+No bones, just vibes. || Sin huesos, solo buen rollo. || Pas d'os, que des vibes. || Sem ossos, só vibe. || Keine Knochen, nur Vibes. || हड्डी नहीं, बस मस्ती।
+Cube Shuffle || Shuffle cúbico || Shuffle cubique || Shuffle cúbico || Würfel-Shuffle || क्यूब शफ़ल
+Fast feet, faster beat. || Pies rápidos, ritmo más rápido. || Pieds rapides, rythme plus rapide. || Pés rápidos, ritmo mais rápido. || Schnelle Füße, schnellerer Beat. || तेज़ पैर, और तेज़ ताल।
+Love You All || Os quiero a todos || Je vous aime tous || Amo todos vocês || Hab euch alle lieb || आप सबसे प्यार
+Spread some love. || Reparte amor. || Répands de l'amour. || Espalhe amor. || Verbreite Liebe. || प्यार बाँटें।
+Supernova || Supernova || Supernova || Supernova || Supernova || सुपरनोवा
+Leap, spin and burst like a star. || Salta, gira y estalla como una estrella. || Saute, tourne et explose comme une étoile. || Pule, gire e exploda como uma estrela. || Spring, dreh dich und explodier wie ein Stern. || उछलें, घूमें और तारे की तरह फूटें।
+# Wardrobe body editor
+Pick any color || Elige cualquier color || Choisis une couleur || Escolha qualquer cor || Wähle eine Farbe || कोई भी रंग चुनें
+Eyes || Ojos || Yeux || Olhos || Augen || आँखें
+Round || Redondos || Ronds || Redondos || Rund || गोल
+Big || Grandes || Grands || Grandes || Groß || बड़ी
+Sleepy || Dormilones || Endormis || Sonolentos || Müde || नींद भरी
+Happy ^^ || Felices ^^ || Joyeux ^^ || Felizes ^^ || Fröhlich ^^ || ख़ुश ^^
+Angry || Enfadados || En colère || Bravos || Wütend || ग़ुस्सा
+Wink || Guiño || Clin d'œil || Piscadinha || Zwinkern || आँख मारना
+Sparkle || Destello || Étincelle || Brilho || Funkel || चमक
+Eye color || Color de ojos || Couleur des yeux || Cor dos olhos || Augenfarbe || आँखों का रंग
+Eyebrows || Cejas || Sourcils || Sobrancelhas || Augenbrauen || भौंहें
+Thin || Finas || Fins || Finas || Dünn || पतली
+Thick || Gruesas || Épais || Grossas || Dick || घनी
+None || Ninguno || Aucun || Nenhum || Keine || कोई नहीं
+Mouth || Boca || Bouche || Boca || Mund || मुँह
+Smile || Sonrisa || Sourire || Sorriso || Lächeln || मुस्कान
+Grin || Sonrisa amplia || Grand sourire || Sorrisão || Grinsen || चौड़ी मुस्कान
+Open || Abierta || Ouverte || Aberta || Offen || खुला
+Flat || Recta || Neutre || Reta || Gerade || सीधा
+Tongue || Lengua || Langue || Língua || Zunge || जीभ
+Smirk || Sonrisa pícara || Sourire en coin || Sorriso de canto || Schmunzeln || तिरछी मुस्कान
+Braces || Brackets || Appareil dentaire || Aparelho || Zahnspange || ब्रेसेस
+Facial hair || Vello facial || Pilosité || Pelos faciais || Bart || चेहरे के बाल
+Stubble || Barba de tres días || Barbe naissante || Barba por fazer || Stoppeln || हल्की दाढ़ी
+Goatee || Perilla || Bouc || Cavanhaque || Spitzbart || बकरा दाढ़ी
+Full beard || Barba completa || Barbe complète || Barba cheia || Vollbart || पूरी दाढ़ी
+Blush || Rubor || Joues roses || Bochechas rosadas || Rouge || लाली
+On || Sí || Oui || Sim || An || चालू
+Off || No || Non || Não || Aus || बंद
+Freckles || Pecas || Taches de rousseur || Sardas || Sommersprossen || झाइयाँ
+Shuffle Face || Mezclar cara || Mélanger le visage || Misturar rosto || Gesicht mischen || चेहरा बदलें
+Hair style || Peinado || Coiffure || Penteado || Frisur || हेयर स्टाइल
+Short || Corto || Court || Curto || Kurz || छोटे
+Fringe || Flequillo || Frange || Franja || Pony || फ़्रिंज
+Side part || Raya al lado || Raie sur le côté || Repartido de lado || Seitenscheitel || साइड मांग
+Long || Largo || Long || Longo || Lang || लंबे
+Cap || Gorra || Casquette || Boné || Kappe || टोपी
+Spiky || De punta || En pics || Espetado || Stachelig || काँटेदार
+Layered || En capas || Dégradé || Em camadas || Gestuft || लेयर्ड
+Buzz cut || Rapado || Coupe rase || Raspado || Kurzhaarschnitt || बहुत छोटे
+Mohawk || Cresta || Crête || Moicano || Irokese || मोहॉक
+Ponytail || Coleta || Queue de cheval || Rabo de cavalo || Pferdeschwanz || पोनीटेल
+Bun || Moño || Chignon || Coque || Dutt || जूड़ा
+Curly || Rizado || Bouclé || Cacheado || Lockig || घुंघराले
+Afro || Afro || Afro || Black power || Afro || एफ़्रो
+Bald || Calvo || Chauve || Careca || Glatze || गंजा
+Emo || Emo || Emo || Emo || Emo || इमो
+Pigtails || Coletas || Couettes || Maria-chiquinha || Zöpfe || दो चोटियाँ
+Bob || Melena corta || Carré || Chanel || Bob || बॉब
+Quiff || Tupé || Banane || Topete || Tolle || ऊँचे बाल
+Hair color || Color de pelo || Couleur des cheveux || Cor do cabelo || Haarfarbe || बालों का रंग
+Highlights || Mechas || Mèches || Luzes || Strähnchen || हाइलाइट्स
+Cap color (Cap style) || Color de gorra (estilo Gorra) || Couleur de casquette (style Casquette) || Cor do boné (estilo Boné) || Kappenfarbe (Stil Kappe) || टोपी का रंग (टोपी स्टाइल)
+Shuffle Hair || Mezclar pelo || Mélanger les cheveux || Misturar cabelo || Haare mischen || बाल बदलें
+Hoodie || Sudadera || Sweat à capuche || Moletom || Hoodie || हुडी
+T-shirt || Camiseta || T-shirt || Camiseta || T-Shirt || टी-शर्ट
+Jacket || Chaqueta || Veste || Jaqueta || Jacke || जैकेट
+Tank top || Camiseta de tirantes || Débardeur || Regata || Tanktop || टैंक टॉप
+Sweater || Jersey || Pull || Suéter || Pullover || स्वेटर
+Polo || Polo || Polo || Polo || Polo || पोलो
+Overalls || Peto || Salopette || Macacão || Latzhose || डंगरी
+Pattern || Estampado || Motif || Estampa || Muster || पैटर्न
+Plain || Liso || Uni || Liso || Schlicht || सादा
+Stripes || Rayas || Rayures || Listras || Streifen || धारियाँ
+Star || Estrella || Étoile || Estrela || Stern || तारा
+Heart || Corazón || Cœur || Coração || Herz || दिल
+Lightning || Rayo || Éclair || Raio || Blitz || बिजली
+Number || Número || Numéro || Número || Nummer || नंबर
+Checker || Cuadros || Damier || Xadrez || Karo || चेक
+Flames || Llamas || Flammes || Chamas || Flammen || लपटें
+Accent color || Color de detalle || Couleur d'accent || Cor de detalhe || Akzentfarbe || एक्सेंट रंग
+Top color || Color de arriba || Couleur du haut || Cor da parte de cima || Oberteilfarbe || ऊपर का रंग
+Shuffle Top || Mezclar arriba || Mélanger le haut || Misturar parte de cima || Oberteil mischen || ऊपर बदलें
+Bottoms || Pantalones || Bas || Calças || Hosen || नीचे के कपड़े
+Jeans || Vaqueros || Jean || Jeans || Jeans || जींस
+Shorts || Pantalón corto || Short || Bermuda || Shorts || शॉर्ट्स
+Skirt || Falda || Jupe || Saia || Rock || स्कर्ट
+Cargo || Cargo || Cargo || Cargo || Cargo || कार्गो
+Joggers || Joggers || Jogging || Calça de moletom || Jogginghose || जॉगर्स
+Color || Color || Couleur || Cor || Farbe || रंग
+Shuffle Bottom || Mezclar abajo || Mélanger le bas || Misturar parte de baixo || Unterteil mischen || नीचे बदलें
+Sneakers || Zapatillas || Baskets || Tênis || Turnschuhe || स्नीकर्स
+High-tops || Botines || Montantes || Cano alto || High-Tops || हाई-टॉप्स
+Sandals || Sandalias || Sandales || Sandálias || Sandalen || सैंडल
+Shuffle Shoes || Mezclar zapatos || Mélanger les chaussures || Misturar sapatos || Schuhe mischen || जूते बदलें
+Gloves || Guantes || Gants || Luvas || Handschuhe || दस्ताने
+Wristband || Muñequera || Bracelet éponge || Munhequeira || Schweißband || रिस्टबैंड
+Belt || Cinturón || Ceinture || Cinto || Gürtel || बेल्ट
+Necklace || Collar || Collier || Colar || Halskette || हार
+Shuffle Extras || Mezclar extras || Mélanger les extras || Misturar extras || Extras mischen || अतिरिक्त बदलें
+Hat || Sombrero || Chapeau || Chapéu || Hut || टोपी
++{n} in Shop || +{n} en la tienda || +{n} en boutique || +{n} na loja || +{n} im Shop || दुकान में +{n}
+Cape || Capa || Cape || Capa || Umhang || केप
+Equip the accessories you own. Buy more in the Shop. || Equipa los accesorios que tienes. Compra más en la tienda. || Équipe les accessoires que tu as. Achètes-en d'autres en boutique. || Equipe os acessórios que você tem. Compre mais na loja. || Rüste Zubehör aus, das dir gehört. Mehr gibt's im Shop. || अपने सामान पहनें। और दुकान से ख़रीदें।
+# Events panel
+Events || Eventos || Événements || Eventos || Events || इवेंट
+Hearts Week || Semana del Corazón || Semaine des Cœurs || Semana do Coração || Herzwoche || दिल वाला हफ़्ता
+Balloons, roses and sweet tunes all over the island. || Globos, rosas y dulces melodías por toda la isla. || Ballons, roses et douces mélodies sur toute l'île. || Balões, rosas e músicas doces por toda a ilha. || Ballons, Rosen und süße Melodien auf der ganzen Insel. || पूरे द्वीप पर गुब्बारे, गुलाब और मीठी धुनें।
+Heart Boppers || Diadema de corazones || Serre-tête cœurs || Tiara de corações || Herz-Haarreif || दिल वाला हेडबैंड
+Love Bug || Bichito del amor || Petit cœur d'amour || Bichinho do amor || Liebeskäfer || प्यार का कीड़ा
+Sweetheart Cape || Capa de enamorado || Cape des amoureux || Capa do amor || Liebsten-Umhang || प्यारी केप
+Heart Flutter || Aleteo de corazones || Cœurs virevoltants || Corações esvoaçantes || Herzflattern || उड़ते दिल
+Spring Bloom || Flores de Primavera || Floraison de Printemps || Flores da Primavera || Frühlingsblüte || बसंत बहार
+Flowers wake up, birds are back and petals drift on the wind. || Las flores despiertan, vuelven los pájaros y los pétalos vuelan con el viento. || Les fleurs s'éveillent, les oiseaux reviennent et les pétales volent au vent. || As flores acordam, os pássaros voltam e pétalas voam com o vento. || Blumen erwachen, Vögel kehren zurück und Blüten treiben im Wind. || फूल खिलते हैं, पंछी लौटते हैं और पंखुड़ियाँ हवा में उड़ती हैं।
+Petal || Pétalo || Pétale || Pétala || Blüte || पंखुड़ी
+Petals || Pétalos || Pétales || Pétalas || Blüten || पंखुड़ियाँ
+Nest Hat || Sombrero nido || Chapeau nid || Chapéu ninho || Nesthut || घोंसला टोपी
+Chirp || Pío || Piou || Piu || Piep || चीं-चीं
+Bloom Cape || Capa floral || Cape fleurie || Capa florida || Blütenumhang || फूलों की केप
+Petal Breeze || Brisa de pétalos || Brise de pétales || Brisa de pétalas || Blütenbrise || पंखुड़ी हवा
+Summer Splash || Chapuzón de Verano || Plouf d'Été || Mergulho de Verão || Sommerspritzer || गर्मी की मस्ती
+Beach day on the island: umbrellas, sandcastles and sunshine. || Día de playa en la isla: sombrillas, castillos de arena y sol. || Journée plage sur l'île : parasols, châteaux de sable et soleil. || Dia de praia na ilha: guarda-sóis, castelos de areia e sol. || Strandtag auf der Insel: Sonnenschirme, Sandburgen und Sonnenschein. || द्वीप पर समुद्र तट का दिन: छाते, रेत के महल और धूप।
+Shell || Concha || Coquillage || Concha || Muschel || सीप
+Shells || Conchas || Coquillages || Conchas || Muscheln || सीपें
+Beach Sunhat || Pamela de playa || Chapeau de plage || Chapéu de praia || Strandhut || धूप की टोपी
+Pinchy || Pinzas || Pinces || Pinça || Zwicki || केकड़ू
+Wave Towel || Toalla de olas || Serviette vague || Toalha de ondas || Wellenhandtuch || लहर तौलिया
+Splash || Chapoteo || Éclaboussure || Respingo || Platsch || छपाक
+Harvest Festival || Fiesta de la Cosecha || Fête des Récoltes || Festa da Colheita || Erntefest || फ़सल उत्सव
+Hay bales, scarecrows and piles of crunchy leaves. || Fardos de heno, espantapájaros y montones de hojas crujientes. || Bottes de foin, épouvantails et tas de feuilles craquantes. || Fardos de feno, espantalhos e montes de folhas crocantes. || Heuballen, Vogelscheuchen und Haufen knisternder Blätter. || भूसे के गट्ठर, बिजूके और कुरकुरी पत्तियों के ढेर।
+Acorn || Bellota || Gland || Bolota || Eichel || बलूत
+Acorns || Bellotas || Glands || Bolotas || Eicheln || बलूत
+Acorn Cap || Gorro de bellota || Chapeau gland || Chapéu de bolota || Eichelhut || बलूत टोपी
+Nutkin || Ardillita || Noisette || Esquilinho || Nüsschen || गिलहरी
+Autumn Cape || Capa otoñal || Cape d'automne || Capa de outono || Herbstumhang || पतझड़ केप
+Leaf Swirl || Remolino de hojas || Tourbillon de feuilles || Redemoinho de folhas || Blätterwirbel || पत्तियों का भँवर
+Spooky Nights || Noches de Miedo || Nuits Effrayantes || Noites Assustadoras || Gruselnächte || डरावनी रातें
+Halloween on the island: carved pumpkins, bubbling cauldrons and candy everywhere. || Halloween en la isla: calabazas talladas, calderos burbujeantes y caramelos por todas partes. || Halloween sur l'île : citrouilles sculptées, chaudrons bouillonnants et bonbons partout. || Halloween na ilha: abóboras esculpidas, caldeirões borbulhantes e doces por todo lado. || Halloween auf der Insel: geschnitzte Kürbisse, blubbernde Kessel und überall Süßigkeiten. || द्वीप पर हैलोवीन: नक्काशीदार कद्दू, उबलते कड़ाहे और हर तरफ़ टॉफ़ियाँ।
+Candy || Caramelos || Bonbons || Doces || Süßigkeiten || टॉफ़ी
+Haunt Hat || Sombrero embrujado || Chapeau hanté || Chapéu assombrado || Spukhut || भूतिया टोपी
+Little Boo || Fantasmita || Petit fantôme || Fantasminha || Kleiner Buh || छोटा भूत
+Midnight Cape || Capa de medianoche || Cape de minuit || Capa da meia-noite || Mitternachtsumhang || आधी रात की केप
+Wisp Trail || Estela fantasmal || Traînée de feux follets || Rastro fantasma || Irrlichtspur || भूतिया ट्रेल
+Feast Week || Semana del Banquete || Semaine du Festin || Semana do Banquete || Festmahlwoche || दावत हफ़्ता
+A long table, a golden roast and pies for everyone. Thanks for playing! || Una mesa larga, un asado dorado y tartas para todos. ¡Gracias por jugar! || Une longue table, un rôti doré et des tartes pour tous. Merci de jouer ! || Uma mesa longa, um assado dourado e tortas para todos. Obrigado por jogar! || Ein langer Tisch, ein goldener Braten und Kuchen für alle. Danke fürs Spielen! || लंबी मेज़, सुनहरा भुना खाना और सबके लिए पाई। खेलने का शुक्रिया!
+Pie || Tarta || Tarte || Torta || Kuchen || पाई
+Pies || Tartas || Tartes || Tortas || Kuchen || पाई
+Fresh Pie Hat || Sombrero de tarta || Chapeau tarte || Chapéu de torta || Kuchenhut || पाई टोपी
+Gobbles || Pavito || Glouglou || Peruzinho || Truthähnchen || टर्की
+Tablecloth Cape || Capa de mantel || Cape nappe || Capa de toalha de mesa || Tischdeckenumhang || मेज़पोश केप
+Pie Crumbs || Migas de tarta || Miettes de tarte || Migalhas de torta || Kuchenkrümel || पाई के टुकड़े
+Frostfall Holidays || Fiestas de Escarcha || Fêtes du Givre || Festas do Gelo || Frostfest || बर्फ़ीली छुट्टियाँ
+Snow on the island, a glowing pine, presents and snow pals. Fireworks for the New Year! || Nieve en la isla, un pino brillante, regalos y muñecos de nieve. ¡Fuegos artificiales por Año Nuevo! || De la neige sur l'île, un sapin lumineux, des cadeaux et des bonshommes de neige. Feux d'artifice pour le Nouvel An ! || Neve na ilha, um pinheiro brilhante, presentes e bonecos de neve. Fogos de artifício no Ano Novo! || Schnee auf der Insel, eine leuchtende Tanne, Geschenke und Schneefreunde. Feuerwerk zu Neujahr! || द्वीप पर बर्फ़, चमकता देवदार, तोहफ़े और बर्फ़ के दोस्त। नए साल पर आतिशबाज़ी!
+Snowflake || Copo de nieve || Flocon || Floco de neve || Schneeflocke || बर्फ़ का फाहा
+Snowflakes || Copos de nieve || Flocons || Flocos de neve || Schneeflocken || बर्फ़ के फाहे
+New Year Sparkle || Destello de Año Nuevo || Étincelle du Nouvel An || Brilho de Ano Novo || Neujahrsfunkeln || नए साल की चमक
+Frost Crown || Corona de escarcha || Couronne de givre || Coroa de gelo || Frostkrone || बर्फ़ का ताज
+Snow Pal || Amigo de nieve || Copain de neige || Amigo de neve || Schneefreund || बर्फ़ दोस्त
+Frostfall Cape || Capa de escarcha || Cape du givre || Capa do gelo || Frostumhang || बर्फ़ीली केप
+Snow Dust || Polvo de nieve || Poudre de neige || Pó de neve || Schneestaub || बर्फ़ की धूल
+Daily Event Gift || Regalo diario del evento || Cadeau du jour de l'événement || Presente diário do evento || Tägliches Event-Geschenk || इवेंट का रोज़ का तोहफ़ा
+Free every day while {t} is on. || Gratis cada día mientras dure {t}. || Gratuit chaque jour pendant {t}. || Grátis todo dia durante {t}. || Jeden Tag gratis, solange {t} läuft. || {t} चलने तक रोज़ मुफ़्त।
+Party Bucks today || Party Bucks hoy || Party Bucks aujourd'hui || Party Bucks hoje || Party Bucks heute || आज के पार्टी बक्स
+Daily gift || Regalo diario || Cadeau du jour || Presente diário || Tagesgeschenk || रोज़ का तोहफ़ा
+{t} found || {t} encontrados || {t} trouvés || {t} encontrados || {t} gefunden || {t} मिले
+Lucky wins || Victorias con suerte || Victoires chanceuses || Vitórias de sorte || Glückssiege || क़िस्मत वाली जीत
+Look for floating snowflakes on every map (walk into them). Wins sometimes add a Party Buck. You have found {n} this event. || Busca copos de nieve flotantes en cada mapa (camina hacia ellos). A veces las victorias dan un Party Buck. Has encontrado {n} en este evento. || Cherche les flocons flottants sur chaque carte (marche dedans). Les victoires donnent parfois un Party Buck. Tu en as trouvé {n} pendant cet événement. || Procure flocos de neve flutuantes em cada mapa (ande até eles). Vitórias às vezes dão um Party Buck. Você encontrou {n} neste evento. || Such auf jeder Karte nach schwebenden Schneeflocken (lauf hinein). Siege geben manchmal einen Party Buck. Du hast in diesem Event {n} gefunden. || हर नक्शे पर तैरते बर्फ़ के फाहे खोजें (उनमें चलें)। जीत पर कभी-कभी पार्टी बक मिलता है। इस इवेंट में आपने {n} पाए।
+Event Shop || Tienda del evento || Boutique de l'événement || Loja do evento || Event-Shop || इवेंट दुकान
+Event Calendar || Calendario de eventos || Calendrier des événements || Calendário de eventos || Eventkalender || इवेंट कैलेंडर
+LIVE NOW || EN CURSO || EN COURS || AO VIVO || JETZT LIVE || अभी चालू
+in {n} days || en {n} días || dans {n} jours || em {n} dias || in {n} Tagen || {n} दिन में
+in 1 day || en 1 día || dans 1 jour || em 1 dia || in 1 Tag || 1 दिन में
+Tap items to try them on (they go in your cart). Event items are only sold while the event is on. || Toca objetos para probarlos (van a tu carrito). Los objetos del evento solo se venden mientras dura. || Touche des objets pour les essayer (ils vont dans ton panier). Les objets d'événement ne sont vendus que pendant l'événement. || Toque nos itens para provar (eles vão pro carrinho). Itens do evento só são vendidos durante o evento. || Tippe Items zum Anprobieren an (sie landen im Warenkorb). Event-Items gibt es nur während des Events. || पहनकर देखने के लिए आइटम टैप करें (वे कार्ट में जाएँगे)। इवेंट आइटम सिर्फ़ इवेंट के दौरान बिकते हैं।
+{t} {n} to {t2} {n2} || {n} de {t} al {n2} de {t2} || Du {n} {t} au {n2} {t2} || {n} de {t} a {n2} de {t2} || {n}. {t} bis {n2}. {t2} || {n} {t} से {n2} {t2}
+{t} {n} to {t2} {n2} · || {n} de {t} al {n2} de {t2} · || Du {n} {t} au {n2} {t2} · || {n} de {t} a {n2} de {t2} · || {n}. {t} bis {n2}. {t2} · || {n} {t} से {n2} {t2} ·
+Jan || ene || janv. || jan || Jan. || जन॰
+Feb || feb || févr. || fev || Feb. || फ़र॰
+Mar || mar || mars || mar || März || मार्च
+Apr || abr || avr. || abr || Apr. || अप्रैल
+May || may || mai || mai || Mai || मई
+Jun || jun || juin || jun || Juni || जून
+Jul || jul || juil. || jul || Juli || जुलाई
+Aug || ago || août || ago || Aug. || अग॰
+Sep || sep || sept. || set || Sept. || सित॰
+Oct || oct || oct. || out || Okt. || अक्टू॰
+Nov || nov || nov. || nov || Nov. || नव॰
+Dec || dic || déc. || dez || Dez. || दिस॰
+Since {t} {n} || Desde {t} {n} || Depuis {t} {n} || Desde {t} {n} || Seit {t} {n} || {t} {n} से
+# News and rules
+UPDATE {n} || ACTUALIZACIÓN {n} || MISE À JOUR {n} || ATUALIZAÇÃO {n} || UPDATE {n} || अपडेट {n}
+Update {n} || Actualización {n} || Mise à jour {n} || Atualização {n} || Update {n} || अपडेट {n}
+Read more || Leer más || Lire la suite || Ler mais || Weiterlesen || और पढ़ें
+December {n}, {n2} || {n} de diciembre de {n2} || {n} décembre {n2} || {n} de dezembro de {n2} || {n}. Dezember {n2} || {n} दिसंबर {n2}
+December {n}, {n2} · Update {n3} || {n} de diciembre de {n2} · Actualización {n3} || {n} décembre {n2} · Mise à jour {n3} || {n} de dezembro de {n2} · Atualização {n3} || {n}. Dezember {n2} · Update {n3} || {n} दिसंबर {n2} · अपडेट {n3}
+BlockParty Update {n} is here! || ¡Ya llegó la Actualización {n} de BlockParty! || La mise à jour {n} de BlockParty est là ! || A Atualização {n} do BlockParty chegou! || BlockParty Update {n} ist da! || BlockParty अपडेट {n} आ गया!
+Our biggest update yet. Every game now shows how many people are playing it right now, friends find you by your plain name, you can talk to nearby players with voice chat (press G), and the game asks if you want full screen when you press play. || Nuestra mayor actualización hasta ahora. Cada juego muestra cuánta gente lo está jugando ahora mismo, tus amigos te encuentran por tu nombre, puedes hablar con jugadores cercanos por chat de voz (pulsa G) y el juego te pregunta si quieres pantalla completa al pulsar jugar. || Notre plus grosse mise à jour. Chaque jeu montre combien de joueurs y jouent en ce moment, tes amis te trouvent avec ton nom, tu peux parler aux joueurs proches en chat vocal (touche G), et le jeu te propose le plein écran quand tu lances une partie. || Nossa maior atualização até agora. Cada jogo mostra quantas pessoas estão jogando agora, amigos te encontram pelo seu nome, você pode falar com jogadores próximos por chat de voz (aperte G) e o jogo pergunta se você quer tela cheia ao apertar jogar. || Unser bisher größtes Update. Jedes Spiel zeigt, wie viele es gerade spielen, Freunde finden dich über deinen Namen, du kannst per Sprachchat mit Spielern in der Nähe reden (G drücken), und das Spiel fragt beim Start, ob du Vollbild willst. || अब तक का सबसे बड़ा अपडेट। हर गेम दिखाता है कि अभी कितने लोग खेल रहे हैं, दोस्त आपको आपके नाम से ढूँढते हैं, आप पास के खिलाड़ियों से वॉइस चैट कर सकते हैं (G दबाएँ), और प्ले दबाने पर गेम फुल स्क्रीन के लिए पूछता है।
+GUNS || ARMAS || ARMES || ARMAS || WAFFEN || बंदूकें
+Every gun rebuilt with moving parts || Todas las armas rehechas con piezas móviles || Toutes les armes refaites avec des pièces mobiles || Todas as armas refeitas com peças móveis || Jede Waffe neu gebaut mit beweglichen Teilen || हर बंदूक चलते पुर्ज़ों के साथ नई बनी
+All guns except the Last Stand Minigun have new, more detailed models. Pistol slides kick back, shotguns pump, sniper bolts lift and pull, rifle bolts slam, triggers pull, and shells fly out of the ejection port. Barrels smoke after a long burst. Infection, War and Capture the Flag now have unlimited spare ammo. || Todas las armas menos la Minigun de Última Resistencia tienen modelos nuevos y más detallados. Las correderas de las pistolas retroceden, las escopetas se recargan, los cerrojos de los francotiradores suben y bajan, los gatillos se aprietan y los casquillos salen volando. Los cañones echan humo tras una ráfaga larga. Infección, Guerra y Captura la Bandera ahora tienen munición de reserva ilimitada. || Toutes les armes sauf la Minigun du Dernier Survivant ont de nouveaux modèles plus détaillés. Les culasses de pistolet reculent, les fusils à pompe pompent, les verrous de sniper se lèvent et se tirent, les gâchettes s'enfoncent et les douilles sont éjectées. Les canons fument après une longue rafale. Infection, Guerre et Capture du Drapeau ont maintenant des munitions de réserve illimitées. || Todas as armas exceto a Minigun da Última Resistência têm modelos novos e mais detalhados. Ferrolhos de pistola recuam, espingardas bombeiam, ferrolhos de sniper sobem e puxam, gatilhos são puxados e cápsulas voam pela janela de ejeção. Canos soltam fumaça após uma rajada longa. Infecção, Guerra e Capture a Bandeira agora têm munição reserva ilimitada. || Alle Waffen außer der Letztes-Gefecht-Minigun haben neue, detailliertere Modelle. Pistolenschlitten schlagen zurück, Schrotflinten pumpen, Scharfschützenverschlüsse heben und ziehen, Abzüge werden gedrückt und Hülsen fliegen aus dem Auswurf. Läufe rauchen nach einer langen Salve. Infektion, Krieg und Flaggenjagd haben jetzt unbegrenzte Ersatzmunition. || आख़िरी मोर्चा मिनीगन को छोड़कर हर बंदूक के नए, ज़्यादा बारीक मॉडल हैं। पिस्तौल की स्लाइड पीछे जाती है, शॉटगन पंप होती हैं, स्नाइपर का बोल्ट उठता और खिंचता है, ट्रिगर दबते हैं और खोखे बाहर उड़ते हैं। लंबी बौछार के बाद नली से धुआँ निकलता है। संक्रमण, युद्ध और झंडा पकड़ो में अब असीमित अतिरिक्त गोलियाँ हैं।
+LOADOUTS || EQUIPAMIENTO || ÉQUIPEMENTS || EQUIPAMENTOS || AUSRÜSTUNG || लोडआउट
+Switch guns and kits mid-game || Cambia de arma y kit en plena partida || Change d'arme et de kit en pleine partie || Troque de arma e kit no meio do jogo || Waffen und Kits mitten im Spiel wechseln || गेम के बीच बंदूक और किट बदलें
+Press B any time to switch. In Infection, survivors swap guns mid-round and keep their share of ammo. In War and Capture the Flag, a picked kit swaps in right away, during the countdown or mid-match (once every 10 seconds, and your health stays the same). || Pulsa B cuando quieras para cambiar. En Infección, los supervivientes cambian de arma en plena ronda y conservan su munición. En Guerra y Captura la Bandera, el kit elegido se aplica al instante, en la cuenta atrás o en plena partida (una vez cada 10 segundos, y tu salud no cambia). || Appuie sur B à tout moment pour changer. Dans Infection, les survivants changent d'arme en pleine manche et gardent leurs munitions. Dans Guerre et Capture du Drapeau, le kit choisi s'applique tout de suite, pendant le compte à rebours ou en pleine partie (une fois toutes les 10 secondes, et ta vie ne change pas). || Aperte B a qualquer hora para trocar. Na Infecção, sobreviventes trocam de arma no meio da rodada e mantêm sua munição. Em Guerra e Capture a Bandeira, o kit escolhido entra na hora, na contagem ou no meio da partida (uma vez a cada 10 segundos, e sua vida continua igual). || Drück jederzeit B zum Wechseln. In Infektion wechseln Überlebende mitten in der Runde die Waffe und behalten ihre Munition. In Krieg und Flaggenjagd kommt das gewählte Kit sofort, im Countdown oder mitten im Match (einmal alle 10 Sekunden, deine Gesundheit bleibt gleich). || बदलने के लिए कभी भी B दबाएँ। संक्रमण में सर्वाइवर राउंड के बीच बंदूक बदलते हैं और अपनी गोलियाँ रखते हैं। युद्ध और झंडा पकड़ो में चुना किट तुरंत लगता है, काउंटडाउन में या मैच के बीच (हर 10 सेकंड में एक बार, और आपकी हेल्थ वैसी ही रहती है)।
+INFECTION || INFECCIÓN || INFECTION || INFECÇÃO || INFEKTION || संक्रमण
+The horde grows angry || La horda se enfurece || La horde s'énerve || A horda fica furiosa || Die Horde wird wütend || भीड़ ग़ुस्से में है
+Zombies bite much harder now: they aim straight, press right in and never back off. If 20 seconds go by without anyone infected, the horde grows angry and every zombie gets faster and tougher. Survivors climb the parkour lookout more often, and zombies follow them up. || Los zombis muerden mucho más fuerte: apuntan directo, se lanzan encima y nunca retroceden. Si pasan 20 segundos sin infectar a nadie, la horda se enfurece y todos los zombis se vuelven más rápidos y duros. Los supervivientes suben más a la torre de parkour, y los zombis los siguen. || Les zombies mordent beaucoup plus fort : ils visent droit, foncent dessus et ne reculent jamais. Si 20 secondes passent sans infection, la horde s'énerve et chaque zombie devient plus rapide et plus résistant. Les survivants grimpent plus souvent sur la tour de parkour, et les zombies les suivent. || Os zumbis mordem muito mais forte: miram reto, avançam e nunca recuam. Se 20 segundos passarem sem ninguém infectado, a horda fica furiosa e todo zumbi fica mais rápido e resistente. Sobreviventes sobem mais na torre de parkour, e os zumbis vão atrás. || Zombies beißen jetzt viel härter: Sie zielen genau, drängen heran und weichen nie zurück. Vergehen 20 Sekunden ohne Infektion, wird die Horde wütend und jeder Zombie schneller und zäher. Überlebende klettern öfter auf den Parkour-Aussichtsturm, und Zombies folgen ihnen. || ज़ॉम्बी अब बहुत ज़ोर से काटते हैं: सीधा निशाना, पास घुसकर और कभी पीछे नहीं हटते। अगर 20 सेकंड तक कोई संक्रमित न हो, तो भीड़ ग़ुस्से में आती है और हर ज़ॉम्बी तेज़ और मज़बूत हो जाता है। सर्वाइवर पार्कौर टावर पर ज़्यादा चढ़ते हैं, और ज़ॉम्बी पीछे-पीछे आते हैं।
+PARKOUR || PARKOUR || PARKOUR || PARKOUR || PARKOUR || पार्कौर
+Racing bots that finish the course || Bots de carreras que terminan el recorrido || Des bots qui finissent le parcours || Bots de corrida que terminam o percurso || Renn-Bots, die den Kurs schaffen || कोर्स पूरा करने वाले रेसिंग बॉट
+Parkour bots now jump around wall corners, bounce off bounce blocks and time long jumps from the very edge, so races are close all the way to the finish. || Los bots de parkour ahora saltan alrededor de esquinas, rebotan en bloques de rebote y calculan saltos largos desde el borde, así que las carreras están reñidas hasta la meta. || Les bots de parkour sautent maintenant autour des coins de mur, rebondissent sur les blocs rebondissants et calent leurs grands sauts au bord, donc les courses sont serrées jusqu'à l'arrivée. || Os bots de parkour agora pulam em volta de quinas, quicam em blocos de pulo e calculam saltos longos da beirada, então as corridas ficam apertadas até a chegada. || Parkour-Bots springen jetzt um Wandecken, prallen von Sprungblöcken ab und timen weite Sprünge von der Kante, sodass Rennen bis ins Ziel knapp bleiben. || पार्कौर बॉट अब दीवार के कोनों के चारों ओर कूदते हैं, उछाल ब्लॉक से उछलते हैं और किनारे से लंबी छलांग लगाते हैं, इसलिए रेस आख़िर तक कड़ी रहती है।
+Ideas or problems? || ¿Ideas o problemas? || Des idées ou des soucis ? || Ideias ou problemas? || Ideen oder Probleme? || सुझाव या दिक्कत?
+BACK || VOLVER || RETOUR || VOLTAR || ZURÜCK || वापस
+NEXT || SIGUIENTE || SUIVANT || PRÓXIMO || WEITER || आगे
+PREVIOUS || ANTERIOR || PRÉCÉDENT || ANTERIOR || ZURÜCK || पीछे
+Be kind. || Sé amable. || Sois gentil. || Seja gentil. || Sei nett. || दयालु रहें।
+Treat every player with respect. No bullying, threats, hate speech or harassment of any kind. Breaking this rule can get you banned. || Trata a todos con respeto. Nada de acoso, amenazas, discursos de odio ni hostigamiento. Romper esta regla puede costarte un bloqueo. || Respecte chaque joueur. Pas de harcèlement, de menaces ni de propos haineux. Enfreindre cette règle peut te faire bannir. || Trate todos com respeito. Nada de bullying, ameaças, discurso de ódio ou assédio. Quebrar esta regra pode te banir. || Behandle alle mit Respekt. Kein Mobbing, keine Drohungen, kein Hass und keine Belästigung. Wer dagegen verstößt, kann gesperrt werden. || हर खिलाड़ी से इज़्ज़त से पेश आएँ। कोई धमकी, बदतमीज़ी, नफ़रत या परेशान करना नहीं। यह नियम तोड़ने पर बैन हो सकता है।
+Keep chat and voice friendly. || Mantén el chat y la voz amables. || Garde le chat et la voix sympas. || Mantenha o chat e a voz amigáveis. || Bleib in Chat und Voice freundlich. || चैट और वॉइस दोस्ताना रखें।
+No swearing at people, spamming, or sharing anything that isn't okay for all ages. Mute (Shift+G) anyone you don't want to hear. || Sin insultos, spam ni nada que no sea apto para todas las edades. Silencia (Shift+G) a quien no quieras oír. || Pas d'insultes, de spam ni de contenu inadapté aux plus jeunes. Coupe le son (Maj+G) de qui tu veux. || Sem xingar, spam ou compartilhar algo impróprio para todas as idades. Silencie (Shift+G) quem você não quer ouvir. || Kein Beleidigen, kein Spam und nichts, was nicht für alle Altersgruppen passt. Schalte stumm (Shift+G), wen du nicht hören willst. || किसी को गाली नहीं, स्पैम नहीं, और कुछ भी ऐसा नहीं जो हर उम्र के लिए ठीक न हो। जिसे न सुनना हो उसे म्यूट करें (Shift+G)।
+Stay safe. || Mantente a salvo. || Reste prudent. || Fique seguro. || Bleib sicher. || सुरक्षित रहें।
+Never share your real name, address, school, phone number, passwords or other personal details with anyone in the game. || Nunca compartas tu nombre real, dirección, colegio, teléfono, contraseñas ni otros datos personales con nadie en el juego. || Ne partage jamais ton vrai nom, ton adresse, ton école, ton numéro, tes mots de passe ou d'autres infos perso dans le jeu. || Nunca compartilhe seu nome real, endereço, escola, telefone, senhas ou outros dados pessoais com ninguém no jogo. || Teile im Spiel niemals deinen echten Namen, deine Adresse, Schule, Telefonnummer, Passwörter oder andere persönliche Daten. || गेम में किसी से अपना असली नाम, पता, स्कूल, फ़ोन नंबर, पासवर्ड या दूसरी निजी जानकारी कभी शेयर न करें।
+No cheats or hacked clients. || Nada de trampas ni clientes hackeados. || Pas de triche ni de client modifié. || Sem trapaças ou clientes hackeados. || Keine Cheats oder gehackten Clients. || कोई चीट या हैक किया क्लाइंट नहीं।
+No aimbots, speed or fly hacks, x-ray, auto-clickers or anything else that gives you an unfair advantage. || Sin aimbots, hacks de velocidad o vuelo, rayos X, autoclickers ni nada que te dé ventaja injusta. || Pas d'aimbot, de hack de vitesse ou de vol, de rayons X, d'auto-clic ni rien qui donne un avantage injuste. || Sem aimbots, hacks de velocidade ou voo, raio-X, auto-clickers ou qualquer coisa que dê vantagem injusta. || Keine Aimbots, Speed- oder Fly-Hacks, Röntgenblick, Autoklicker oder sonst etwas, das dir einen unfairen Vorteil verschafft. || कोई एमबॉट, स्पीड या उड़ने वाला हैक, एक्स-रे, ऑटो-क्लिकर या कुछ भी जो बेईमानी से फ़ायदा दे।
+Report bugs, don't abuse them. || Informa de los fallos, no abuses de ellos. || Signale les bugs, n'en abuse pas. || Reporte bugs, não abuse deles. || Melde Bugs, nutze sie nicht aus. || बग बताएँ, उनका ग़लत फ़ायदा न उठाएँ।
+Found a way through walls, a way to copy items or a way to never die? Tell us at the email below instead of using it. || ¿Has encontrado cómo atravesar paredes, copiar objetos o no morir nunca? Cuéntanoslo al correo de abajo en vez de usarlo. || Tu as trouvé comment traverser les murs, copier des objets ou ne jamais mourir ? Dis-le-nous par e-mail ci-dessous au lieu de l'utiliser. || Achou um jeito de atravessar paredes, copiar itens ou nunca morrer? Conte pra gente no e-mail abaixo em vez de usar. || Einen Weg durch Wände, zum Kopieren von Items oder um nie zu sterben gefunden? Schreib uns an die E-Mail unten, statt ihn zu nutzen. || दीवारों के पार जाने, आइटम कॉपी करने या कभी न मरने का तरीक़ा मिला? इस्तेमाल करने के बजाय नीचे दिए ईमेल पर बताएँ।
+Play fair. || Juega limpio. || Joue fair-play. || Jogue limpo. || Spiel fair. || ईमानदारी से खेलें।
+No teaming in free-for-all games, no spawn camping on purpose, and no using a second account to win. || Sin aliarse en partidas todos contra todos, sin acampar en el punto de aparición a propósito y sin usar una segunda cuenta para ganar. || Pas d'alliance dans les parties chacun pour soi, pas de spawn kill exprès, et pas de second compte pour gagner. || Sem se aliar em jogos todos contra todos, sem acampar no spawn de propósito e sem usar uma segunda conta para ganhar. || Kein Teaming in Jeder-gegen-jeden-Spielen, kein absichtliches Spawn-Campen und kein Zweitaccount zum Gewinnen. || सब-के-ख़िलाफ़-सब गेम में टीम बनाना नहीं, जानबूझकर स्पॉन पर घात नहीं, और जीतने के लिए दूसरा अकाउंट नहीं।
+No buying or selling for real money. || Nada de comprar o vender con dinero real. || Pas d'achat ou de vente contre de l'argent réel. || Nada de comprar ou vender com dinheiro real. || Kein Kaufen oder Verkaufen für echtes Geld. || असली पैसों से ख़रीद-बिक्री नहीं।
+Coins, Party Bucks, items and accounts can't be traded for real money or anything outside the game. || Las monedas, Party Bucks, objetos y cuentas no se pueden cambiar por dinero real ni nada fuera del juego. || Les pièces, Party Bucks, objets et comptes ne peuvent pas être échangés contre de l'argent réel ou quoi que ce soit hors du jeu. || Moedas, Party Bucks, itens e contas não podem ser trocados por dinheiro real ou nada fora do jogo. || Münzen, Party Bucks, Items und Accounts dürfen nicht gegen echtes Geld oder Dinge außerhalb des Spiels getauscht werden. || सिक्के, पार्टी बक्स, आइटम और अकाउंट असली पैसे या गेम के बाहर किसी चीज़ से नहीं बदले जा सकते।
+Mods only where they belong. || Los mods, solo donde corresponde. || Les mods, seulement à leur place. || Mods só onde é permitido. || Mods nur dort, wo sie hingehören. || मॉड सिर्फ़ सही जगह पर।
+Mods work in your own worlds. Don't try to force mods or scripts on other players. || Los mods funcionan en tus propios mundos. No intentes imponer mods o scripts a otros jugadores. || Les mods marchent dans tes propres mondes. N'impose pas de mods ou de scripts aux autres joueurs. || Mods funcionam nos seus próprios mundos. Não tente forçar mods ou scripts em outros jogadores. || Mods funktionieren in deinen eigenen Welten. Zwinge anderen Spielern keine Mods oder Skripte auf. || मॉड आपकी अपनी दुनिया में चलते हैं। दूसरे खिलाड़ियों पर मॉड या स्क्रिप्ट थोपने की कोशिश न करें।
+Hosts: be fair. || Anfitriones: sed justos. || Hôtes : soyez justes. || Anfitriões: sejam justos. || Hosts: Seid fair. || होस्ट: निष्पक्ष रहें।
+Kick, teleport and heal tools are for running private games, not for picking on players. || Las herramientas de expulsar, teletransportar y curar son para dirigir partidas privadas, no para molestar a jugadores. || Les outils d'expulsion, de téléportation et de soin servent à gérer les parties privées, pas à embêter les joueurs. || As ferramentas de expulsar, teleportar e curar são para organizar jogos privados, não para implicar com jogadores. || Kick-, Teleport- und Heil-Werkzeuge sind zum Leiten privater Spiele da, nicht um Spieler zu ärgern. || किक, टेलीपोर्ट और हील टूल प्राइवेट गेम चलाने के लिए हैं, खिलाड़ियों को तंग करने के लिए नहीं।
+When in doubt, don't. || Si dudas, no lo hagas. || Dans le doute, abstiens-toi. || Na dúvida, não faça. || Im Zweifel: lass es. || शक हो तो मत करें।
+Not every bad thing can be listed. If it would ruin the game for someone else, it's against the rules. || No se pueden listar todas las cosas malas. Si le arruina el juego a otra persona, va contra las reglas. || On ne peut pas tout lister. Si ça gâche le jeu de quelqu'un d'autre, c'est contre les règles. || Não dá para listar tudo de ruim. Se estraga o jogo de outra pessoa, é contra as regras. || Nicht alles Schlechte lässt sich aufzählen. Wenn es anderen das Spiel verdirbt, ist es gegen die Regeln. || हर बुरी बात की सूची नहीं बन सकती। अगर इससे किसी और का खेल ख़राब हो, तो यह नियमों के ख़िलाफ़ है।
+Report a player or a bug: || Informa de un jugador o un fallo: || Signaler un joueur ou un bug : || Denuncie um jogador ou um bug: || Spieler oder Bug melden: || किसी खिलाड़ी या बग की शिकायत:
+# Profile, friends
+Your Profile || Tu perfil || Ton profil || Seu perfil || Dein Profil || आपकी प्रोफ़ाइल
+FRIENDS FIND YOU AS || TUS AMIGOS TE ENCUENTRAN COMO || TES AMIS TE TROUVENT SOUS || SEUS AMIGOS TE ACHAM COMO || FREUNDE FINDEN DICH ALS || दोस्त आपको इस नाम से ढूँढते हैं
+Friends add you with this. Change your name on the home screen. || Tus amigos te añaden con esto. Cambia tu nombre en la pantalla de inicio. || Tes amis t'ajoutent avec ça. Change ton nom sur l'écran d'accueil. || Seus amigos te adicionam com isso. Mude seu nome na tela inicial. || Freunde fügen dich damit hinzu. Ändere deinen Namen auf dem Startbildschirm. || दोस्त इससे आपको जोड़ते हैं। होम स्क्रीन पर नाम बदलें।
+BIO || BIO || BIO || BIO || BIO || परिचय
+LOCATION || UBICACIÓN || LIEU || LOCAL || ORT || जगह
+PRONOUNS || PRONOMBRES || PRONOMS || PRONOMES || PRONOMEN || सर्वनाम
+Your location is public: everyone in your rooms and your friends can see it. Keep it general, like a country or city, and never your address or school. || Tu ubicación es pública: todos en tus salas y tus amigos pueden verla. Ponla general, como un país o ciudad, nunca tu dirección ni tu colegio. || Ton lieu est public : tout le monde dans tes salons et tes amis peuvent le voir. Reste vague, comme un pays ou une ville, jamais ton adresse ou ton école. || Seu local é público: todos nas suas salas e seus amigos podem ver. Deixe geral, como país ou cidade, nunca seu endereço ou escola. || Dein Ort ist öffentlich: Alle in deinen Räumen und deine Freunde sehen ihn. Bleib allgemein, wie Land oder Stadt, nie Adresse oder Schule. || आपकी जगह सार्वजनिक है: आपके रूम के सभी लोग और दोस्त इसे देख सकते हैं। इसे सामान्य रखें, जैसे देश या शहर, कभी पता या स्कूल नहीं।
+Hide my location || Ocultar mi ubicación || Masquer mon lieu || Esconder meu local || Meinen Ort verbergen || मेरी जगह छिपाएँ
+FAVOURITE GAME || JUEGO FAVORITO || JEU PRÉFÉRÉ || JOGO FAVORITO || LIEBLINGSSPIEL || पसंदीदा गेम
+ACCENT COLOUR || COLOR DE DETALLE || COULEUR D'ACCENT || COR DE DESTAQUE || AKZENTFARBE || एक्सेंट रंग
+SHOWCASE (PICK 3) || VITRINA (ELIGE 3) || VITRINE (CHOISIS 3) || VITRINE (ESCOLHA 3) || VITRINE (WÄHLE 3) || शोकेस (3 चुनें)
+SHOWCASE (PICK {n}) || VITRINA (ELIGE {n}) || VITRINE (CHOISIS {n}) || VITRINE (ESCOLHA {n}) || VITRINE (WÄHLE {n}) || शोकेस ({n} चुनें)
+Games played || Partidas jugadas || Parties jouées || Jogos jogados || Gespielte Spiele || खेले गए गेम
+Daily streak || Racha diaria || Série quotidienne || Sequência diária || Tagesserie || रोज़ की लय
+WHAT OTHERS SEE || LO QUE VEN LOS DEMÁS || CE QUE LES AUTRES VOIENT || O QUE OS OUTROS VEEM || DAS SEHEN ANDERE || दूसरे क्या देखते हैं
+Bronze || Bronce || Bronze || Bronze || Bronze || कांस्य
+Silver || Plata || Argent || Prata || Silber || चाँदी
+Diamond || Diamante || Diamant || Diamante || Diamant || हीरा
+Legend || Leyenda || Légende || Lenda || Legende || लीजेंड
+{t} I || {t} I || {t} I || {t} I || {t} I || {t} I
+{t} II || {t} II || {t} II || {t} II || {t} II || {t} II
+{t} III || {t} III || {t} III || {t} III || {t} III || {t} III
+BRONZE I · LEVEL {n} || BRONCE I · NIVEL {n} || BRONZE I · NIVEAU {n} || BRONZE I · NÍVEL {n} || BRONZE I · LEVEL {n} || कांस्य I · लेवल {n}
+{t} · LEVEL {n} || {t} · NIVEL {n} || {t} · NIVEAU {n} || {t} · NÍVEL {n} || {t} · LEVEL {n} || {t} · लेवल {n}
+BRONZE || BRONCE || BRONZE || BRONZE || BRONZE || कांस्य
+SILVER || PLATA || ARGENT || PRATA || SILBER || चाँदी
+GOLD || ORO || OR || OURO || GOLD || सोना
+DIAMOND || DIAMANTE || DIAMANT || DIAMANTE || DIAMANT || हीरा
+LEGEND || LEYENDA || LÉGENDE || LENDA || LEGENDE || लीजेंड
+MYTHIC || MÍTICO || MYTHIQUE || MÍTICO || MYTHISCH || मिथिक
+Playing since || Jugando desde || Joue depuis || Jogando desde || Spielt seit || कब से खेल रहे
+Add a bio in PROFILE on the home screen. || Añade una bio en PERFIL en la pantalla de inicio. || Ajoute une bio dans PROFIL sur l'écran d'accueil. || Adicione uma bio em PERFIL na tela inicial. || Füge unter PROFIL auf dem Startbildschirm eine Bio hinzu. || होम स्क्रीन पर प्रोफ़ाइल में परिचय जोड़ें।
+Close || Cerrar || Fermer || Fechar || Schließen || बंद करें
+SAVE || GUARDAR || ENREGISTRER || SALVAR || SPEICHERN || सेव करें
+Friends add you with this || Tus amigos te añaden con esto || Tes amis t'ajoutent avec ça || Seus amigos te adicionam com isso || Freunde fügen dich damit hinzu || दोस्त इससे आपको जोड़ते हैं
+COPY || COPIAR || COPIER || COPIAR || KOPIEREN || कॉपी
+Online · friends can find you || En línea · tus amigos te pueden encontrar || En ligne · tes amis peuvent te trouver || Online · amigos podem te encontrar || Online · Freunde können dich finden || ऑनलाइन · दोस्त आपको ढूँढ सकते हैं
+ADD || AÑADIR || AJOUTER || ADICIONAR || HINZUFÜGEN || जोड़ें
+No friends yet || Aún no tienes amigos || Pas encore d'amis || Ainda sem amigos || Noch keine Freunde || अभी कोई दोस्त नहीं
+Type a friend's name above, or add people from the Players list in a game (B). You both need the game open. || Escribe el nombre de un amigo arriba o añade gente desde la lista de jugadores en una partida (B). Los dos necesitáis tener el juego abierto. || Tape le nom d'un ami ci-dessus, ou ajoute des gens depuis la liste des joueurs en partie (B). Vous devez avoir le jeu ouvert tous les deux. || Digite o nome de um amigo acima, ou adicione pessoas pela lista de jogadores numa partida (B). Os dois precisam estar com o jogo aberto. || Gib oben den Namen eines Freundes ein oder füge Leute über die Spielerliste im Spiel hinzu (B). Ihr braucht beide das Spiel offen. || ऊपर दोस्त का नाम लिखें, या गेम में खिलाड़ियों की सूची (B) से जोड़ें। दोनों का गेम खुला होना चाहिए।
+Copy failed || Error al copiar || Échec de la copie || Falha ao copiar || Kopieren fehlgeschlagen || कॉपी नहीं हुआ

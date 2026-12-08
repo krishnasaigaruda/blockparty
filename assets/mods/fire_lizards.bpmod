@@ -1,0 +1,263 @@
+{
+  "id": "fire_lizards",
+  "name": "Fire Lizards",
+  "version": "1.0.0",
+  "author": "BlockParty",
+  "description": "Fire Lizards live in lava, cannot burn, and drop Ember Scales. Also adds Magma Slurry, a hot liquid that burns.",
+  "blocks": [
+    {
+      "key": "scale_block",
+      "name": "Ember Scale Block",
+      "texture": {
+        "colors": [
+          "#ffb04a",
+          "#e0582e",
+          "#8a2a1a"
+        ],
+        "pattern": "dots"
+      },
+      "light": 6,
+      "lightColor": "#ff9a4a",
+      "hardness": 2,
+      "tool": "pickaxe"
+    },
+    {
+      "key": "magma_slurry",
+      "name": "Magma Slurry",
+      "light": 11,
+      "lightColor": "#ff7a2a",
+      "texture": {
+        "colors": [
+          "#ffd27a",
+          "#ff7a2a",
+          "#b8301a"
+        ],
+        "pattern": "liquid"
+      },
+      "liquid": {
+        "spread": 2,
+        "speed": 14,
+        "damage": 3,
+        "burns": true,
+        "bucket": true
+      }
+    }
+  ],
+  "items": [
+    {
+      "key": "ember_scale",
+      "name": "Ember Scale",
+      "kind": "resource",
+      "sprite": "flint",
+      "color": "#ff7a2a",
+      "hint": "Dropped by Fire Lizards. Craft into fire-proof things"
+    },
+    {
+      "key": "lizard_charm",
+      "name": "Lizard Charm",
+      "kind": "potion",
+      "sprite": "potion",
+      "color": "#ff8a2a",
+      "effect": {
+        "name": "fire_res",
+        "seconds": 180,
+        "level": 1
+      },
+      "hint": "Drink it to swim in lava for 3 minutes"
+    }
+  ],
+  "recipes": [
+    {
+      "out": "fire_lizards:scale_block",
+      "shape": [
+        "SSS",
+        "SSS",
+        "SSS"
+      ],
+      "keys": {
+        "S": "fire_lizards:ember_scale"
+      }
+    },
+    {
+      "out": "fire_lizards:lizard_charm",
+      "bag": [
+        [
+          "fire_lizards:ember_scale",
+          2
+        ],
+        [
+          "glass_bottle",
+          1
+        ]
+      ]
+    }
+  ],
+  "smelting": {},
+  "mobs": [
+    {
+      "key": "fire_lizard",
+      "name": "Fire Lizard",
+      "hp": 18,
+      "damage": 4,
+      "speed": 0.9,
+      "hostile": "provoked",
+      "width": 0.8,
+      "height": 0.6,
+      "boxes": [
+        [
+          6,
+          4,
+          12,
+          "#d8452a",
+          0,
+          4.5,
+          0
+        ],
+        [
+          5,
+          2,
+          10,
+          "#ffb04a",
+          0,
+          3,
+          0
+        ],
+        [
+          2,
+          3,
+          2,
+          "#a8301e",
+          -4,
+          1.5,
+          -4,
+          "legFL"
+        ],
+        [
+          2,
+          3,
+          2,
+          "#a8301e",
+          4,
+          1.5,
+          -4,
+          "legFR"
+        ],
+        [
+          2,
+          3,
+          2,
+          "#a8301e",
+          -4,
+          1.5,
+          4,
+          "legBL"
+        ],
+        [
+          2,
+          3,
+          2,
+          "#a8301e",
+          4,
+          1.5,
+          4,
+          "legBR"
+        ],
+        [
+          5,
+          4,
+          6,
+          "#e0582e",
+          0,
+          5.5,
+          -8,
+          "head"
+        ],
+        [
+          4,
+          1,
+          4,
+          "#ffd27a",
+          0,
+          4,
+          -9.5,
+          "head"
+        ],
+        [
+          1,
+          1,
+          1,
+          "#ffee55",
+          -2,
+          6.5,
+          -10.6,
+          "head"
+        ],
+        [
+          1,
+          1,
+          1,
+          "#ffee55",
+          2,
+          6.5,
+          -10.6,
+          "head"
+        ],
+        [
+          1,
+          2,
+          6,
+          "#ff8a2a",
+          0,
+          7.5,
+          -1
+        ],
+        [
+          2.5,
+          2.5,
+          8,
+          "#d8452a",
+          0,
+          4.5,
+          10,
+          "tail"
+        ],
+        [
+          1.5,
+          1.5,
+          5,
+          "#ff8a2a",
+          0,
+          4.5,
+          15.5,
+          "tail"
+        ]
+      ],
+      "drops": [
+        [
+          "fire_lizards:ember_scale",
+          1,
+          2
+        ]
+      ],
+      "rareDrops": [
+        [
+          "totem_second_wind",
+          0.02
+        ]
+      ],
+      "swims": true,
+      "fireImmune": true,
+      "spawn": {
+        "where": "lava",
+        "time": "any",
+        "chance": 0.35,
+        "max": 5,
+        "group": [
+          1,
+          2
+        ]
+      }
+    }
+  ],
+  "script": "// Fire Lizards: a message when one is beaten.\nonMobDeath('fire_lizards:fire_lizard', (kind, x, y, z, killer) => {\n  burst(x, y + 0.5, z, '#ff7a2a', 30);\n  if (killer) killer.actionbar('You beat a Fire Lizard', 2);\n});\n"
+}

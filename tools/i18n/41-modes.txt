@@ -1,0 +1,354 @@
+# Hide & Seek
+HIDE & SEEK || ESCONDITE || CACHE-CACHE || ESCONDE-ESCONDE || VERSTECKEN || छुपन-छुपाई
+HIDE & SEEK SHOP || TIENDA DEL ESCONDITE || BOUTIQUE CACHE-CACHE || LOJA DO ESCONDE-ESCONDE || VERSTECKEN-SHOP || छुपन-छुपाई दुकान
+Lanternfall Estate || Finca Farolcaído || Domaine des Lanternes || Mansão das Lanternas || Laternengut || लालटेन हवेली
+Prop || Objeto || Accessoire || Objeto || Requisit || वस्तु
+Library || Biblioteca || Bibliothèque || Biblioteca || Bibliothek || पुस्तकालय
+Parlour || Salón || Salon || Sala de estar || Salon || बैठक
+Grand Hall || Gran salón || Grand hall || Grande salão || Großer Saal || बड़ा हॉल
+Kitchen || Cocina || Cuisine || Cozinha || Küche || रसोई
+Dining Room || Comedor || Salle à manger || Sala de jantar || Esszimmer || भोजन कक्ष
+Landing || Rellano || Palier || Patamar || Treppenabsatz || सीढ़ी का चबूतरा
+Blue Bedroom || Dormitorio azul || Chambre bleue || Quarto azul || Blaues Schlafzimmer || नीला शयनकक्ष
+Rose Bedroom || Dormitorio rosa || Chambre rose || Quarto rosa || Rosa Schlafzimmer || गुलाबी शयनकक्ष
+Study || Estudio || Bureau || Escritório || Arbeitszimmer || अध्ययन कक्ष
+Storeroom || Almacén || Réserve || Depósito || Lagerraum || भंडार
+Fountain || Fuente || Fontaine || Fonte || Brunnen || फव्वारा
+Gazebo || Cenador || Kiosque || Gazebo || Pavillon || गज़ीबो
+Pumpkin Patch || Huerto de calabazas || Champ de citrouilles || Plantação de abóboras || Kürbisbeet || कद्दू का खेत
+Courtyard || Patio || Cour || Pátio || Innenhof || आँगन
+Greenhouse || Invernadero || Serre || Estufa || Gewächshaus || ग्रीनहाउस
+Garden Shed || Cobertizo || Cabanon || Galpão || Gartenhütte || बगीचे का शेड
+Orchard || Huerto || Verger || Pomar || Obstgarten || बाग़
+Pond || Estanque || Mare || Lago || Teich || तालाब
+Stable || Establo || Écurie || Estábulo || Stall || अस्तबल
+Paddock || Cercado || Enclos || Cercado || Koppel || बाड़ा
+Market North || Mercado norte || Marché nord || Mercado norte || Markt Nord || उत्तरी बाज़ार
+Market South || Mercado sur || Marché sud || Mercado sul || Markt Süd || दक्षिणी बाज़ार
+General Store || Tienda || Épicerie || Mercearia || Gemischtwarenladen || किराना दुकान
+Inn || Posada || Auberge || Pousada || Gasthaus || सराय
+Loft || Desván || Grenier || Sótão || Dachboden || अटारी
+Office || Oficina || Bureau || Escritório || Büro || दफ़्तर
+Racks || Estanterías || Rayonnages || Prateleiras || Regale || रैक
+Crate Yard || Patio de cajas || Cour des caisses || Pátio de caixas || Kistenhof || पेटी आँगन
+Hay Store || Pajar || Grange à foin || Paiol || Heuschober || भूसा घर
+Loading Bay || Muelle de carga || Quai de chargement || Doca de carga || Ladebucht || लोडिंग बे
+YOU ARE A SEEKER || ERES BUSCADOR || TU ES CHERCHEUR || VOCÊ É CAÇADOR || DU BIST SUCHER || आप ढूँढने वाले हैं
+The hiders are turning into props. Find every fake block when the door opens! || Los escondidos se están convirtiendo en objetos. ¡Encuentra todos los bloques falsos cuando se abra la puerta! || Les cacheurs se transforment en objets. Trouve tous les faux blocs quand la porte s'ouvre ! || Quem se esconde está virando objeto. Ache todos os blocos falsos quando a porta abrir! || Die Verstecker werden zu Requisiten. Finde jeden falschen Block, wenn die Tür aufgeht! || छिपने वाले वस्तु बन रहे हैं। दरवाज़ा खुलते ही हर नकली ब्लॉक ढूँढो!
+RIGHT-CLICK || CLIC DERECHO || CLIC DROIT || CLIQUE DIREITO || RECHTSKLICK || राइट-क्लिक
+Wait in the bell tower. Then find every fake block! || Espera en el campanario. ¡Luego encuentra todos los bloques falsos! || Attends dans le clocher. Puis trouve tous les faux blocs ! || Espere no campanário. Depois ache todos os blocos falsos! || Warte im Glockenturm. Dann finde jeden falschen Block! || घंटाघर में रुको। फिर हर नकली ब्लॉक ढूँढो!
+HIDE! || ¡ESCÓNDETE! || CACHE-TOI ! || ESCONDA-SE! || VERSTECK DICH! || छिपो!
+Right-click any prop to become it. Stand still to go solid || Clic derecho en un objeto para convertirte en él. Quédate quieto para volverte sólido || Clic droit sur un objet pour te transformer. Reste immobile pour devenir solide || Clique direito num objeto para virar ele. Fique parado para ficar sólido || Rechtsklick auf ein Requisit, um es zu werden. Steh still, um fest zu werden || किसी भी वस्तु पर राइट-क्लिक कर वही बनो। ठोस होने के लिए रुके रहो
+Right-click any prop to become it || Clic derecho en un objeto para convertirte en él || Clic droit sur un objet pour te transformer || Clique direito num objeto para virar ele || Rechtsklick auf ein Requisit, um es zu werden || किसी भी वस्तु पर राइट-क्लिक कर वही बनो
+Two seekers || Dos buscadores || Deux chercheurs || Dois caçadores || Zwei Sucher || दो ढूँढने वाले
+One seeker || Un buscador || Un chercheur || Um caçador || Ein Sucher || एक ढूँढने वाला
+{t} · {n} hiders · seekers released in {n2} seconds || {t} · {n} escondidos · buscadores libres en {n2} segundos || {t} · {n} cacheurs · chercheurs lâchés dans {n2} secondes || {t} · {n} escondidos · caçadores soltos em {n2} segundos || {t} · {n} Verstecker · Sucher frei in {n2} Sekunden || {t} · {n} छिपने वाले · ढूँढने वाले {n2} सेकंड में छूटेंगे
+SEEKERS RELEASED IN {n} SECONDS || BUSCADORES LIBRES EN {n} SEGUNDOS || CHERCHEURS LÂCHÉS DANS {n} SECONDES || CAÇADORES SOLTOS EM {n} SEGUNDOS || SUCHER FREI IN {n} SEKUNDEN || ढूँढने वाले {n} सेकंड में छूटेंगे
+find a spot! || ¡busca un sitio! || trouve une cachette ! || ache um lugar! || such dir einen Platz! || जगह ढूँढो!
+{n} SECONDS LEFT || QUEDAN {n} SEGUNDOS || PLUS QUE {n} SECONDES || FALTAM {n} SEGUNDOS || NOCH {n} SEKUNDEN || {n} सेकंड बाकी
+Back on your feet || De vuelta en pie || De nouveau sur pied || De pé de novo || Wieder auf den Beinen || फिर से खड़े
+You are a solid || Eres un sólido || Tu es solide : || Você é sólido: || Du bist fest: || आप ठोस हैं
+· don't move || · no te muevas || · ne bouge pas || · não se mexa || · nicht bewegen || · हिलो मत
+READY OR NOT! || ¡ALLÁ VOY! || PRÊT OU PAS ! || LÁ VOU EU! || ICH KOMME! || तैयार हो या नहीं!
+The seekers are out · {n} minutes to find every hider || Los buscadores han salido · {n} minutos para encontrar a todos || Les chercheurs sont sortis · {n} minutes pour trouver tout le monde || Os caçadores saíram · {n} minutos para achar todos || Die Sucher sind los · {n} Minuten, um alle zu finden || ढूँढने वाले निकल पड़े · सबको ढूँढने के लिए {n} मिनट
+You are glowing! || ¡Estás brillando! || Tu brilles ! || Você está brilhando! || Du leuchtest! || आप चमक रहे हो!
+Seekers can spot you for a few seconds || Los buscadores pueden verte unos segundos || Les chercheurs peuvent te repérer quelques secondes || Os caçadores podem te ver por alguns segundos || Sucher können dich ein paar Sekunden sehen || ढूँढने वाले कुछ सेकंड आपको देख सकते हैं
+HINT! || ¡PISTA! || INDICE ! || DICA! || HINWEIS! || संकेत!
+every hider is glowing || todos los escondidos brillan || tous les cacheurs brillent || todos os escondidos brilham || alle Verstecker leuchten || सारे छिपने वाले चमक रहे हैं
+hiding as a {t}! || ¡escondido como {t}! || caché en {t} ! || escondido como {t}! || versteckt als {t}! || {t} बनकर छिपा!
+was found || fue encontrado || a été trouvé || foi encontrado || wurde gefunden || मिल गया
+FOUND! || ¡ENCONTRADO! || TROUVÉ ! || ENCONTRADO! || GEFUNDEN! || मिल गया!
+{p} found you || {p} te encontró || {p} t'a trouvé || {p} te encontrou || {p} hat dich gefunden || {p} ने आपको ढूँढ लिया
+You were found || Te encontraron || Tu as été trouvé || Você foi encontrado || Du wurdest gefunden || आप मिल गए
+{t} · now help seek! || {t} · ¡ahora ayuda a buscar! || {t} · aide à chercher maintenant ! || {t} · agora ajude a procurar! || {t} · hilf jetzt beim Suchen! || {t} · अब ढूँढने में मदद करो!
+{n} HIDERS LEFT || QUEDAN {n} ESCONDIDOS || {n} CACHEURS RESTANTS || RESTAM {n} ESCONDIDOS || NOCH {n} VERSTECKER || {n} छिपने वाले बचे
+1 HIDER LEFT || QUEDA 1 ESCONDIDO || 1 CACHEUR RESTANT || RESTA 1 ESCONDIDO || NOCH 1 VERSTECKER || 1 छिपने वाला बचा
+DAZED || ATURDIDO || ÉTOURDI || ATORDOADO || BENOMMEN || चकराया
+Too many wrong props! Slowed for {n} seconds || ¡Demasiados objetos equivocados! Ralentizado {n} segundos || Trop de mauvais objets ! Ralenti pendant {n} secondes || Muitos objetos errados! Lento por {n} segundos || Zu viele falsche Requisiten! {n} Sekunden verlangsamt || बहुत सारी ग़लत वस्तुएँ! {n} सेकंड धीमे
+Just a {t} · || Solo es un {t} · || Juste un {t} · || É só um {t} · || Nur ein {t} · || बस एक {t} ·
+-{n} health || -{n} de salud || -{n} vie || -{n} vida || -{n} Gesundheit || -{n} हेल्थ
+The seeker left, so it is your turn || El buscador se fue, así que te toca || Le chercheur est parti, c'est ton tour || O caçador saiu, então é sua vez || Der Sucher ist weg, du bist dran || ढूँढने वाला चला गया, अब आपकी बारी
+You stayed hidden! || ¡Seguiste escondido! || Tu es resté caché ! || Você ficou escondido! || Du bist versteckt geblieben! || आप छिपे रहे!
+{n} hiders found || {n} escondidos encontrados || {n} cacheurs trouvés || {n} escondidos encontrados || {n} Verstecker gefunden || {n} छिपने वाले मिले
+1 hider found || 1 escondido encontrado || 1 cacheur trouvé || 1 escondido encontrado || 1 Verstecker gefunden || 1 छिपने वाला मिला
+{t} · score || {t} · puntos || {t} · score || {t} · pontos || {t} · Punkte || {t} · स्कोर
+YOU STAYED HIDDEN! || ¡SEGUISTE ESCONDIDO! || TU ES RESTÉ CACHÉ ! || VOCÊ FICOU ESCONDIDO! || DU BIST VERSTECKT GEBLIEBEN! || आप छिपे रहे!
+ALL HIDERS FOUND! || ¡TODOS ENCONTRADOS! || TOUS LES CACHEURS TROUVÉS ! || TODOS ENCONTRADOS! || ALLE VERSTECKER GEFUNDEN! || सारे छिपने वाले मिल गए!
+HIDERS WIN || GANAN LOS ESCONDIDOS || LES CACHEURS GAGNENT || OS ESCONDIDOS VENCEM || DIE VERSTECKER GEWINNEN || छिपने वाले जीते
+SEEKERS WIN || GANAN LOS BUSCADORES || LES CHERCHEURS GAGNENT || OS CAÇADORES VENCEM || DIE SUCHER GEWINNEN || ढूँढने वाले जीते
+{n} hiders made it: {p} || {n} escondidos lo lograron: {p} || {n} cacheurs s'en sont sortis : {p} || {n} escondidos escaparam: {p} || {n} Verstecker haben es geschafft: {p} || {n} छिपने वाले बचे: {p}
+1 hider made it: {p} || 1 escondido lo logró: {p} || 1 cacheur s'en est sorti : {p} || 1 escondido escapou: {p} || 1 Verstecker hat es geschafft: {p} || 1 छिपने वाला बचा: {p}
+Every fake block was found || Se encontraron todos los bloques falsos || Tous les faux blocs ont été trouvés || Todos os blocos falsos foram encontrados || Jeder falsche Block wurde gefunden || हर नकली ब्लॉक मिल गया
+You were hit! || ¡Te han dado! || Tu as été touché ! || Você foi atingido! || Du wurdest getroffen! || आपको चोट लगी!
+{n} hits left · run! || quedan {n} golpes · ¡corre! || encore {n} coups · cours ! || restam {n} golpes · corra! || noch {n} Treffer · lauf! || {n} वार बाकी · भागो!
+1 hit left · run! || queda 1 golpe · ¡corre! || encore 1 coup · cours ! || resta 1 golpe · corra! || noch 1 Treffer · lauf! || 1 वार बाकी · भागो!
+The hunt is on · find the fake blocks || Empieza la caza · encuentra los bloques falsos || La chasse est ouverte · trouve les faux blocs || A caçada começou · ache os blocos falsos || Die Jagd beginnt · finde die falschen Blöcke || शिकार शुरू · नकली ब्लॉक ढूँढो
+No disguise changes left || No te quedan cambios de disfraz || Plus de changement de déguisement || Sem trocas de disfarce restantes || Keine Verkleidungswechsel mehr || भेष बदलने का मौक़ा नहीं बचा
+this round || esta ronda || cette manche || nesta rodada || diese Runde || इस राउंड
+· {n} changes left || · quedan {n} cambios || · encore {n} changements || · restam {n} trocas || · noch {n} Wechsel || · {n} बदलाव बाकी
+· 1 change left || · queda 1 cambio || · encore 1 changement || · resta 1 troca || · noch 1 Wechsel || · 1 बदलाव बाकी
+Disguise || Disfraz || Déguisement || Disfarce || Verkleidung || भेष
+BECOME || CONVERTIRSE || DEVENIR || VIRAR || WERDEN || बनो
+CURRENT || ACTUAL || ACTUEL || ATUAL || AKTUELL || अभी वाला
+Turn into this prop right now. Hide next to real ones so you blend in. || Conviértete en este objeto ahora. Escóndete junto a otros reales para camuflarte. || Transforme-toi en cet objet maintenant. Cache-toi près des vrais pour te fondre. || Vire este objeto agora. Esconda-se perto dos reais para se camuflar. || Werde jetzt zu diesem Requisit. Versteck dich neben echten, um dich zu tarnen. || अभी यह वस्तु बनो। असली वालों के पास छिपो ताकि घुल-मिल जाओ।
+Only hiders can wear a disguise. || Solo los escondidos pueden disfrazarse. || Seuls les cacheurs peuvent se déguiser. || Só quem se esconde pode usar disfarce. || Nur Verstecker können sich verkleiden. || सिर्फ़ छिपने वाले भेष बदल सकते हैं।
+SOLID {t} · STAY STILL || {t} SÓLIDO · NO TE MUEVAS || {t} SOLIDE · NE BOUGE PAS || {t} SÓLIDO · FIQUE PARADO || FESTER {t} · STILLHALTEN || ठोस {t} · रुके रहो
+HOLD STILL TO GO SOLID || QUÉDATE QUIETO PARA VOLVERTE SÓLIDO || RESTE IMMOBILE POUR DEVENIR SOLIDE || FIQUE PARADO PARA FICAR SÓLIDO || STILLHALTEN, UM FEST ZU WERDEN || ठोस होने के लिए रुके रहो
+HINT GLOW IN {p} || BRILLO DE PISTA EN {p} || LUEUR INDICE DANS {p} || BRILHO DE DICA EM {p} || HINWEIS-LEUCHTEN IN {p} || संकेत चमक {p} में
+Seeker || Buscador || Chercheur || Caçador || Sucher || ढूँढने वाला
+Hider || Escondido || Cacheur || Escondido || Verstecker || छिपने वाला
+Hits left || Golpes restantes || Coups restants || Golpes restantes || Treffer übrig || बचे वार
+Changes left || Cambios restantes || Changements restants || Trocas restantes || Wechsel übrig || बचे बदलाव
+Hiders left || Escondidos restantes || Cacheurs restants || Escondidos restantes || Verstecker übrig || बचे छिपने वाले
+Next hint || Próxima pista || Prochain indice || Próxima dica || Nächster Hinweis || अगला संकेत
+Hunt starts || Empieza la caza || Début de la chasse || A caçada começa || Jagd beginnt || शिकार शुरू
+Two seekers · {n} hiders · seekers released in {n2} seconds || Dos buscadores · {n} escondidos · buscadores libres en {n2} segundos || Deux chercheurs · {n} cacheurs · chercheurs lâchés dans {n2} secondes || Dois caçadores · {n} escondidos · caçadores soltos em {n2} segundos || Zwei Sucher · {n} Verstecker · Sucher frei in {n2} Sekunden || दो ढूँढने वाले · {n} छिपने वाले · ढूँढने वाले {n2} सेकंड में छूटेंगे
+Left-click players to attack. Jump + hit for a critical || Clic izquierdo en jugadores para atacar. Salta y golpea para un crítico || Clic gauche sur les joueurs pour attaquer. Saute + frappe pour un coup critique || Clique esquerdo nos jogadores para atacar. Pule + bata para um crítico || Linksklick auf Spieler zum Angreifen. Springen + schlagen für einen Kritischen || हमला करने के लिए खिलाड़ियों पर लेफ्ट-क्लिक। क्रिटिकल के लिए कूदकर मारो
+# Bed Wars
+BED WARS || GUERRA DE CAMAS || GUERRE DES LITS || GUERRA DE CAMAS || BETTKRIEG || बेड वॉर्स
+BED WARS SHOP || TIENDA DE GUERRA DE CAMAS || BOUTIQUE GUERRE DES LITS || LOJA DA GUERRA DE CAMAS || BETTKRIEG-SHOP || बेड वॉर्स दुकान
+Bed Wars Shop || Tienda de Guerra de Camas || Boutique Guerre des Lits || Loja da Guerra de Camas || Bettkrieg-Shop || बेड वॉर्स दुकान
+Gold II || Oro II || Or II || Ouro II || Gold II || सोना II
+Diamond II || Diamante II || Diamant II || Diamante II || Diamant II || हीरा II
+Gold III || Oro III || Or III || Ouro III || Gold III || सोना III
+Diamond III || Diamante III || Diamant III || Diamante III || Diamant III || हीरा III
+Beds Crumble || Las camas se derrumban || Les lits s'effondrent || As camas desmoronam || Betten zerfallen || बेड ढह गए
+BEDS CRUMBLE || LAS CAMAS SE DERRUMBAN || LES LITS S'EFFONDRENT || AS CAMAS DESMORONAM || BETTEN ZERFALLEN || बेड ढह गए
+Game Over || Fin de la partida || Partie terminée || Fim de jogo || Spiel vorbei || गेम ख़त्म
+Fluff || Lana || Laine || Lã || Wolle || ऊन
+Clay Tile || Teja || Tuile || Telha || Dachziegel || टाइल
+Cheap, fast to place and break. Great for bridging. || Barata, rápida de colocar y romper. Ideal para puentes. || Pas cher, rapide à poser et casser. Parfait pour les ponts. || Barata, rápida de colocar e quebrar. Ótima para pontes. || Billig, schnell gesetzt und abgebaut. Super für Brücken. || सस्ता, जल्दी रखो और तोड़ो। पुल बनाने के लिए बढ़िया।
+Sturdier blocks. Needs a pickaxe to break quickly. || Bloques más resistentes. Hace falta un pico para romperlos rápido. || Blocs plus solides. Il faut une pioche pour les casser vite. || Blocos mais resistentes. Precisa de picareta para quebrar rápido. || Stabilere Blöcke. Brauchen eine Spitzhacke zum schnellen Abbauen. || ज़्यादा मज़बूत ब्लॉक। जल्दी तोड़ने के लिए कुदाल चाहिए।
+Blast-proof glass. Explosions can’t break it. || Vidrio antiexplosiones. Las explosiones no lo rompen. || Verre anti-explosion. Les explosions ne le cassent pas. || Vidro à prova de explosão. Explosões não quebram. || Explosionssicheres Glas. Explosionen zerstören es nicht. || धमाका-रोधी काँच। धमाके इसे नहीं तोड़ सकते।
+Strong stone that stops fireballs. || Piedra fuerte que frena bolas de fuego. || Pierre solide qui arrête les boules de feu. || Pedra forte que segura bolas de fogo. || Starker Stein, der Feuerbälle stoppt. || मज़बूत पत्थर जो आग के गोले रोकता है।
+Ladder || Escalera || Échelle || Escada || Leiter || सीढ़ी
+Climb walls. Place it on the side of a block. || Trepa paredes. Colócala en el lado de un bloque. || Grimpe aux murs. Pose-la sur le côté d'un bloc. || Suba paredes. Coloque na lateral de um bloco. || Wände hochklettern. Setz sie an die Seite eines Blocks. || दीवार पर चढ़ें। इसे ब्लॉक के किनारे पर लगाएँ।
+Good bed defence. Breaks fast with an axe. || Buena defensa para la cama. Se rompe rápido con hacha. || Bonne défense de lit. Se casse vite à la hache. || Boa defesa de cama. Quebra rápido com machado. || Gute Bettverteidigung. Bricht schnell mit einer Axt. || बेड की अच्छी सुरक्षा। कुल्हाड़ी से जल्दी टूटता है।
+Nearly unbreakable. Needs a diamond pickaxe. || Casi irrompible. Hace falta un pico de diamante. || Presque incassable. Il faut une pioche en diamant. || Quase inquebrável. Precisa de picareta de diamante. || Fast unzerstörbar. Braucht eine Diamantspitzhacke. || लगभग अटूट। हीरे की कुदाल चाहिए।
+Replaces your wooden sword. || Sustituye tu espada de madera. || Remplace ton épée en bois. || Substitui sua espada de madeira. || Ersetzt dein Holzschwert. || आपकी लकड़ी की तलवार की जगह लेती है।
+Replaces your current sword. || Sustituye tu espada actual. || Remplace ton épée actuelle. || Substitui sua espada atual. || Ersetzt dein aktuelles Schwert. || आपकी मौजूदा तलवार की जगह लेती है।
+The strongest sword. || La espada más fuerte. || L'épée la plus forte. || A espada mais forte. || Das stärkste Schwert. || सबसे मज़बूत तलवार।
+Knockback II. Send them flying off the edge! || Empuje II. ¡Mándalos volando por el borde! || Recul II. Envoie-les voler par-dessus bord ! || Repulsão II. Mande eles voando da beirada! || Rückstoß II. Schick sie über die Kante! || धक्का II। उन्हें किनारे से उड़ा दो!
+Arrows x{n} || Flechas x{n} || Flèches x{n} || Flechas x{n} || Pfeile x{n} || तीर x{n}
+Ammo for your bow. || Munición para tu arco. || Munitions pour ton arc. || Munição para seu arco. || Munition für deinen Bogen. || आपके धनुष के तीर।
+Hold right click to draw, let go to shoot. || Mantén clic derecho para tensar y suelta para disparar. || Maintiens clic droit pour tendre, relâche pour tirer. || Segure clique direito para puxar, solte para atirar. || Rechtsklick halten zum Spannen, loslassen zum Schießen. || खींचने के लिए राइट-क्लिक दबाए रखें, चलाने के लिए छोड़ें।
+Power Bow || Arco potente || Arc puissant || Arco potente || Kraftbogen || ताक़तवर धनुष
+Power I: arrows hit {n}% harder. || Poder I: las flechas pegan un {n}% más fuerte. || Puissance I : les flèches frappent {n} % plus fort. || Força I: flechas acertam {n}% mais forte. || Stärke I: Pfeile treffen {n} % härter. || पावर I: तीर {n}% ज़्यादा ज़ोर से लगते हैं।
+Punch Bow || Arco de empuje || Arc de frappe || Arco de impacto || Schlagbogen || धक्का धनुष
+Power I and Punch I: hard hits that knock back. || Poder I y Empuje I: golpes fuertes que empujan. || Puissance I et Frappe I : coups puissants qui repoussent. || Força I e Impacto I: golpes fortes que empurram. || Stärke I und Schlag I: harte Treffer mit Rückstoß. || पावर I और पंच I: ज़ोरदार वार जो पीछे धकेलते हैं।
+Explodes on impact: breaks blocks and launches players. || Explota al impactar: rompe bloques y lanza a los jugadores. || Explose à l'impact : casse des blocs et projette les joueurs. || Explode ao bater: quebra blocos e lança jogadores. || Explodiert beim Aufprall: zerstört Blöcke und schleudert Spieler. || टकराते ही फटता है: ब्लॉक तोड़ता और खिलाड़ियों को उछालता है।
+Lights itself when placed. Blows up most blocks. || Se enciende sola al colocarla. Destruye la mayoría de bloques. || S'allume toute seule une fois posée. Détruit la plupart des blocs. || Acende sozinha ao ser colocada. Explode a maioria dos blocos. || Zündet sich beim Setzen selbst. Sprengt die meisten Blöcke. || रखते ही ख़ुद जल जाता है। ज़्यादातर ब्लॉक उड़ा देता है।
+Teleports you where it lands. || Te teletransporta donde cae. || Te téléporte là où il atterrit. || Te teleporta para onde cair. || Teleportiert dich dorthin, wo sie landet. || जहाँ गिरे वहाँ टेलीपोर्ट करता है।
+Place it at an edge: a {n}-block Fluff bridge with railings builds itself. || Colócalo en un borde: se construye solo un puente de lana de {n} bloques con barandillas. || Pose-le au bord : un pont de laine de {n} blocs avec rambardes se construit tout seul. || Coloque numa beirada: uma ponte de lã de {n} blocos com corrimão se constrói sozinha. || Setz es an eine Kante: Eine {n} Blöcke lange Wollbrücke mit Geländer baut sich selbst. || किनारे पर रखें: रेलिंग वाला {n} ब्लॉक का ऊन पुल अपने आप बनता है।
+Place it on the ground: a {n}x{n2} Fluff tower with a ladder builds itself. || Colócalo en el suelo: se construye sola una torre de lana de {n}x{n2} con escalera. || Pose-le au sol : une tour de laine {n}x{n2} avec échelle se construit toute seule. || Coloque no chão: uma torre de lã {n}x{n2} com escada se constrói sozinha. || Setz es auf den Boden: Ein {n}x{n2}-Wollturm mit Leiter baut sich selbst. || ज़मीन पर रखें: सीढ़ी वाला {n}x{n2} ऊन टावर अपने आप बनता है।
+Enemy traps ignore you for {n} seconds. || Las trampas enemigas te ignoran durante {n} segundos. || Les pièges ennemis t'ignorent pendant {n} secondes. || Armadilhas inimigas te ignoram por {n} segundos. || Feindliche Fallen ignorieren dich {n} Sekunden. || दुश्मन के जाल {n} सेकंड तक आपको नहीं पकड़ते।
+Speed II for {n} seconds. || Velocidad II durante {n} segundos. || Vitesse II pendant {n} secondes. || Velocidade II por {n} segundos. || Tempo II für {n} Sekunden. || {n} सेकंड तक गति II।
+Jump Boost V for {n} seconds. || Supersalto V durante {n} segundos. || Saut amélioré V pendant {n} secondes. || Super pulo V por {n} segundos. || Sprungkraft V für {n} Sekunden. || {n} सेकंड तक ऊँची छलांग V।
+Invisible for {n} seconds (armor too). || Invisible durante {n} segundos (la armadura también). || Invisible pendant {n} secondes (armure comprise). || Invisível por {n} segundos (armadura também). || {n} Sekunden unsichtbar (Rüstung auch). || {n} सेकंड अदृश्य (कवच भी)।
+Chain Armor || Armadura de malla || Armure de mailles || Armadura de malha || Kettenrüstung || ज़ंजीर कवच
+Permanent full chain armor. || Armadura de malla completa permanente. || Armure de mailles complète permanente. || Armadura de malha completa permanente. || Dauerhafte volle Kettenrüstung. || स्थायी पूरा ज़ंजीर कवच।
+Iron Armor || Armadura de hierro || Armure de fer || Armadura de ferro || Eisenrüstung || लोहे का कवच
+Permanent full iron armor. || Armadura de hierro completa permanente. || Armure de fer complète permanente. || Armadura de ferro completa permanente. || Dauerhafte volle Eisenrüstung. || स्थायी पूरा लोहे का कवच।
+Diamond Armor || Armadura de diamante || Armure de diamant || Armadura de diamante || Diamantrüstung || हीरे का कवच
+Permanent full diamond armor. || Armadura de diamante completa permanente. || Armure de diamant complète permanente. || Armadura de diamante completa permanente. || Dauerhafte volle Diamantrüstung. || स्थायी पूरा हीरे का कवच।
+Upgrades one tier each purchase. Drops a tier when you die. || Sube un nivel con cada compra. Baja un nivel al morir. || Monte d'un niveau à chaque achat. Perd un niveau quand tu meurs. || Sobe um nível a cada compra. Cai um nível quando você morre. || Jeder Kauf eine Stufe höher. Beim Tod eine Stufe runter. || हर ख़रीद पर एक स्तर ऊपर। मरने पर एक स्तर नीचे।
+Permanent. Cuts Fluff very fast. || Permanente. Corta la lana muy rápido. || Permanent. Coupe la laine très vite. || Permanente. Corta lã muito rápido. || Dauerhaft. Schneidet Wolle sehr schnell. || स्थायी। ऊन बहुत तेज़ी से काटता है।
+Steak x{n} || Filete x{n} || Steak x{n} || Bife x{n} || Steak x{n} || स्टेक x{n}
+Fills {n} hunger shanks. || Llena {n} muslos de hambre. || Remplit {n} points de faim. || Enche {n} pontos de fome. || Füllt {n} Hungerpunkte. || {n} भूख भरता है।
+Apple x{n} || Manzana x{n} || Pomme x{n} || Maçã x{n} || Apfel x{n} || सेब x{n}
+A quick snack. || Un tentempié rápido. || Un petit en-cas. || Um lanchinho rápido. || Ein schneller Snack. || झटपट नाश्ता।
+Heals you and gives {n} extra hearts. || Te cura y da {n} corazones extra. || Te soigne et donne {n} cœurs en plus. || Te cura e dá {n} corações extras. || Heilt dich und gibt {n} Extraherzen. || ठीक करता है और {n} अतिरिक्त दिल देता है।
+Quick Buy || Compra rápida || Achat rapide || Compra rápida || Schnellkauf || झटपट ख़रीद
+Blocks || Bloques || Blocs || Blocos || Blöcke || ब्लॉक
+Melee || Cuerpo a cuerpo || Corps à corps || Corpo a corpo || Nahkampf || हाथापाई
+Armor || Armadura || Armure || Armadura || Rüstung || कवच
+Tools || Herramientas || Outils || Ferramentas || Werkzeuge || औज़ार
+Ranged || A distancia || À distance || À distância || Fernkampf || दूर से
+Utility || Utilidad || Utilitaires || Utilidades || Nützliches || उपयोगी
+Potions || Pociones || Potions || Poções || Tränke || दवाइयाँ
+Food || Comida || Nourriture || Comida || Essen || खाना
+Team Upgrades || Mejoras del equipo || Améliorations d'équipe || Melhorias do time || Team-Upgrades || टीम अपग्रेड
+TEAM UPGRADES || MEJORAS DEL EQUIPO || AMÉLIORATIONS D'ÉQUIPE || MELHORIAS DO TIME || TEAM-UPGRADES || टीम अपग्रेड
+Sharpened Swords || Espadas afiladas || Épées aiguisées || Espadas afiadas || Geschärfte Schwerter || धारदार तलवारें
+Your team’s swords deal +{n} damage. || Las espadas de tu equipo hacen +{n} de daño. || Les épées de ton équipe font +{n} dégâts. || As espadas do seu time causam +{n} de dano. || Die Schwerter deines Teams machen +{n} Schaden. || आपकी टीम की तलवारें +{n} नुक़सान करती हैं।
+Reinforced Armor || Armadura reforzada || Armure renforcée || Armadura reforçada || Verstärkte Rüstung || मज़बूत कवच
+Protection on your team’s armor: {n}% less damage per tier. || Protección en la armadura del equipo: {n}% menos de daño por nivel. || Protection sur l'armure de l'équipe : {n} % de dégâts en moins par niveau. || Proteção na armadura do time: {n}% menos dano por nível. || Schutz auf der Teamrüstung: {n} % weniger Schaden pro Stufe. || टीम के कवच पर सुरक्षा: हर स्तर पर {n}% कम नुक़सान।
+Maniac Miner || Minero maníaco || Mineur fou || Minerador maníaco || Wahnsinniger Miner || दीवाना खनिक
+Haste for your team: +{n}% mining speed per tier. || Prisa para tu equipo: +{n}% de velocidad de minado por nivel. || Célérité pour l'équipe : +{n} % de vitesse de minage par niveau. || Pressa para o time: +{n}% de velocidade de mineração por nível. || Eile fürs Team: +{n} % Abbautempo pro Stufe. || टीम के लिए फुर्ती: हर स्तर पर +{n}% खुदाई गति।
+Silver Forge: +{n}% resources || Forja de plata: +{n}% recursos || Forge d'argent : +{n} % de ressources || Forja de prata: +{n}% recursos || Silberschmiede: +{n} % Ressourcen || चाँदी भट्ठी: +{n}% संसाधन
+Golden Forge: +{n}% resources || Forja de oro: +{n}% recursos || Forge d'or : +{n} % de ressources || Forja de ouro: +{n}% recursos || Goldschmiede: +{n} % Ressourcen || सोने की भट्ठी: +{n}% संसाधन
+Blazing Forge: +{n}% resources || Forja ardiente: +{n}% recursos || Forge ardente : +{n} % de ressources || Forja ardente: +{n}% recursos || Lodernde Schmiede: +{n} % Ressourcen || धधकती भट्ठी: +{n}% संसाधन
+Molten Forge: +{n}% resources || Forja fundida: +{n}% recursos || Forge en fusion : +{n} % de ressources || Forja derretida: +{n}% recursos || Glühende Schmiede: +{n} % Ressourcen || पिघली भट्ठी: +{n}% संसाधन
+Your base also makes {n} Gold every {n2} seconds. || Tu base también genera {n} de oro cada {n2} segundos. || Ta base produit aussi {n} or toutes les {n2} secondes. || Sua base também gera {n} ouro a cada {n2} segundos. || Deine Basis macht auch {n} Gold alle {n2} Sekunden. || आपका बेस हर {n2} सेकंड में {n} सोना भी बनाता है।
+Your base also makes {n} Diamond every {n2} seconds. || Tu base también genera {n} diamante cada {n2} segundos. || Ta base produit aussi {n} diamant toutes les {n2} secondes. || Sua base também gera {n} diamante a cada {n2} segundos. || Deine Basis macht auch {n} Diamant alle {n2} Sekunden. || आपका बेस हर {n2} सेकंड में {n} हीरा भी बनाता है।
+Heal Pool || Charca curativa || Bassin de soin || Poça de cura || Heilbecken || उपचार कुंड
+Regeneration for your team near your base. || Regeneración para tu equipo cerca de la base. || Régénération pour ton équipe près de la base. || Regeneração para seu time perto da base. || Regeneration für dein Team nahe der Basis. || बेस के पास आपकी टीम को पुनर्जीवन।
+It’s a Trap! || ¡Es una trampa! || C'est un piège ! || É uma armadilha! || Eine Falle! || यह जाल है!
+The intruder gets Blindness and Slowness for {n} seconds. || El intruso queda ciego y lento durante {n} segundos. || L'intrus est aveuglé et ralenti pendant {n} secondes. || O intruso fica cego e lento por {n} segundos. || Der Eindringling bekommt {n} Sekunden Blindheit und Langsamkeit. || घुसपैठिया {n} सेकंड के लिए अंधा और धीमा हो जाता है।
+Counter-Offensive || Contraataque || Contre-attaque || Contra-ataque || Gegenoffensive || जवाबी हमला
+Your team near the base gets Speed and Jump Boost for {n} seconds. || Tu equipo cerca de la base obtiene velocidad y supersalto durante {n} segundos. || Ton équipe près de la base obtient Vitesse et Saut amélioré pendant {n} secondes. || Seu time perto da base ganha velocidade e super pulo por {n} segundos. || Dein Team nahe der Basis bekommt {n} Sekunden Tempo und Sprungkraft. || बेस के पास आपकी टीम को {n} सेकंड गति और ऊँची छलांग।
+Alarm Trap || Trampa de alarma || Piège d'alarme || Armadilha de alarme || Alarmfalle || अलार्म जाल
+Reveals invisible intruders and warns your team. || Revela intrusos invisibles y avisa a tu equipo. || Révèle les intrus invisibles et prévient ton équipe. || Revela intrusos invisíveis e avisa seu time. || Enthüllt unsichtbare Eindringlinge und warnt dein Team. || अदृश्य घुसपैठियों को दिखाता और टीम को चेताता है।
+Miner Fatigue Trap || Trampa de fatiga || Piège de fatigue || Armadilha de fadiga || Ermüdungsfalle || थकान जाल
+The intruder mines much slower for {n} seconds. || El intruso mina mucho más lento durante {n} segundos. || L'intrus mine beaucoup plus lentement pendant {n} secondes. || O intruso minera bem mais devagar por {n} segundos. || Der Eindringling baut {n} Sekunden viel langsamer ab. || घुसपैठिया {n} सेकंड बहुत धीरे खोदता है।
+IV || IV || IV || IV || IV || IV
+You can shop once you respawn || Podrás comprar cuando reaparezcas || Tu pourras acheter après ta réapparition || Você pode comprar quando renascer || Du kannst nach dem Respawn einkaufen || वापसी के बाद ख़रीद सकते हैं
+The shop is closed || La tienda está cerrada || La boutique est fermée || A loja está fechada || Der Shop ist geschlossen || दुकान बंद है
+Walk back to a trader on your island to buy || Vuelve a un comerciante de tu isla para comprar || Retourne voir un marchand sur ton île pour acheter || Volte a um mercador na sua ilha para comprar || Geh zu einem Händler auf deiner Insel zurück, um zu kaufen || ख़रीदने के लिए अपने द्वीप के व्यापारी के पास जाएँ
+Walk back to a trader on your island to buy. || Vuelve a un comerciante de tu isla para comprar. || Retourne voir un marchand sur ton île pour acheter. || Volte a um mercador na sua ilha para comprar. || Geh zu einem Händler auf deiner Insel zurück, um zu kaufen. || ख़रीदने के लिए अपने द्वीप के व्यापारी के पास जाएँ।
+Already maxed || Ya al máximo || Déjà au max || Já no máximo || Schon maximal || पहले से अधिकतम
+Not enough Coins ({n} needed) || No tienes suficientes monedas (necesitas {n}) || Pas assez de pièces ({n} nécessaires) || Moedas insuficientes (precisa de {n}) || Nicht genug Münzen ({n} nötig) || सिक्के कम हैं ({n} चाहिए)
+Your trap queue is full || Tu cola de trampas está llena || Ta file de pièges est pleine || Sua fila de armadilhas está cheia || Deine Fallenreihe ist voll || आपकी जाल कतार भरी है
+Unknown item || Objeto desconocido || Objet inconnu || Item desconhecido || Unbekanntes Item || अज्ञात आइटम
+You already have this || Ya tienes esto || Tu as déjà ça || Você já tem isso || Das hast du schon || यह आपके पास पहले से है
+Already the best tier || Ya es el mejor nivel || Déjà au meilleur niveau || Já é o melhor nível || Schon die beste Stufe || पहले से सबसे ऊँचा स्तर
+Not enough {t} ({n} needed) || No tienes suficiente {t} (necesitas {n}) || Pas assez de {t} ({n} nécessaires) || {t} insuficiente (precisa de {n}) || Nicht genug {t} ({n} nötig) || {t} कम है ({n} चाहिए)
+Your inventory is full || Tu inventario está lleno || Ton inventaire est plein || Seu inventário está cheio || Dein Inventar ist voll || आपकी इन्वेंटरी भरी है
+Unknown trap || Trampa desconocida || Piège inconnu || Armadilha desconhecida || Unbekannte Falle || अज्ञात जाल
+{t} set || {t} colocada || {t} posé || {t} armada || {t} gestellt || {t} लगाया
+Bought {t} || Comprado: {t} || Acheté : {t} || Comprado: {t} || Gekauft: {t} || ख़रीदा: {t}
+Bought! || ¡Comprado! || Acheté ! || Comprado! || Gekauft! || ख़रीद लिया!
+You have || Tienes || Tu as || Você tem || Du hast || आपके पास
+MAXED || AL MÁXIMO || MAX || NO MÁXIMO || MAXIMAL || अधिकतम
+QUEUE FULL || COLA LLENA || FILE PLEINE || FILA CHEIA || REIHE VOLL || कतार भरी
+Traps go off one at a time, in the order you buy them. || Las trampas se activan de una en una, en el orden de compra. || Les pièges se déclenchent un par un, dans l'ordre d'achat. || As armadilhas disparam uma por vez, na ordem em que você compra. || Fallen lösen nacheinander aus, in der Kaufreihenfolge. || जाल एक-एक करके चलते हैं, ख़रीद के क्रम में।
+SET TRAP || PONER TRAMPA || POSER LE PIÈGE || ARMAR || FALLE STELLEN || जाल लगाएँ
+SET || PUESTA || POSÉ || ARMADA || GESTELLT || लगा है
+· Traps queued: || · Trampas en cola: || · Pièges en file : || · Armadilhas na fila: || · Fallen in Reihe: || · कतार में जाल:
+{t} generators are faster now || Los generadores de {t} ahora son más rápidos || Les générateurs de {t} sont plus rapides || Os geradores de {t} estão mais rápidos || {t}-Generatoren sind jetzt schneller || {t} जनरेटर अब तेज़ हैं
+Every bed is gone: no more respawns || Todas las camas han desaparecido: no hay más reapariciones || Tous les lits ont disparu : plus de réapparitions || Todas as camas sumiram: sem mais renascimentos || Alle Betten sind weg: keine Respawns mehr || सारे बेड ख़त्म: अब वापसी नहीं
+{t} BED || CAMA {t} || LIT {t} || CAMA {t} || BETT {t} || {t} बेड
+broken by || rota por || cassé par || quebrada por || zerstört von || तोड़ा
+BED DESTROYED || CAMA DESTRUIDA || LIT DÉTRUIT || CAMA DESTRUÍDA || BETT ZERSTÖRT || बेड टूट गया
+bed was broken by || cama fue rota por || lit a été cassé par || cama foi quebrada por || Bett wurde zerstört von || बेड तोड़ा गया
+bed is gone || cama ya no existe || lit a disparu || cama sumiu || Bett ist weg || बेड चला गया
+You will not respawn anymore || Ya no reaparecerás || Tu ne réapparaîtras plus || Você não vai mais renascer || Du respawnst nicht mehr || अब आपकी वापसी नहीं होगी
+BED BROKEN! || ¡CAMA ROTA! || LIT CASSÉ ! || CAMA QUEBRADA! || BETT ZERSTÖRT! || बेड टूटा!
+{t} can no longer respawn || {t} ya no puede reaparecer || {t} ne peut plus réapparaître || {t} não pode mais renascer || {t} kann nicht mehr respawnen || {t} अब वापस नहीं आ सकता
+has been eliminated || ha sido eliminado || a été éliminé || foi eliminado || wurde eliminiert || बाहर हो गया
+wins Bed Wars! || ¡gana Guerra de Camas! || gagne Guerre des Lits ! || vence Guerra de Camas! || gewinnt Bettkrieg! || बेड वॉर्स जीता!
+Nobody won this one || Nadie ganó esta vez || Personne n'a gagné cette fois || Ninguém venceu desta vez || Diesmal hat niemand gewonnen || इस बार कोई नहीं जीता
+Most players left when time ran out || Más jugadores en pie cuando se acabó el tiempo || Le plus de joueurs restants à la fin du temps || Mais jogadores restantes quando o tempo acabou || Die meisten Spieler übrig, als die Zeit ablief || समय ख़त्म होने पर सबसे ज़्यादा खिलाड़ी बचे
+Last team standing || Último equipo en pie || Dernière équipe debout || Último time de pé || Letztes Team || आख़िरी बची टीम
+ALARM! || ¡ALARMA! || ALARME ! || ALARME! || ALARM! || अलार्म!
+TRAP TRIGGERED || TRAMPA ACTIVADA || PIÈGE DÉCLENCHÉ || ARMADILHA ATIVADA || FALLE AUSGELÖST || जाल चला
+{t}: {p} is on your island || {t}: {p} está en tu isla || {t} : {p} est sur ton île || {t}: {p} está na sua ilha || {t}: {p} ist auf deiner Insel || {t}: {p} आपके द्वीप पर है
+TRAP! || ¡TRAMPA! || PIÈGE ! || ARMADILHA! || FALLE! || जाल!
+You set off {t} || Activaste {t} || Tu as déclenché {t} || Você ativou {t} || Du hast {t} ausgelöst || आपने {t} चला दिया
+Tier {n} || Nivel {n} || Niveau {n} || Nível {n} || Stufe {n} || स्तर {n}
+Next in {n}s || Siguiente en {n}s || Suivant dans {n}s || Próximo em {n}s || Nächstes in {n}s || अगला {n}s में
+Trader || Comerciante || Marchand || Mercador || Händler || व्यापारी
+ITEM SHOP || TIENDA DE OBJETOS || BOUTIQUE D'OBJETS || LOJA DE ITENS || ITEM-SHOP || आइटम दुकान
+Smith || Herrero || Forgeron || Ferreiro || Schmied || लोहार
+Right-click or B || Clic derecho o B || Clic droit ou B || Clique direito ou B || Rechtsklick oder B || राइट-क्लिक या B
+Dull Pick: you mine slower || Pico romo: minas más lento || Pioche émoussée : tu mines plus lentement || Picareta cega: você minera mais devagar || Stumpfe Hacke: du baust langsamer ab || भोथरी कुदाल: आप धीरे खोदते हैं
+Overtime || Prórroga || Prolongations || Prorrogação || Verlängerung || ओवरटाइम
+OUT || FUERA || ÉLIMINÉ || FORA || RAUS || बाहर
+BED || CAMA || LIT || CAMA || BETT || बेड
+{n} left || quedan {n} || {n} restants || restam {n} || noch {n} || {n} बचे
+Final kills || Bajas finales || Éliminations finales || Abates finais || Final Kills || फ़ाइनल किल
+Beds broken || Camas rotas || Lits cassés || Camas quebradas || Zerstörte Betten || टूटे बेड
+Protect your bed, break theirs. Shop at your traders (B) || Protege tu cama y rompe la suya. Compra a tus comerciantes (B) || Protège ton lit, casse le leur. Achète chez tes marchands (B) || Proteja sua cama, quebre a deles. Compre com seus mercadores (B) || Schütze dein Bett, zerstöre ihres. Kauf bei deinen Händlern (B) || अपना बेड बचाओ, उनका तोड़ो। व्यापारियों से ख़रीदो (B)
+Stand on the forge to collect Silver and Gold · right-click a trader or press || Ponte en la forja para recoger plata y oro · clic derecho en un comerciante o pulsa || Reste sur la forge pour récolter argent et or · clic droit sur un marchand ou appuie sur || Fique na forja para coletar prata e ouro · clique direito num mercador ou aperte || Stell dich auf die Schmiede, um Silber und Gold zu sammeln · Rechtsklick auf einen Händler oder drücke || चाँदी और सोना लेने के लिए भट्ठी पर खड़े हों · व्यापारी पर राइट-क्लिक करें या दबाएँ
+to shop || para comprar || pour acheter || para comprar || zum Einkaufen || ख़रीदने के लिए
+in 1 minute || en 1 minuto || dans 1 minute || em 1 minuto || in 1 Minute || 1 मिनट में
+was eliminated by || fue eliminado por || a été éliminé par || foi eliminado por || wurde eliminiert von || को बाहर किया
+is out || está fuera || est éliminé || está fora || ist raus || बाहर है
+FINAL KILL! || ¡BAJA FINAL! || ÉLIMINATION FINALE ! || ABATE FINAL! || FINAL KILL! || फ़ाइनल किल!
+Your bed is gone. Spectating || Tu cama ya no está. Observando || Ton lit a disparu. Spectateur || Sua cama sumiu. Assistindo || Dein Bett ist weg. Zuschauen || आपका बेड गया। देख रहे हैं
+You can't break your own bed! || ¡No puedes romper tu propia cama! || Tu ne peux pas casser ton propre lit ! || Você não pode quebrar sua própria cama! || Du kannst dein eigenes Bett nicht zerstören! || अपना बेड नहीं तोड़ सकते!
+open item shop || abrir tienda de objetos || ouvrir la boutique || abrir loja de itens || Item-Shop öffnen || आइटम दुकान खोलें
+open team upgrades || abrir mejoras del equipo || ouvrir les améliorations || abrir melhorias do time || Team-Upgrades öffnen || टीम अपग्रेड खोलें
+That's the {t} trader. || Ese es el comerciante {t}. || C'est le marchand {t}. || Esse é o mercador {t}. || Das ist der Händler von {t}. || यह {t} का व्यापारी है।
+Use the one on your island || Usa el de tu isla || Utilise celui de ton île || Use o da sua ilha || Nimm den auf deiner Insel || अपने द्वीप वाला इस्तेमाल करें
+# Open Raid
+The Open Lands || Las Tierras Abiertas || Les Terres Ouvertes || As Terras Abertas || Das Offene Land || खुली ज़मीन
+RAID || ASALTO || RAID || INVASÃO || RAID || रेड
+A huge open world · find supply drops, grab guns, survive || Un enorme mundo abierto · busca suministros, coge armas, sobrevive || Un immense monde ouvert · trouve les ravitaillements, prends des armes, survis || Um enorme mundo aberto · ache suprimentos, pegue armas, sobreviva || Eine riesige offene Welt · finde Abwürfe, schnapp dir Waffen, überlebe || विशाल खुली दुनिया · सप्लाई ड्रॉप ढूँढो, बंदूकें लो, बचे रहो
+Supply crates fall from the sky near players. Follow the green beams || Caen cajas de suministros del cielo cerca de los jugadores. Sigue los rayos verdes || Des caisses tombent du ciel près des joueurs. Suis les rayons verts || Caixas de suprimentos caem do céu perto dos jogadores. Siga os raios verdes || Versorgungskisten fallen nahe Spielern vom Himmel. Folge den grünen Strahlen || खिलाड़ियों के पास आसमान से सप्लाई पेटियाँ गिरती हैं। हरी रोशनी के पीछे जाओ
+Drop || Suministro || Largage || Entrega || Abwurf || ड्रॉप
+The edge of the world || El fin del mundo || Le bord du monde || A borda do mundo || Der Rand der Welt || दुनिया का किनारा
+· turn back || · da la vuelta || · fais demi-tour || · volte || · kehr um || · वापस मुड़ो
+A supply drop is falling near || Un suministro está cayendo cerca de || Un ravitaillement tombe près de || Um suprimento está caindo perto de || Ein Versorgungsabwurf fällt nahe || सप्लाई ड्रॉप गिर रहा है पास में
+SUPPLY DROP || SUMINISTROS || RAVITAILLEMENT || SUPRIMENTOS || VERSORGUNGSABWURF || सप्लाई ड्रॉप
+falling {n}m to the {t} · follow the green beam || cayendo a {n} m al {t} · sigue el rayo verde || tombe à {n} m au {t} · suis le rayon vert || caindo a {n}m ao {t} · siga o raio verde || fällt {n} m im {t} · folge dem grünen Strahl || {n}मी {t} की ओर गिर रहा है · हरी रोशनी के पीछे जाओ
+Welcome to || Bienvenido a || Bienvenue dans || Bem-vindo a || Willkommen in || स्वागत है
+: supply drops fall near players. Guns and PvP are on || : caen suministros cerca de los jugadores. Armas y JcJ activados || : des ravitaillements tombent près des joueurs. Armes et JcJ activés || : suprimentos caem perto dos jogadores. Armas e PvP ativados || : Abwürfe fallen nahe Spielern. Waffen und PvP sind an || : खिलाड़ियों के पास सप्लाई गिरती है। बंदूकें और PvP चालू हैं
+· Drop || · Suministro || · Largage || · Entrega || · Abwurf || · ड्रॉप
+Next drop || Próximo suministro || Prochain largage || Próxima entrega || Nächster Abwurf || अगला ड्रॉप
+· Nearby || · Cerca || · Proches || · Perto || · In der Nähe || · पास में
+Nearby players || Jugadores cerca || Joueurs proches || Jogadores perto || Spieler in der Nähe || पास के खिलाड़ी
+Supply drops || Suministros || Ravitaillements || Suprimentos || Versorgungsabwürfe || सप्लाई ड्रॉप
+· Deaths || · Muertes || · Morts || · Mortes || · Tode || · मौतें
+Border || Borde || Bordure || Borda || Grenze || सीमा
+# Parkour
+Sugar Steps || Escalones de Azúcar || Marches Sucrées || Degraus de Açúcar || Zuckerstufen || शक्कर सीढ़ियाँ
+Frost & Fire || Hielo y Fuego || Givre et Feu || Gelo e Fogo || Frost & Feuer || बर्फ़ और आग
+Cloud Spires || Agujas de Nubes || Flèches des Nuages || Pináculos das Nuvens || Wolkentürme || बादल मीनारें
+Cloud Spire || Aguja de Nubes || Flèche des Nuages || Pináculo das Nuvens || Wolkenturm || बादल मीनार
+START || SALIDA || DÉPART || LARGADA || START || स्टार्ट
+FINISH || META || ARRIVÉE || CHEGADA || ZIEL || फ़िनिश
+Race to the spire || Corre hasta la aguja || Cours jusqu'à la flèche || Corra até o pináculo || Renn zum Turm || मीनार तक दौड़ो
+Stage {n} || Etapa {n} || Étape {n} || Etapa {n} || Etappe {n} || चरण {n}
+STAGE {n} || ETAPA {n} || ÉTAPE {n} || ETAPA {n} || ETAPPE {n} || चरण {n}
+CHECKPOINT {n} || PUNTO DE CONTROL {n} || POINT DE CONTRÔLE {n} || CHECKPOINT {n} || KONTROLLPUNKT {n} || चेकपॉइंट {n}
+BEST {p} || MEJOR {p} || MEILLEUR {p} || MELHOR {p} || BESTZEIT {p} || बेस्ट {p}
+Time trial · your best is {p} || Contrarreloj · tu mejor tiempo es {p} || Contre-la-montre · ton meilleur temps est {p} || Contra o relógio · seu melhor é {p} || Zeitfahren · deine Bestzeit ist {p} || टाइम ट्रायल · आपका बेस्ट {p} है
+Time trial · set your first best time || Contrarreloj · marca tu primer mejor tiempo || Contre-la-montre · établis ton premier record || Contra o relógio · faça seu primeiro recorde || Zeitfahren · stell deine erste Bestzeit auf || टाइम ट्रायल · अपना पहला बेस्ट टाइम बनाओ
+· your best {p} || · tu mejor {p} || · ton record {p} || · seu melhor {p} || · deine Bestzeit {p} || · आपका बेस्ट {p}
+Race to the finish! || ¡Corre hasta la meta! || Cours jusqu'à l'arrivée ! || Corra até a chegada! || Renn ins Ziel! || फ़िनिश तक दौड़ो!
+Fall and you are back on your last checkpoint · grab coins · || Si caes, vuelves a tu último punto de control · coge monedas · || Si tu tombes, tu reviens au dernier point de contrôle · ramasse les pièces · || Se cair, volta ao último checkpoint · pegue moedas · || Wer fällt, startet am letzten Kontrollpunkt · sammle Münzen · || गिरे तो आख़िरी चेकपॉइंट पर लौटोगे · सिक्के उठाओ ·
+= checkpoint · sprint with || = punto de control · corre con || = point de contrôle · sprinte avec || = checkpoint · corra com || = Kontrollpunkt · sprinte mit || = चेकपॉइंट · दौड़ो
+Ctrl || Ctrl || Ctrl || Ctrl || Strg || Ctrl
+{p} WINS! || ¡GANA {p}! || {p} GAGNE ! || {p} VENCE! || {p} GEWINNT! || {p} जीता!
+{p} · {n}s left to finish || {p} · quedan {n} s para terminar || {p} · {n} s pour finir || {p} · {n}s para terminar || {p} · noch {n} s bis zum Ziel || {p} · ख़त्म करने को {n}s बाकी
+reached the finish first in || llegó primero a la meta en || a atteint l'arrivée en premier en || chegou primeiro em || war zuerst im Ziel in || सबसे पहले फ़िनिश पहुँचा
+finished {t} in || terminó {t} en || a fini {t} en || terminou {t} em || hat {t} geschafft in || ने {t} पूरा किया
+· NEW BEST TIME! || · ¡NUEVO RÉCORD! || · NOUVEAU RECORD ! || · NOVO RECORDE! || · NEUE BESTZEIT! || · नया बेस्ट टाइम!
+NEW BEST TIME! || ¡NUEVO RÉCORD! || NOUVEAU RECORD ! || NOVO RECORDE! || NEUE BESTZEIT! || नया बेस्ट टाइम!
+· best {p} || · mejor {p} || · record {p} || · melhor {p} || · Bestzeit {p} || · बेस्ट {p}
+FINISHED! || ¡TERMINADO! || TERMINÉ ! || TERMINOU! || GESCHAFFT! || पूरा हुआ!
+YOU WIN! || ¡HAS GANADO! || TU GAGNES ! || VOCÊ VENCEU! || DU GEWINNST! || आप जीते!
+{t} PLACE || {t} PUESTO || {t} PLACE || {t} LUGAR || {t} PLATZ || {t} स्थान
+TIME UP || SE ACABÓ EL TIEMPO || TEMPS ÉCOULÉ || TEMPO ESGOTADO || ZEIT UM || समय ख़त्म
+Nobody reached the finish || Nadie llegó a la meta || Personne n'a atteint l'arrivée || Ninguém chegou || Niemand hat das Ziel erreicht || कोई फ़िनिश तक नहीं पहुँचा
+FINISHED #{n} || TERMINADO #{n} || TERMINÉ #{n} || TERMINOU #{n} || ZIEL #{n} || पूरा #{n}
++1 COIN || +1 MONEDA || +1 PIÈCE || +1 MOEDA || +1 MÜNZE || +1 सिक्का
+Too hot! || ¡Quema! || Trop chaud ! || Quente demais! || Zu heiß! || बहुत गर्म!
+Back to your checkpoint || De vuelta a tu punto de control || Retour au point de contrôle || De volta ao checkpoint || Zurück zum Kontrollpunkt || चेकपॉइंट पर वापस
+Splash! || ¡Chof! || Plouf ! || Tchibum! || Platsch! || छपाक!
+The race is on · your clock starts at the line || Empieza la carrera · tu reloj arranca en la línea || La course est lancée · ton chrono démarre à la ligne || A corrida começou · seu relógio começa na linha || Das Rennen läuft · deine Uhr startet an der Linie || रेस शुरू · आपकी घड़ी लाइन से चलेगी
+STARTING IN || EMPIEZA EN || DÉBUT DANS || COMEÇA EM || START IN || शुरू होगा
+1ST || 1.º || 1ER || 1º || 1. || पहला
+3RD || 3.º || 3E || 3º || 3. || तीसरा
+{n}TH || {n}.º || {n}E || {n}º || {n}. || {n}वाँ
+# Dino Survival
+DINO SURVIVAL || SUPERVIVENCIA DINO || SURVIE DINO || SOBREVIVÊNCIA DINO || DINO-ÜBERLEBEN || डायनो सर्वाइवल
+Two T-Rex are hunting tonight! || ¡Dos T-Rex cazan esta noche! || Deux T-Rex chassent ce soir ! || Dois T-Rex caçam esta noite! || Heute Nacht jagen zwei T-Rex! || आज रात दो टी-रेक्स शिकार पर हैं!
+A T-Rex is hunting tonight! || ¡Un T-Rex caza esta noche! || Un T-Rex chasse ce soir ! || Um T-Rex caça esta noite! || Heute Nacht jagt ein T-Rex! || आज रात एक टी-रेक्स शिकार पर है!
+{n} hunters are coming for you || {n} cazadores vienen a por ti || {n} chasseurs arrivent pour toi || {n} caçadores estão vindo atrás de você || {n} Jäger kommen dich holen || {n} शिकारी आपके पीछे आ रहे हैं
+NIGHT {n} || NOCHE {n} || NUIT {n} || NOITE {n} || NACHT {n} || रात {n}
+DAY {n} || DÍA {n} || JOUR {n} || DIA {n} || TAG {n} || दिन {n}
+T-REX! || ¡T-REX! || T-REX ! || T-REX! || T-REX! || टी-रेक्स!
+T-Rex || T-Rex || T-Rex || T-Rex || T-Rex || टी-रेक्स
+The ground shakes... || El suelo tiembla... || Le sol tremble... || O chão treme... || Der Boden bebt... || ज़मीन काँप रही है...
+OVERRUN || ARRASADOS || SUBMERGÉS || DOMINADOS || ÜBERRANNT || हार गए
+The dinosaurs took the island on night {n} || Los dinosaurios tomaron la isla la noche {n} || Les dinosaures ont pris l'île la nuit {n} || Os dinossauros tomaram a ilha na noite {n} || Die Dinos haben die Insel in Nacht {n} erobert || रात {n} को डायनासोर ने द्वीप ले लिया
+Gather, build and survive {n} nights · the hunters come after dark || Recolecta, construye y sobrevive {n} noches · los cazadores llegan al anochecer || Récolte, construis et survis {n} nuits · les chasseurs arrivent à la nuit || Colete, construa e sobreviva {n} noites · os caçadores vêm ao escurecer || Sammle, baue und überlebe {n} Nächte · die Jäger kommen nach Einbruch der Dunkelheit || इकट्ठा करो, बनाओ और {n} रातें बचो · अँधेरा होते ही शिकारी आते हैं
+ISLAND SURVIVED! || ¡ISLA SALVADA! || ÎLE SAUVÉE ! || ILHA SALVA! || INSEL ÜBERLEBT! || द्वीप बच गया!
+You lasted all {n} nights on Dino Island || Aguantaste las {n} noches en la Isla Dino || Tu as tenu les {n} nuits sur l'île Dino || Você aguentou as {n} noites na Ilha Dino || Du hast alle {n} Nächte auf der Dino-Insel überstanden || आप डायनो द्वीप पर सारी {n} रातें टिके
+· +1 team life ({n} left) || · +1 vida del equipo (quedan {n}) || · +1 vie d'équipe ({n} restantes) || · +1 vida do time (restam {n}) || · +1 Teamleben (noch {n}) || · +1 टीम जीवन ({n} बचे)
+Night {n} survived · {n2} to go || Noche {n} superada · faltan {n2} || Nuit {n} survécue · encore {n2} || Noite {n} superada · faltam {n2} || Nacht {n} überlebt · noch {n2} || रात {n} पार · {n2} बाकी
+· night in || · noche en || · nuit dans || · noite em || · Nacht in || · रात होगी
+{t} · lives || {t} · vidas || {t} · vies || {t} · vidas || {t} · Leben || {t} · जीवन
+· lives || · vidas || · vies || · vidas || · Leben || · जीवन
+Team lives || Vidas del equipo || Vies d'équipe || Vidas do time || Teamleben || टीम जीवन
+Dinos slain || Dinos abatidos || Dinos tués || Dinos abatidos || Erlegte Dinos || मारे गए डायनो
+{n} hp || {n} PV || {n} PV || {n} PV || {n} LP || {n} HP
+Dino Island · night || Isla Dino · noche || Île Dino · nuit || Ilha Dino · noite || Dino-Insel · Nacht || डायनो द्वीप · रात
+of {n}. Help your team survive! || de {n}. ¡Ayuda a tu equipo a sobrevivir! || sur {n}. Aide ton équipe à survivre ! || de {n}. Ajude seu time a sobreviver! || von {n}. Hilf deinem Team zu überleben! || में से {n}। अपनी टीम को बचाने में मदद करो!
+T-REX DOWN! || ¡T-REX ABATIDO! || T-REX À TERRE ! || T-REX ABATIDO! || T-REX ERLEGT! || टी-रेक्स गिरा!
+{p} landed the final blow || {p} dio el golpe final || {p} a porté le coup final || {p} deu o golpe final || {p} hat den letzten Schlag gelandet || {p} ने आख़िरी वार किया
+No team lives left · you are back at dawn if the team earns one || No quedan vidas del equipo · volverás al amanecer si el equipo gana una || Plus de vies d'équipe · tu reviens à l'aube si l'équipe en gagne une || Sem vidas do time · você volta ao amanhecer se o time ganhar uma || Keine Teamleben mehr · du kommst im Morgengrauen zurück, wenn das Team eins bekommt || कोई टीम जीवन नहीं बचा · टीम को एक मिला तो सुबह आप लौटोगे
+went down · team lives || cayó · vidas del equipo || est tombé · vies d'équipe || caiu · vidas do time || ist gefallen · Teamleben || गिर गया · टीम जीवन
+(dawn gives one back) || (el amanecer devuelve una) || (l'aube en rend une) || (o amanhecer devolve uma) || (das Morgengrauen gibt eins zurück) || (सुबह एक वापस मिलता है)

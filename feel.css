@@ -1,0 +1,111 @@
+/* feel.css — owned by its package (see WORKPLAN.md): dynamic crosshair,
+   hitmarkers, damage direction arcs and the sniper scope (game/shootfx.js). */
+
+/* The dynamic crosshair replaces the HUD's static one. */
+.feel-xhair .crosshair, .feel-xhair .hitmark { display: none !important; }
+
+.fx-ui { position: absolute; inset: 0; pointer-events: none; z-index: 2; }
+/* Under the rest of the HUD: scope overlay and speed lines. */
+.fx-under { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+
+/* ---- crosshair: four bars that open with spread, and a centre dot ----
+   Bars carry their own dark outline (box-shadow), so they read on any
+   background without an expensive filter. */
+.fx-cross {
+  --gap: 6px; --len: 9px; --th: 2px; --a: 1; --dot: 1; --col: #fff; --out: rgba(12, 8, 22, 0.62);
+  position: absolute; left: 50%; top: 50%; width: 0; height: 0;
+}
+.fx-cross.hidden { display: none; }
+.fx-cross i, .fx-cross b {
+  position: absolute; left: 0; top: 0; background: var(--col); border-radius: 1px;
+  box-shadow: 0 0 0 1px var(--out); transition: background-color 0.06s, box-shadow 0.06s;
+}
+.fx-cross i { opacity: var(--a); }
+.fx-cross .t, .fx-cross .b { width: var(--th); height: var(--len); }
+.fx-cross .l, .fx-cross .r { height: var(--th); width: var(--len); }
+.fx-cross .t { transform: translate(-50%, calc(-100% - var(--gap))); }
+.fx-cross .b { transform: translate(-50%, var(--gap)); }
+.fx-cross .l { transform: translate(calc(-100% - var(--gap)), -50%); }
+.fx-cross .r { transform: translate(var(--gap), -50%); }
+.fx-cross b { width: 3px; height: 3px; transform: translate(-50%, -50%); opacity: var(--dot); border-radius: 50%; }
+/* Melee: a small open ring instead of bars. */
+.fx-cross.melee i { display: none; }
+.fx-cross.melee b { width: 8px; height: 8px; background: transparent; box-shadow: 0 0 0 2px var(--col), 0 0 0 3px var(--out), inset 0 0 0 1px var(--out); opacity: 0.9; }
+.fx-cross.enemy { --col: #ff3d52; --out: rgba(60, 0, 8, 0.8); }
+.fx-cross.enemy i, .fx-cross.enemy b { box-shadow: 0 0 0 1px var(--out), 0 0 6px rgba(255, 50, 70, 0.55); }
+.fx-cross.enemy.melee b { box-shadow: 0 0 0 2px var(--col), 0 0 0 3px var(--out), 0 0 8px rgba(255, 50, 70, 0.6); }
+
+/* ---- hitmarker: an X of four ticks ---- */
+.fx-hit {
+  --hc: #fff; --hl: 11px; --hg: 7px; --ht: 3px;
+  position: absolute; left: 50%; top: 50%; width: 0; height: 0; opacity: 0;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+.fx-hit i { position: absolute; left: 0; top: 0; background: var(--hc); border-radius: 1px; box-shadow: 0 0 0 1px rgba(12, 8, 22, 0.7); }
+.fx-hit i:nth-child(1), .fx-hit i:nth-child(2) { width: var(--ht); height: var(--hl); }
+.fx-hit i:nth-child(3), .fx-hit i:nth-child(4) { height: var(--ht); width: var(--hl); }
+.fx-hit i:nth-child(1) { transform: translate(-50%, calc(-100% - var(--hg))); }
+.fx-hit i:nth-child(2) { transform: translate(-50%, var(--hg)); }
+.fx-hit i:nth-child(3) { transform: translate(calc(-100% - var(--hg)), -50%); }
+.fx-hit i:nth-child(4) { transform: translate(var(--hg), -50%); }
+.fx-hit.head { --hc: #ffd23f; --hl: 13px; }
+.fx-hit.head i { box-shadow: 0 0 0 1px rgba(40, 24, 0, 0.8), 0 0 7px rgba(255, 200, 40, 0.7); }
+.fx-hit.crit { --hc: #ffe9a0; }
+.fx-hit.kill { --hc: #ff3048; --hl: 16px; --hg: 8px; --ht: 4px; }
+.fx-hit.kill i { box-shadow: 0 0 0 1px rgba(50, 0, 6, 0.9), 0 0 9px rgba(255, 40, 60, 0.75); }
+
+/* ---- damage direction: a red arc on a ring around the crosshair ---- */
+.fx-dirs { position: absolute; left: 50%; top: 50%; width: 0; height: 0; }
+.fx-dir { position: absolute; left: 0; top: 0; width: 230px; height: 230px; transform: translate(-50%, -50%); }
+.fx-dir i {
+  position: absolute; left: 50%; top: 0; width: 86px; height: 22px; transform: translateX(-50%);
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+  background: radial-gradient(ellipse at 50% 120%, transparent 52%, rgba(255, 60, 60, 0.9) 58%, rgba(255, 40, 40, 0) 76%);
+}
+
+/* ---- sniper scope ---- */
+.fx-scope { position: absolute; inset: 0; opacity: 0; transition: opacity 0.08s; }
+.fx-scope.on { opacity: 1; }
+.fx-scope-lens {
+  position: absolute; left: 50%; top: 50%; width: 92vmin; height: 92vmin; transform: translate(-50%, -50%); border-radius: 50%;
+  box-shadow: 0 0 0 200vmax #07060c, inset 0 0 40px 18px rgba(0, 0, 0, 0.85), inset 0 0 0 3px #111;
+  background: radial-gradient(circle at 38% 34%, rgba(170, 230, 255, 0.10), rgba(120, 200, 255, 0.04) 40%, transparent 60%);
+}
+.fx-scope-h, .fx-scope-v { position: absolute; left: 50%; top: 50%; background: rgba(8, 8, 12, 0.92); }
+.fx-scope-h { width: 92vmin; height: 2px; transform: translate(-50%, -1px); background: linear-gradient(90deg, #08080c 0 30%, rgba(8, 8, 12, 0.85) 30% 47%, transparent 47% 53%, rgba(8, 8, 12, 0.85) 53% 70%, #08080c 70%); }
+.fx-scope-v { height: 92vmin; width: 2px; transform: translate(-1px, -50%); background: linear-gradient(180deg, #08080c 0 30%, rgba(8, 8, 12, 0.85) 30% 47%, transparent 47% 53%, rgba(8, 8, 12, 0.85) 53% 70%, #08080c 70%); }
+.fx-scope-dot { position: absolute; left: 50%; top: 50%; width: 4px; height: 4px; border-radius: 50%; transform: translate(-50%, -50%); background: #ff3b4e; box-shadow: 0 0 6px rgba(255, 60, 80, 0.8); }
+
+/* ---- aim-down-sights reticle for non-scoped guns (red dot / ring) ---- */
+.fx-sight { position: fixed; left: 50%; top: 50%; width: 0; height: 0; pointer-events: none; z-index: 6; opacity: 0; transition: opacity .12s; }
+.fx-sight.on { opacity: 1; }
+.fx-sight-dot { position: absolute; left: -3px; top: -3px; width: 6px; height: 6px; border-radius: 50%; background: #ff3b4f; box-shadow: 0 0 6px 2px rgba(255, 60, 80, .75), 0 0 0 1px rgba(0,0,0,.35); }
+.fx-sight-ring { position: absolute; left: -17px; top: -17px; width: 34px; height: 34px; border-radius: 50%; border: 2px solid rgba(255, 70, 90, .8); box-shadow: 0 0 8px rgba(255, 60, 80, .5); }
+.fx-sight[data-kind="iron"] .fx-sight-ring { display: none; }
+.fx-sight[data-kind="iron"] .fx-sight-dot { background: #fff36a; box-shadow: 0 0 5px 2px rgba(255, 240, 120, .7), 0 0 0 1px rgba(0,0,0,.4); }
+.feel-xhair .fx-sight.on ~ .crosshair { opacity: 0; }
+
+/* ---- sprint speed lines: thin streaks at the screen edges ---- */
+.fx-speed {
+  position: absolute; inset: -10%; opacity: 0; pointer-events: none;
+  background: repeating-conic-gradient(from 0deg at 50% 50%, rgba(255, 255, 255, 0) 0deg 5.2deg, rgba(255, 255, 255, 0.55) 5.6deg, rgba(255, 255, 255, 0) 6deg 11deg, rgba(255, 255, 255, 0.35) 11.3deg, rgba(255, 255, 255, 0) 11.6deg 17deg);
+  -webkit-mask-image: radial-gradient(ellipse 62% 58% at 50% 50%, transparent 58%, #000 100%);
+  mask-image: radial-gradient(ellipse 62% 58% at 50% 50%, transparent 58%, #000 100%);
+  transition: opacity 0.18s ease-out;
+}
+.fx-speed.on { animation: fx-speed-spin 0.6s steps(7) infinite; }
+/* One full pattern period (17deg), so the loop is seamless; steps make it flicker. */
+@keyframes fx-speed-spin { from { transform: rotate(0deg); } to { transform: rotate(17deg); } }
+
+/* Speed lines while sprinting (main session). */
+#speedlines { position: fixed; inset: 0; pointer-events: none; z-index: 3; opacity: 0; transition: opacity .25s;
+  background: repeating-conic-gradient(from 0deg at 50% 50%, rgba(255,255,255,.0) 0deg 5deg, rgba(255,255,255,.09) 5.5deg 6deg);
+  -webkit-mask: radial-gradient(ellipse at center, transparent 48%, #000 78%); mask: radial-gradient(ellipse at center, transparent 48%, #000 78%);
+  animation: speedspin 0.6s linear infinite; }
+#speedlines.on { opacity: 1; }
+@keyframes speedspin { from { transform: scale(1); } 50% { transform: scale(1.04); } to { transform: scale(1); } }
+
+/* Scope "opens": the lens grows in from small as you aim. */
+.fx-scope .fx-scope-lens, .fx-scope .fx-scope-h, .fx-scope .fx-scope-v { transition: transform .14s ease-out; }
+.fx-scope:not(.on) .fx-scope-lens { transform: translate(-50%, -50%) scale(.55); }
+.fx-scope.on .fx-scope-lens { transform: translate(-50%, -50%) scale(1); }

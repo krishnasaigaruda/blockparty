@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BlockParty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="wardrobe.css">
+  <link rel="stylesheet" href="game.css">
+  <link rel="stylesheet" href="ingame.css">
+  <link rel="stylesheet" href="feel.css">
+  <link rel="stylesheet" href="custom.css">
+  <link rel="stylesheet" href="events.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/",
+      "peerjs": "https://cdn.jsdelivr.net/npm/peerjs@1.5.4/+esm"
+    }
+  }
+  </script>
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div id="hub"></div>
+  <div id="ingame" class="hidden"></div>
+  <div id="inv" class="screen hidden"></div>
+  <div id="loading" class="loading hidden"><div class="loading-card"><div class="spinner"></div><div class="loading-text">Loading…</div></div></div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
