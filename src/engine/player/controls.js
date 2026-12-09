@@ -67,18 +67,35 @@ export class Input {
       this.mouse.dx += e.movementX;
       this.mouse.dy += e.movementY;
     }, { signal });
-    canvas.addEventListener('mousedown', (e) => {
+    // Left / right button, or the other way round with "Swap mouse buttons"
+    // (left click places, right click breaks).
+    const btn = (b) => (b === 0 ? (this.swap ? 'right' : 'left') : b === 2 ? (this.swap ? 'left' : 'right') : null);
+    this.rightAt = -1e9;
+    // On the whole document, not just the canvas: some Windows setups send
+    // the locked mouse's clicks to another element.
+    document.addEventListener('mousedown', (e) => {
       if (!this.locked) return;
-      if (e.button === 0) this.press('left', 0);
-      if (e.button === 2) this.press('right', 0);
-    }, { signal });
+      if (e.button > 2) { e.preventDefault(); return; }   // side buttons would go Back/Forward out of the game
+      const w = btn(e.button);
+      if (!w) return;
+      if (e.button === 2) this.rightAt = e.timeStamp;
+      this.press(w, 0);
+    }, { signal, capture: true });
     window.addEventListener('mouseup', (e) => {
-      if (e.button === 0) this.release('left', 0);
-      if (e.button === 2) this.release('right', 0);
-      if (this.locked && e.button > 2) e.preventDefault();   // side buttons would go Back/Forward out of the game
+      if (this.locked && e.button > 2) e.preventDefault();
+      const w = btn(e.button);
+      if (w) this.release(w, 0);
     }, { signal });
-    window.addEventListener('mousedown', (e) => { if (this.locked && e.button > 2) e.preventDefault(); }, { signal });
-    canvas.addEventListener('contextmenu', (e) => e.preventDefault(), { signal });
+    // Some Windows touchpads only send "contextmenu" for a right click (no
+    // button 2 press). Count that as a quick right click.
+    document.addEventListener('contextmenu', (e) => {
+      if (!this.locked && e.target !== canvas) return;
+      e.preventDefault();
+      if (!this.locked || e.timeStamp - this.rightAt < 500) return;
+      const w = btn(2);
+      this.press(w, 0);
+      setTimeout(() => this.release(w, 0), 120);
+    }, { signal, capture: true });
     // One hotbar step per wheel notch. A mouse sends one event per notch
     // (100px or 3 lines on Windows, smaller on some Macs), but touchpads and
     // smooth wheels send a burst of tiny ones that used to fly through the

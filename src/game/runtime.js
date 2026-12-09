@@ -13,7 +13,7 @@ import * as THREE from 'three';
 import { getItem, stackSize } from '../engine/game/items.js';
 import { breakTicks, afterArmor, fallDamage, TPS } from '../engine/game/rules.js';
 import { play, setMusic } from '../engine/audio.js';
-import { Input } from '../engine/player/controls.js';
+import { Input, IS_WINDOWS } from '../engine/player/controls.js';
 import { BlockCursor, Particles } from '../engine/render/effects.js';
 import { FirstPerson, applyBobbing } from '../engine/render/firstperson.js';
 import { DropRenderer } from '../engine/render/drops.js';
@@ -2014,6 +2014,8 @@ export class Game {
   lookInput() {
     if (!this.input.locked || this.ui) return;
     const s = getProfile().settings.sensitivity ?? 1;
+    const sw = getProfile().settings.swapMouse;
+    this.input.swap = sw ?? IS_WINDOWS;   // Windows: left click places unless changed in Settings
     const me = this.me;
     me.yaw -= this.input.mouse.dx * 0.0022 * s;
     me.pitch = clamp(me.pitch + this.input.mouse.dy * 0.0022 * s, -1.55, 1.55);

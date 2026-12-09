@@ -384,7 +384,12 @@ export default {
   },
 
   // Right-click: the shop chest opens the Island Shop, other chests open.
+  // Crafting tables and furnaces open the crafting menu (their recipes
+  // unlock while you stand next to one).
+  interactHint(g, a, t) { return t.id === B.CRAFTING ? 'craft' : t.id === B.FURNACE ? 'use furnace' : undefined; },
+
   onInteract(g, a, t) {
+    if ((t.id === B.CRAFTING || t.id === B.FURNACE) && a === g.me && !a.input.sneak) { g.openInventory(); return true; }
     if (t.x === SHOP.x && t.y === SHOP.y && t.z === SHOP.z) {
       a.data.shopUntil = performance.now() + 4000;
       const ui = g.ingame;

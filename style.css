@@ -1035,3 +1035,6 @@ button.fr-face, button.fr-who { background: none; border: 0; padding: 0; color: 
 .send-friend i { font-style: normal; opacity: .6; }
 .send-friend:hover, .send-friend.on { background: #4f8cff; }
 .send-btns { display: flex; gap: 10px; justify-content: center; margin-top: 12px; }
+
+/* Version label, bottom-left of the hub */
+.hub-version { position: absolute; left: 8px; bottom: 4px; z-index: 3; font: 500 10px Rubik, sans-serif; color: rgba(255,255,255,.45); pointer-events: none; letter-spacing: .3px; }

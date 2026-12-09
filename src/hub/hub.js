@@ -2,6 +2,7 @@
 // card, the Play / Shop / Pets / Wardrobe panels and Custom Games over the 3D
 // island, a spotlight card cycling through the games, the friends drawer and
 // every game's play window (online, with bots, private rooms, room browser).
+import { IS_WINDOWS } from '../engine/player/controls.js';
 import { LANGS, setLang } from '../i18n.js';
 import { ICON } from '../ui/icons.js';
 import { play } from '../engine/audio.js';
@@ -29,6 +30,9 @@ import { HUB_ICON as I } from './hubicons.js';
 import { EVENT_ITEMS } from '../events.js';
 import { FS_ICON, isFullscreen, toggleFullscreen } from '../ui/fullscreen.js';   // event items share the try-on cart
 import { eventButtonHtml, refreshEventBits, renderEventsPanel, resultsEventHtml } from './eventui.js';   // seasonal events
+
+// Shown small in the bottom-left corner of the hub.
+export const VERSION = '1.0.1';
 
 const CAPES_BY_ID = Object.fromEntries(CAPES.map((c) => [c.id, c]));
 // Modes that are about building or racing on your own: "Solo" instead of
@@ -87,6 +91,7 @@ export class Hub {
     this.lastStart = null;
     this.spot = 0;
     root.innerHTML = `
+      <div class="hub-version no-tr">BlockParty ${VERSION}</div>
       <div class="hub-top">
         <div class="logo-small">${'BLOCKPARTY'.split('').map((c, i) => `<span style="--i:${i}">${c}</span>`).join('')}</div>
         <div class="lvl" title="Level"><div class="lvl-badge"></div><div class="lvl-bar"><i></i><span></span></div></div>
@@ -1141,11 +1146,12 @@ export class Hub {
       ${slider('fov', 'Field of view', 55, 110, 1)}
       ${slider('volume', 'Sound volume', 0, 1, 0.05)}
       ${slider('music', 'Music volume', 0, 1, 0.05)}
+      <label class="set-row"><span class="field-label">Swap mouse buttons (left click places)</span><input type="checkbox" data-set="swapMouse" ${(s.swapMouse ?? IS_WINDOWS) ? 'checked' : ''}></label>
       <label class="set-row"><span class="field-label">View bobbing</span><input type="checkbox" data-set="bobbing" ${s.bobbing ? 'checked' : ''}></label>
       <label class="set-row"><span class="field-label">Language</span><select class="input lang-sel no-tr" data-lang>${Object.entries(LANGS).map(([k, v]) => `<option value="${k}" ${(s.lang ?? 'en') === k ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
       <div class="row"><button class="btn btn-wood" data-close>Done</button></div>
       <p class="modal-small">Controls: WASD move · Space jump · Shift sneak · Ctrl/double-tap W sprint · Mouse to look · Left click hit/break · Right click place/use · 1-9 hotbar · E inventory · F5 camera · Esc pause</p>
-      <p class="modal-small">BlockParty Update 1.0 · Contact: <a href="mailto:orbixstudiodev@outlook.com" style="color:#ffd23f">orbixstudiodev@outlook.com</a></p>`, (el) => {
+      <p class="modal-small">BlockParty ${VERSION} · Contact: <a href="mailto:orbixstudiodev@outlook.com" style="color:#ffd23f">orbixstudiodev@outlook.com</a></p>`, (el) => {
       el.querySelector('[data-lang]')?.addEventListener('change', (e) => { s.lang = e.target.value; save(); setLang(s.lang).then(() => this.refreshTop()); play('click'); });
       el.addEventListener('input', (e) => {
         const k = e.target.dataset.set;

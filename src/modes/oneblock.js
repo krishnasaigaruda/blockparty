@@ -235,7 +235,12 @@ export default {
     }
   },
 
+  // Crafting tables and furnaces open the crafting menu (their recipes
+  // unlock while you stand next to one).
+  interactHint(g, a, t) { return t.id === B.CRAFTING ? 'craft' : t.id === B.FURNACE ? 'use furnace' : undefined; },
+
   onInteract(g, a, t) {
+    if ((t.id === B.CRAFTING || t.id === B.FURNACE) && a === g.me && !a.input.sneak) { g.openInventory(); return true; }
     if (t.id === B.CHEST_SMALL && !a.input.sneak) { g.openChest(t.x, t.y, t.z); return true; }
     return false;
   },

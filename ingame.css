@@ -385,3 +385,6 @@ body.igm-open #keybar { display: none; }
 .igc.poor img, .igc.poor canvas { filter: saturate(0.7) brightness(0.85); }
 /* Level an unlocked item needed (gun and kit cards) */
 .igc .igc-lv { position: absolute; top: 6px; right: 7px; padding: 1px 6px; border-radius: 7px; background: rgba(12,8,38,.72); border: 2px solid rgba(255,255,255,.25); font: 400 11px 'Lilita One'; color: #ffe27a; letter-spacing: .5px; z-index: 2; }
+
+/* Windows touchpad tip on the Click to play card */
+.resume-card .resume-tip { display: block; max-width: 300px; margin-top: 8px; font-size: 11px; line-height: 1.35; opacity: .75; }

@@ -23,6 +23,7 @@ import { findSpot, nodeFloor } from '../game/nav.js';
 import { TPS } from '../game/runtime.js';
 import { mulberry32 } from '../engine/world/textures.js';
 import { packData, unpackData } from '../game/migrate.js';   // host migration
+import { lvlOf } from './rankguns.js';
 import MAPS from './maps/hideseek/index.js';
 
 const SX = 112, SY = 48, SZ = 112;
@@ -56,6 +57,13 @@ for (const id of PROP_BASES) { PROPS.add(id); if (BLOCKS[id].facing >= 0) for (l
 const STARTERS = [B.CRATE, B.CRATE_SMALL, B.BARREL, B.HAY, B.PUMPKIN, B.BOOKSHELF];
 const baseOf = (id) => (PROPS.has(id) ? BLOCKS[id].variantOf ?? id : id);
 const propName = (id) => BLOCKS[id]?.name ?? 'Prop';
+// Disguises unlock with your level: the starter props and the props the map
+// is full of are always free (so everyone can blend in); the rest open up
+// one by one from level 2 to 50. Bots can be anything.
+const PROP_LEVEL = new Map(STARTERS.map((id) => [id, 1]));
+{ const rest = PROP_BASES.filter((id) => !PROP_LEVEL.has(id)); rest.forEach((id, i) => PROP_LEVEL.set(id, 2 + Math.floor((i * 49) / rest.length))); }
+const propLevel = (g, id) => { const b = baseOf(id); return (g.map?.palette ?? []).some((p) => baseOf(p) === b) ? 1 : PROP_LEVEL.get(b) ?? 1; };
+const propOpen = (g, a, id) => !a?.human || propLevel(g, id) <= lvlOf(g, a);
 
 const fmt = (ticks) => { const s = Math.max(0, Math.ceil(ticks / TPS)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
 const angleDiff = (a, b) => Math.atan2(Math.sin(a - b), Math.cos(a - b));
@@ -277,8 +285,9 @@ function frameView(g, dt) {
     if (!v.prompt || !v.prompt.isConnected) { v.prompt = document.createElement('div'); v.prompt.className = 'hs-prompt'; root.prepend(v.prompt); }
     const t = g.target;
     const show = hider && !g.ui && t && PROPS.has(t.id) && t.id !== me.disguise && (v.phase === 'hide' || v.phase === 'seek');
-    const key = show ? String(t.id) : '';
-    if (key !== v.promptKey) { v.promptKey = key; v.prompt.innerHTML = show ? `<kbd>RIGHT-CLICK</kbd>become <b>${esc(propName(t.id))}</b>` : ''; v.prompt.classList.toggle('on', !!show); }
+    const need = show && !propOpen(g, me, t.id) ? propLevel(g, t.id) : 0;
+    const key = show ? `${t.id}:${need}` : '';
+    if (key !== v.promptKey) { v.promptKey = key; v.prompt.innerHTML = !show ? '' : need ? `<b>${esc(propName(t.id))}</b> unlocks at <b>level ${need}</b>` : `<kbd>RIGHT-CLICK</kbd>become <b>${esc(propName(t.id))}</b>`; v.prompt.classList.toggle('on', !!show); }
     // Role pill and the controls bar (hider keys, seeker reminder).
     const live = g.state === 'playing' && (v.phase === 'hide' || v.phase === 'seek') && me && me.alive && !me.spectator;
     if (!v.role || !v.role.isConnected) { v.role = document.createElement('div'); v.role.className = 'hs-role'; root.prepend(v.role); }
@@ -637,7 +646,7 @@ export default {
       const dist = Math.hypot(dx, dz) + Math.abs(dy);
       if (!seen.has(id) || seen.get(id) > dist) seen.set(id, dist);
     }
-    const list = [...seen.entries()].sort((u, v) => u[1] - v[1]).map(([id]) => id);
+    const list = [...seen.entries()].sort((u, v) => u[1] - v[1]).map(([id]) => id).filter((id) => propOpen(g, a, id));
     for (const id of g.map.palette ?? []) if (list.length < 24 && !list.includes(id)) list.push(id);
     if (!list.length) return 0;
     const cur = list.indexOf(from || a.disguise);
@@ -826,6 +835,7 @@ export default {
   disguise(g, a, id, at = null) {
     const d = g.data;
     if (!d || (d.phase !== 'hide' && d.phase !== 'seek') || a.team !== HIDE || !a.alive || !PROPS.has(id)) return false;
+    if (!propOpen(g, a, id)) { if (a.human) g.action(a, `Reach <b>level ${propLevel(g, id)}</b> to become a <b>${esc(propName(id))}</b>`, 1.8); return false; }
     if (at && Math.hypot(at.x + 0.5 - a.body.pos.x, at.y + 0.5 - (a.body.pos.y + 0.8), at.z + 0.5 - a.body.pos.z) > 7) return false;
     if (a.disguise === id) return true;
     // Free while hiding; only 3 changes once the hunt is on.
@@ -885,14 +895,16 @@ export default {
   // ---------------------------------------------------------------- B menu: pick a disguise
 
   shop(g, a) {
-    const list = [...new Set((g.map.palette?.length ? g.map.palette : PROP_BASES).map(baseOf))].filter((id) => PROPS.has(id)).slice(0, 30);
+    const free = [...new Set([...STARTERS, ...(g.map.palette ?? [])].map(baseOf))].filter((id) => PROPS.has(id)).slice(0, 30);
+    const more = PROP_BASES.filter((id) => !free.includes(id)).sort((u, v) => propLevel(g, u) - propLevel(g, v));
+    const list = [...free, ...more];
     const hider = a?.team === HIDE && a.alive;
     const locked = !!(a?.data?.locked || (a === g.me && g.hsView?.locked));
     return {
       tabs: [{
         id: 'disguise', title: 'Disguise',
         items: list.map((id) => ({
-          id: String(id), name: propName(id), icon: iconURL(`block:${id}`), rarity: id === B.CHEST_SMALL || id === B.LANTERN ? 'rare' : 'common', level: 1,
+          id: String(id), name: propName(id), icon: iconURL(`block:${id}`), rarity: propLevel(g, id) >= 35 ? 'epic' : propLevel(g, id) >= 12 || id === B.CHEST_SMALL || id === B.LANTERN ? 'rare' : 'common', level: propLevel(g, id),
           owned: true, selected: hider && baseOf(a.disguise) === id, verb: 'BECOME', doneText: 'CURRENT',
           desc: hider ? 'Turn into this prop right now. Hide next to real ones so you blend in.' : 'Only hiders can wear a disguise.',
         })),
