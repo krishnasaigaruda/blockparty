@@ -2014,8 +2014,6 @@ export class Game {
   lookInput() {
     if (!this.input.locked || this.ui) return;
     const s = getProfile().settings.sensitivity ?? 1;
-    const sw = getProfile().settings.swapMouse;
-    this.input.swap = sw ?? IS_WINDOWS;   // Windows: left click places unless changed in Settings
     const me = this.me;
     me.yaw -= this.input.mouse.dx * 0.0022 * s;
     me.pitch = clamp(me.pitch + this.input.mouse.dy * 0.0022 * s, -1.55, 1.55);
@@ -2062,6 +2060,12 @@ export class Game {
       // Swinging at nothing still swings (the sword used to just sit there).
       me.swing = 1;
       if (this.role === 'client') this.net.send({ t: 'swing' });
+    } else if (IS_WINDOWS && inp.mouse.left && held?.kind === 'block' && this.ghost && !this.aimActor && me.alive) {
+      // Windows only: left click places when you hold a block (break with a
+      // tool or empty hand). Windows touchpads ignore right click while keys
+      // are held. Mac keeps left = break, right = place.
+      L.breaking = null;
+      if (L.placeDelay <= 0 && this.placeBlock(me, this.ghost.x, this.ghost.y, this.ghost.z, held.block)) { me.swing = 1; L.placeDelay = 4; }
     } else if (inp.mouse.left && this.target && !this.aimActor) {
       this.mine();
     } else {

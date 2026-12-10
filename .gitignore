@@ -15,3 +15,6 @@ __pycache__/
 .dev.vars
 secrets/
 node_modules/
+
+# Upload folder for Cloudflare Pages (made by tools/make-deploy.sh)
+/deploy/

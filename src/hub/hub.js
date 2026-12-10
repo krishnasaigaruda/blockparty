@@ -2,7 +2,6 @@
 // card, the Play / Shop / Pets / Wardrobe panels and Custom Games over the 3D
 // island, a spotlight card cycling through the games, the friends drawer and
 // every game's play window (online, with bots, private rooms, room browser).
-import { IS_WINDOWS } from '../engine/player/controls.js';
 import { LANGS, setLang } from '../i18n.js';
 import { ICON } from '../ui/icons.js';
 import { play } from '../engine/audio.js';
@@ -1146,7 +1145,6 @@ export class Hub {
       ${slider('fov', 'Field of view', 55, 110, 1)}
       ${slider('volume', 'Sound volume', 0, 1, 0.05)}
       ${slider('music', 'Music volume', 0, 1, 0.05)}
-      <label class="set-row"><span class="field-label">Swap mouse buttons (left click places)</span><input type="checkbox" data-set="swapMouse" ${(s.swapMouse ?? IS_WINDOWS) ? 'checked' : ''}></label>
       <label class="set-row"><span class="field-label">View bobbing</span><input type="checkbox" data-set="bobbing" ${s.bobbing ? 'checked' : ''}></label>
       <label class="set-row"><span class="field-label">Language</span><select class="input lang-sel no-tr" data-lang>${Object.entries(LANGS).map(([k, v]) => `<option value="${k}" ${(s.lang ?? 'en') === k ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
       <div class="row"><button class="btn btn-wood" data-close>Done</button></div>

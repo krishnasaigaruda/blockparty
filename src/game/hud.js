@@ -1,6 +1,5 @@
 // In-game HUD: crosshair, hotbar, hearts, hunger, objective bar, scoreboard,
 // kill feed, chat, titles, death screen and pause menu. Plain DOM.
-import { IS_WINDOWS } from '../engine/player/controls.js';
 import { ICON } from '../ui/icons.js';
 import { getItem, itemHint } from '../engine/game/items.js';
 import { itemIcon } from '../engine/render/sprites.js';
@@ -108,7 +107,7 @@ export class GameHUD {
     });
     this.death = el('div', 'death hidden', root, '<div class="death-title">YOU DIED!</div><div class="death-sub"></div>');
     this.tab = el('div', 'tablist hidden', root);
-    this.resume = el('div', 'resume hidden', root, `<div class="resume-card"><b>Click to play</b><small>Esc for menu</small>${IS_WINDOWS ? '<small class="resume-tip">On a touchpad? Windows ignores taps while you type. Press the pad down until it clicks, or set Touchpad sensitivity to Most sensitive in Windows Settings.</small>' : ''}</div>`);
+    this.resume = el('div', 'resume hidden', root, '<div class="resume-card"><b>Click to play</b><small>Esc for menu</small></div>');
     this.pause = el('div', 'pause hidden', root);
     this.timers = { title: 0, action: 0, item: 0, tip: 0, hit: 0 };
     this.invVersion = -1;
